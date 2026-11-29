@@ -186,8 +186,8 @@ headers: libzed-headers.zip
 libzed-headers.zip: $(HEADERS)
 	zip -r $@ z -i '*.hpp'
 
-install: $(SHARED_LIB)
-	cp $(STATIC_LIB) $(LIBDIR)/
+install: static dynamic
+	cp *.a $(LIBDIR)/
 	cp $(SHARED_LIB) $(LIBDIR)/$(SHARED_LIB)
 	rm -f $(LIBDIR)/$(SONAME1) $(LIBDIR)/$(SONAME2)
 	ln -s $(LIBDIR)/$(SHARED_LIB) $(LIBDIR)/$(SONAME1)
