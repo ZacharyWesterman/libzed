@@ -36,8 +36,7 @@ var annotated_dup =
         [ "unwritable", "classz_1_1file_1_1unwritable.html", "classz_1_1file_1_1unwritable" ],
         [ "info", "classz_1_1file_1_1info.html", "classz_1_1file_1_1info" ],
         [ "library", "classz_1_1file_1_1library.html", "classz_1_1file_1_1library" ],
-        [ "fileHandle", "structz_1_1file_1_1fileHandle.html", "structz_1_1file_1_1fileHandle" ],
-        [ "dirscan", "structz_1_1file_1_1dirscan.html", "structz_1_1file_1_1dirscan" ]
+        [ "fileHandle", "structz_1_1file_1_1fileHandle.html", "structz_1_1file_1_1fileHandle" ]
       ] ],
       [ "system", "namespacez_1_1system.html", [
         [ "cpuid", "classz_1_1system_1_1cpuid.html", "classz_1_1system_1_1cpuid" ],

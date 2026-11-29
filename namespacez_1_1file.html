@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.5</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.6</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -115,8 +115,6 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A class for loading dynamic libraries.  <a href="classz_1_1file_1_1library.html#details">More...</a><br /></td></tr>
 <tr class="memitem:fileHandle" id="r_fileHandle"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structz_1_1file_1_1fileHandle.html">fileHandle</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">State management struct for file streaming generator.  <a href="structz_1_1file_1_1fileHandle.html#details">More...</a><br /></td></tr>
-<tr class="memitem:dirscan" id="r_dirscan"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structz_1_1file_1_1dirscan.html">dirscan</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">State management struct for directory scanning generators.  <a href="structz_1_1file_1_1dirscan.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -140,10 +138,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab9558d9c2412deec9cd0c57ae5b0a5ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the contents of a file line-by-line.  <br /></td></tr>
 <tr class="memitem:ae90375dfecef1a06e0bb9bb9dd8ece1a" id="r_ae90375dfecef1a06e0bb9bb9dd8ece1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zstring, <a class="el" href="structz_1_1file_1_1fileHandle.html">fileHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae90375dfecef1a06e0bb9bb9dd8ece1a">lines</a> (std::istream &amp;stream) noexcept</td></tr>
 <tr class="memdesc:ae90375dfecef1a06e0bb9bb9dd8ece1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the contents of a stream line-by-line.  <br /></td></tr>
-<tr class="memitem:ade6821ea2f330867983699d1a7d371ef" id="r_ade6821ea2f330867983699d1a7d371ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, <a class="el" href="structz_1_1file_1_1dirscan.html">dirscan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade6821ea2f330867983699d1a7d371ef">listFiles</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, const zpath &amp;fileType=&quot;*&quot;, bool showAll=true) noexcept</td></tr>
-<tr class="memdesc:ade6821ea2f330867983699d1a7d371ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all files of a given type in the given directory.  <br /></td></tr>
-<tr class="memitem:a2234182aa790ff4ec8e5c7a98b851990" id="r_a2234182aa790ff4ec8e5c7a98b851990"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, <a class="el" href="structz_1_1file_1_1dirscan.html">dirscan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2234182aa790ff4ec8e5c7a98b851990">listDirs</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, bool showAll=false) noexcept</td></tr>
-<tr class="memdesc:a2234182aa790ff4ec8e5c7a98b851990"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all sub-directories in the given directory.  <br /></td></tr>
+<tr class="memitem:aa78dbac04643f2ac515f827d4000df6d" id="r_aa78dbac04643f2ac515f827d4000df6d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa78dbac04643f2ac515f827d4000df6d">listFiles</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, const zpath &amp;fileType=&quot;*&quot;, bool showAll=true) noexcept</td></tr>
+<tr class="memdesc:aa78dbac04643f2ac515f827d4000df6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all files of a given type in the given directory.  <br /></td></tr>
+<tr class="memitem:a91b5304d64b9bdb448c5ebe0a8a795b4" id="r_a91b5304d64b9bdb448c5ebe0a8a795b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91b5304d64b9bdb448c5ebe0a8a795b4">listDirs</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, bool showAll=false) noexcept</td></tr>
+<tr class="memdesc:a91b5304d64b9bdb448c5ebe0a8a795b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all sub-directories in the given directory.  <br /></td></tr>
 <tr class="memitem:ace9a92a8d06c47199b8e0b9afc21b470" id="r_ace9a92a8d06c47199b8e0b9afc21b470"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace9a92a8d06c47199b8e0b9afc21b470">makeDir</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>) noexcept</td></tr>
 <tr class="memdesc:ace9a92a8d06c47199b8e0b9afc21b470"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make a directory with the given path.  <br /></td></tr>
 <tr class="memitem:a6ad404e75472a7ea87b52f98cdad7ce8" id="r_a6ad404e75472a7ea87b52f98cdad7ce8"><td class="memItemLeft" align="right" valign="top">zpath&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ad404e75472a7ea87b52f98cdad7ce8">path</a> (const zpath &amp;filePath) noexcept</td></tr>
@@ -485,8 +483,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a2234182aa790ff4ec8e5c7a98b851990" name="a2234182aa790ff4ec8e5c7a98b851990"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2234182aa790ff4ec8e5c7a98b851990">&#9670;&#160;</a></span>listDirs()</h2>
+<a id="a91b5304d64b9bdb448c5ebe0a8a795b4" name="a91b5304d64b9bdb448c5ebe0a8a795b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91b5304d64b9bdb448c5ebe0a8a795b4">&#9670;&#160;</a></span>listDirs()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -495,7 +493,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, <a class="el" href="structz_1_1file_1_1dirscan.html">dirscan</a> &gt; z::file::listDirs </td>
+          <td class="memname"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt; z::file::listDirs </td>
           <td>(</td>
           <td class="paramtype">const zpath &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
         </tr>
@@ -525,8 +523,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ade6821ea2f330867983699d1a7d371ef" name="ade6821ea2f330867983699d1a7d371ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade6821ea2f330867983699d1a7d371ef">&#9670;&#160;</a></span>listFiles()</h2>
+<a id="aa78dbac04643f2ac515f827d4000df6d" name="aa78dbac04643f2ac515f827d4000df6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa78dbac04643f2ac515f827d4000df6d">&#9670;&#160;</a></span>listFiles()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -535,7 +533,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, <a class="el" href="structz_1_1file_1_1dirscan.html">dirscan</a> &gt; z::file::listFiles </td>
+          <td class="memname"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt; z::file::listFiles </td>
           <td>(</td>
           <td class="paramtype">const zpath &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
         </tr>

@@ -4,7 +4,6 @@ var hierarchy =
     [ "z::core::generator&lt; T, S &gt;::countedState", "structz_1_1core_1_1generator_1_1countedState.html", null ],
     [ "z::system::cpuid", "classz_1_1system_1_1cpuid.html", null ],
     [ "z::util::dictRange", "classz_1_1util_1_1dictRange.html", null ],
-    [ "z::file::dirscan", "structz_1_1file_1_1dirscan.html", null ],
     [ "z::core::types::equalExists&lt; T, Arg &gt;", "structz_1_1core_1_1types_1_1equalExists.html", null ],
     [ "std::false_type", null, [
       [ "z::core::is_iterator< T, std::void_t< decltype(std::begin(std::declval< T >()))> >", "structz_1_1core_1_1is__iterator_3_01T_00_01std_1_1void__t_3_01decltype_07std_1_1begin_07std_1_1d848d53b0547377a95bd0934574864c0e.html", null ],
