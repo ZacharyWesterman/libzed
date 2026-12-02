@@ -153,6 +153,31 @@ public:
 	}
 
 	/**
+	 * @brief Get the last element in the array.
+	 * @returns The last element.
+	 */
+	inline const T &back() const {
+		return array_data.back();
+	}
+
+	/**
+	 * @brief Get the last element in the array.
+	 * @returns The last element.
+	 */
+	inline T &back() {
+		return array_data.back();
+	}
+
+	/**
+	 * @brief Get the last element in the array, or a default value if the array is empty.
+	 * @param value The default value.
+	 * @returns The last element or the default value.
+	 */
+	inline T back_or(const T &value) const {
+		return array_data.size() ? array_data.back() : value;
+	}
+
+	/**
 	 * @brief Increase the space allocated for this array.
 	 *
 	 * If this array currently has fewer than newSize elements allocated,
@@ -229,16 +254,38 @@ public:
 	}
 
 	/**
-	 * @brief Remove the last element from this array.
-	 *
-	 * Pops the last element, returning it.
+	 * @brief Remove the last element from this array, returning it.
 	 *
 	 * @return The last element on the array before popping.
 	 * @exception std::out_of_range if there are no elements in the array.
 	 */
-	T pop() {
+	[[nodiscard]] T pop() {
 		if (!length()) {
 			throw std::out_of_range("No more elements in array.");
+		}
+
+		T element = at(length() - 1);
+		array_data.pop_back();
+		return element;
+	}
+
+	/**
+	 * @brief Remove the last element from this array.
+	 */
+	inline void try_pop() {
+		if (length()) {
+			array_data.pop_back();
+		}
+	}
+
+	/**
+	 * @brief Remove the last element from this array, returning it, or a default value if empty.
+	 * @param value The default value.
+	 * @return The last element on the array before popping.
+	 */
+	T pop_or(const T &value) {
+		if (!length()) {
+			return value;
 		}
 
 		T element = at(length() - 1);
@@ -289,6 +336,16 @@ public:
 	const T &at(int) const override;
 
 	/**
+	 * @brief Get the object at the given index, or a default value if the index is out of range.
+	 * @param index The index of the desired object.
+	 * @param value The default value.
+	 * @returns The object at the given index, or the default value.
+	 */
+	inline T at_or(int index, const T &value) const {
+		return length() > index ? at(index) : value;
+	}
+
+	/**
 	 * @brief Function to get the object at the given index.
 	 *
 	 * Identical behavior to at(int), but allows indexing
@@ -300,7 +357,7 @@ public:
 	 * @return A const reference to the object at the given index.
 	 * @see at(int)
 	 */
-	const T &operator[](int index) const override {
+	inline const T &operator[](int index) const override {
 		return at(index);
 	}
 
@@ -316,7 +373,7 @@ public:
 	 * @return A reference to the object at the given index.
 	 * @see at(int)
 	 */
-	T &operator[](int index) {
+	inline T &operator[](int index) {
 		return at(index);
 	}
 

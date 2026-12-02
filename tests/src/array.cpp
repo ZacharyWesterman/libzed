@@ -410,3 +410,22 @@ TEST_CASE("Range-based for loop", "[array]") {
 	}
 	REQUIRE(sum == 6);
 }
+
+TEST_CASE("Defaulted array indexing", "[array]") {
+	array<int> arr1 = {2, 4, 6, 8};
+	array<int> arr2 = {};
+
+	REQUIRE(arr1.back() == 8);
+	REQUIRE(arr1.back_or(0) == 8);
+	REQUIRE(arr2.back_or(0) == 0);
+
+	REQUIRE(arr1.at_or(1, 0) == 4);
+	REQUIRE(arr2.at_or(1, 0) == 0);
+
+	REQUIRE(arr1.pop() == 8);
+	REQUIRE(arr1.pop_or(0) == 6);
+	REQUIRE(arr1.pop_or(0) == 4);
+	REQUIRE(arr1.pop_or(0) == 2);
+	REQUIRE(arr1.pop_or(0) == 0);
+	REQUIRE(arr2.pop_or(0) == 0);
+}
