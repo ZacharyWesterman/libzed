@@ -11,6 +11,10 @@ var classz_1_1core_1_1array =
     [ "append", "classz_1_1core_1_1array.html#a9e4325166734d7d716dbdec5f60cc5f1", null ],
     [ "at", "classz_1_1core_1_1array.html#a864612cf1e7ec4e895e3211687ba2f82", null ],
     [ "at", "classz_1_1core_1_1array.html#ade8f090b10cd949235cebabb58f5c045", null ],
+    [ "at_or", "classz_1_1core_1_1array.html#a5190043d295ed3eb60a673b8e27ee97b", null ],
+    [ "back", "classz_1_1core_1_1array.html#ac55464dfe5a2ae3028bcf7a76f1451cd", null ],
+    [ "back", "classz_1_1core_1_1array.html#a769d3a2d14544b03e2e58e094143bd1d", null ],
+    [ "back_or", "classz_1_1core_1_1array.html#a7f57ee1471a768ac10990588dffc44d1", null ],
     [ "begin", "classz_1_1core_1_1array.html#aec20e6f5c22919d76570faf7b60b54e9", null ],
     [ "clear", "classz_1_1core_1_1array.html#afb00cc3926eb5f222662169692f62692", null ],
     [ "contains", "classz_1_1core_1_1array.html#a0c339681af40a2d14e88ebff2e89cd07", null ],
@@ -47,6 +51,7 @@ var classz_1_1core_1_1array =
     [ "operator|", "classz_1_1core_1_1array.html#ac5369c5e94a4600a4f7c12c676e0f5d2", null ],
     [ "operator|", "classz_1_1core_1_1array.html#a2cefd258b35851520385be920911007e", null ],
     [ "pop", "classz_1_1core_1_1array.html#afcfd0aa51e50a19ed774017792d1bcd8", null ],
+    [ "pop_or", "classz_1_1core_1_1array.html#a815fae76f40de73ee68430b405a1d6db", null ],
     [ "push", "classz_1_1core_1_1array.html#a912677dc5a506bd5215d88ec97082af4", null ],
     [ "push", "classz_1_1core_1_1array.html#a0563b29018ef6aeff5e0abbf33bd87d9", null ],
     [ "randomElement", "classz_1_1core_1_1array.html#a8ccc4fac147ca1708f622f908eda9451", null ],
@@ -68,5 +73,6 @@ var classz_1_1core_1_1array =
     [ "sorted", "classz_1_1core_1_1array.html#a45ded0f443c85429d78edd14c6005804", null ],
     [ "subset", "classz_1_1core_1_1array.html#ad36d40b612d36b011cb8d5bec6b166c0", null ],
     [ "swap", "classz_1_1core_1_1array.html#af55a33c67b23883ffeb8d35cb5e9ad6a", null ],
+    [ "try_pop", "classz_1_1core_1_1array.html#a224ba0248b2a49405082073f42e36b82", null ],
     [ "array_data", "classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357", null ]
 ];

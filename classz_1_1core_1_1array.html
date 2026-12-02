@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.6</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.7</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -144,6 +144,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr
 <tr class="memdesc:afb00cc3926eb5f222662169692f62692"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the data in the array. <br /></td></tr>
 <tr class="memitem:a8021e64b3611d0e236cdbf6ed6c08230" id="r_a8021e64b3611d0e236cdbf6ed6c08230"><td class="memItemLeft" align="right" valign="top">T const *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8021e64b3611d0e236cdbf6ed6c08230">raw</a> () const</td></tr>
 <tr class="memdesc:a8021e64b3611d0e236cdbf6ed6c08230"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to the raw array data.  <br /></td></tr>
+<tr class="memitem:a769d3a2d14544b03e2e58e094143bd1d" id="r_a769d3a2d14544b03e2e58e094143bd1d"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a769d3a2d14544b03e2e58e094143bd1d">back</a> () const</td></tr>
+<tr class="memdesc:a769d3a2d14544b03e2e58e094143bd1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last element in the array.  <br /></td></tr>
+<tr class="memitem:ac55464dfe5a2ae3028bcf7a76f1451cd" id="r_ac55464dfe5a2ae3028bcf7a76f1451cd"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac55464dfe5a2ae3028bcf7a76f1451cd">back</a> ()</td></tr>
+<tr class="memdesc:ac55464dfe5a2ae3028bcf7a76f1451cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last element in the array.  <br /></td></tr>
+<tr class="memitem:a7f57ee1471a768ac10990588dffc44d1" id="r_a7f57ee1471a768ac10990588dffc44d1"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f57ee1471a768ac10990588dffc44d1">back_or</a> (const T &amp;value) const</td></tr>
+<tr class="memdesc:a7f57ee1471a768ac10990588dffc44d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last element in the array, or a default value if the array is empty.  <br /></td></tr>
 <tr class="memitem:a04b6d23e5d9586b798df18aac714aa4d" id="r_a04b6d23e5d9586b798df18aac714aa4d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04b6d23e5d9586b798df18aac714aa4d">increase</a> (int newSize) noexcept</td></tr>
 <tr class="memdesc:a04b6d23e5d9586b798df18aac714aa4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increase the space allocated for this array.  <br /></td></tr>
 <tr class="memitem:ab50fcdc284b701c282d01aa397cfed09" id="r_ab50fcdc284b701c282d01aa397cfed09"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab50fcdc284b701c282d01aa397cfed09">add</a> (const T &amp;object)</td></tr>
@@ -155,7 +161,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr
 <tr class="memitem:a912677dc5a506bd5215d88ec97082af4" id="r_a912677dc5a506bd5215d88ec97082af4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a912677dc5a506bd5215d88ec97082af4">push</a> (const <a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;other) noexcept</td></tr>
 <tr class="memdesc:a912677dc5a506bd5215d88ec97082af4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add another array to this array.  <br /></td></tr>
 <tr class="memitem:afcfd0aa51e50a19ed774017792d1bcd8" id="r_afcfd0aa51e50a19ed774017792d1bcd8"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afcfd0aa51e50a19ed774017792d1bcd8">pop</a> ()</td></tr>
-<tr class="memdesc:afcfd0aa51e50a19ed774017792d1bcd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array.  <br /></td></tr>
+<tr class="memdesc:afcfd0aa51e50a19ed774017792d1bcd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array, returning it.  <br /></td></tr>
+<tr class="memitem:a224ba0248b2a49405082073f42e36b82" id="r_a224ba0248b2a49405082073f42e36b82"><td class="memItemLeft" align="right" valign="top"><a id="a224ba0248b2a49405082073f42e36b82" name="a224ba0248b2a49405082073f42e36b82"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></tr>
+<tr class="memdesc:a224ba0248b2a49405082073f42e36b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array. <br /></td></tr>
+<tr class="memitem:a815fae76f40de73ee68430b405a1d6db" id="r_a815fae76f40de73ee68430b405a1d6db"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a815fae76f40de73ee68430b405a1d6db">pop_or</a> (const T &amp;value)</td></tr>
+<tr class="memdesc:a815fae76f40de73ee68430b405a1d6db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array, returning it, or a default value if empty.  <br /></td></tr>
 <tr class="memitem:a6c4816347d389719d52a78d4d233510d" id="r_a6c4816347d389719d52a78d4d233510d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c4816347d389719d52a78d4d233510d">insert</a> (const T &amp;, int)</td></tr>
 <tr class="memdesc:a6c4816347d389719d52a78d4d233510d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert an object into the array.  <br /></td></tr>
 <tr class="memitem:a9e4325166734d7d716dbdec5f60cc5f1" id="r_a9e4325166734d7d716dbdec5f60cc5f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e4325166734d7d716dbdec5f60cc5f1">append</a> (const T &amp;)</td></tr>
@@ -178,6 +189,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr
 <tr class="memdesc:a864612cf1e7ec4e895e3211687ba2f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
 <tr class="memitem:ade8f090b10cd949235cebabb58f5c045" id="r_ade8f090b10cd949235cebabb58f5c045"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade8f090b10cd949235cebabb58f5c045">at</a> (int) const override</td></tr>
 <tr class="memdesc:ade8f090b10cd949235cebabb58f5c045"><td class="mdescLeft">&#160;</td><td class="mdescRight">Const function to get the object at the given index.  <br /></td></tr>
+<tr class="memitem:a5190043d295ed3eb60a673b8e27ee97b" id="r_a5190043d295ed3eb60a673b8e27ee97b"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5190043d295ed3eb60a673b8e27ee97b">at_or</a> (int index, const T &amp;value) const</td></tr>
+<tr class="memdesc:a5190043d295ed3eb60a673b8e27ee97b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the object at the given index, or a default value if the index is out of range.  <br /></td></tr>
 <tr class="memitem:a53898d4cdcd8deca56222d91fbac56ea" id="r_a53898d4cdcd8deca56222d91fbac56ea"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53898d4cdcd8deca56222d91fbac56ea">operator[]</a> (int index) const override</td></tr>
 <tr class="memdesc:a53898d4cdcd8deca56222d91fbac56ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
 <tr class="memitem:a5b7826865b60c95fc4980ee755a289a5" id="r_a5b7826865b60c95fc4980ee755a289a5"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b7826865b60c95fc4980ee755a289a5">operator[]</a> (int index)</td></tr>
@@ -553,6 +566,143 @@ template&lt;typename T&gt; </div>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#ade8f090b10cd949235cebabb58f5c045" title="Const function to get the object at the given index.">at(int) const</a> </dd></dl>
 
 <p>Implements <a class="el" href="classz_1_1core_1_1indexable.html#a64c0a7369dd895c00f79538ec85eb859">z::core::indexable&lt; T &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a5190043d295ed3eb60a673b8e27ee97b" name="a5190043d295ed3eb60a673b8e27ee97b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5190043d295ed3eb60a673b8e27ee97b">&#9670;&#160;</a></span>at_or()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::at_or </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the object at the given index, or a default value if the index is out of range. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">index</td><td>The index of the desired object. </td></tr>
+    <tr><td class="paramname">value</td><td>The default value. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The object at the given index, or the default value. </dd></dl>
+
+</div>
+</div>
+<a id="ac55464dfe5a2ae3028bcf7a76f1451cd" name="ac55464dfe5a2ae3028bcf7a76f1451cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac55464dfe5a2ae3028bcf7a76f1451cd">&#9670;&#160;</a></span>back() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::back </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the last element in the array. </p>
+<dl class="section return"><dt>Returns</dt><dd>The last element. </dd></dl>
+
+</div>
+</div>
+<a id="a769d3a2d14544b03e2e58e094143bd1d" name="a769d3a2d14544b03e2e58e094143bd1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a769d3a2d14544b03e2e58e094143bd1d">&#9670;&#160;</a></span>back() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::back </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the last element in the array. </p>
+<dl class="section return"><dt>Returns</dt><dd>The last element. </dd></dl>
+
+</div>
+</div>
+<a id="a7f57ee1471a768ac10990588dffc44d1" name="a7f57ee1471a768ac10990588dffc44d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f57ee1471a768ac10990588dffc44d1">&#9670;&#160;</a></span>back_or()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::back_or </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the last element in the array, or a default value if the array is empty. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>The default value. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last element or the default value. </dd></dl>
 
 </div>
 </div>
@@ -1809,13 +1959,12 @@ template&lt;typename T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Remove the last element from this array. </p>
-<p>Pops the last element, returning it.</p>
+<p>Remove the last element from this array, returning it. </p>
 <dl class="section return"><dt>Returns</dt><dd>The last element on the array before popping. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -1823,6 +1972,42 @@ template&lt;typename T&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a815fae76f40de73ee68430b405a1d6db" name="a815fae76f40de73ee68430b405a1d6db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a815fae76f40de73ee68430b405a1d6db">&#9670;&#160;</a></span>pop_or()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::pop_or </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the last element from this array, returning it, or a default value if empty. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>The default value. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last element on the array before popping. </dd></dl>
 
 </div>
 </div>

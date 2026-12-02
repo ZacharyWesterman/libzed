@@ -23,6 +23,7 @@ var searchData=
   ['trimright_20',['trimRight',['../classz_1_1core_1_1string.html#a9f8da0a78e38d9b7abb145721f78ad29',1,'z::core::string']]],
   ['trimrightin_21',['trimRightIn',['../classz_1_1core_1_1string.html#a0da2e34acb41b645c7f54750fcab1c7b',1,'z::core::string']]],
   ['truncate_22',['truncate',['../classz_1_1core_1_1string.html#ad10c52caf3f506ab5d90036e9f240e8f',1,'z::core::string']]],
-  ['type_23',['type',['../classz_1_1core_1_1string.html#a8644b4f7292302682dd4aae86a0c2b4d',1,'z::core::string::type()'],['../classz_1_1util_1_1generic.html#ab9732a1a4814deae02a78b2193cf8e2b',1,'z::util::generic::type() const noexcept']]],
-  ['typestring_24',['typeString',['../classz_1_1util_1_1generic.html#af448c86b79143a5248eea5aeed2893ce',1,'z::util::generic']]]
+  ['try_5fpop_23',['try_pop',['../classz_1_1core_1_1array.html#a224ba0248b2a49405082073f42e36b82',1,'z::core::array']]],
+  ['type_24',['type',['../classz_1_1core_1_1string.html#a8644b4f7292302682dd4aae86a0c2b4d',1,'z::core::string::type()'],['../classz_1_1util_1_1generic.html#ab9732a1a4814deae02a78b2193cf8e2b',1,'z::util::generic::type() const noexcept']]],
+  ['typestring_25',['typeString',['../classz_1_1util_1_1generic.html#af448c86b79143a5248eea5aeed2893ce',1,'z::util::generic']]]
 ];

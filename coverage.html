@@ -40,14 +40,8 @@
   top: 0;
 }
 
-a:link
-{
-  color: navy;
-  text-decoration: underline;
-}
-a:visited
-{
-  color: maroon;
+a:link, a:visited {
+  color: var(--color-accent-fg);
   text-decoration: underline;
 }
 
@@ -342,11 +336,7 @@ td.linenos .normal {
   min-width: 43px;
 }
 
-.coverage-none {
-  background-color: var(--unknown_color) !important;
-}
-
-.coverage-low {
+.coverage-none, .coverage-low {
   background-color: var(--low_color) !important;
 }
 
@@ -372,12 +362,7 @@ td.linenos .normal {
   visibility: hidden;
 }
 
-.Label--coverage-none {
-  border-color: var(--color-fg-muted) !important;
-  color: var(--color-fg-muted) !important;
-}
-
-.Label--coverage-low {
+.Label--coverage-none, .Label--coverage-low {
   border-color: var(--low_color);
   color: var(--low_color_fg);
 }
@@ -653,7 +638,8 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="d-flex flex-justify-center">
           <h1>
             <a href="coverage.html" style="cursor: default; text-decoration: none">
-              GCC Code Coverage Report</a>
+              GCC Code Coverage Report
+            </a>
           </h1>
         </div>
         <hr class="block-separator"/>
@@ -679,18 +665,18 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="col-sm-12 col-lg-3 float-left d-flex flex-column text-right flex-justify-end pr-3">
       <div class="d-flex">
         <div class="mr-2">Lines:</div>
-        <div class="mr-2" style="margin: auto;">1742 / 2507</div>
-        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">69.5%</span></div>
+        <div class="mr-2" style="margin: auto;">1756 / 2519</div>
+        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">69.7%</span></div>
       </div>
       <div class="d-flex">
         <div class="mr-2">Branches:</div>
-        <div class="mr-2" style="margin: auto;">697 / 1275</div>
-        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">54.7%</span></div>
+        <div class="mr-2" style="margin: auto;">703 / 1281</div>
+        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">54.9%</span></div>
       </div>
       <div class="d-flex">
         <div class="mr-2">Functions:</div>
-        <div class="mr-2" style="margin: auto;">576 / 805</div>
-        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">71.6%</span></div>
+        <div class="mr-2" style="margin: auto;">581 / 809</div>
+        <div class="Label--minw"><span class="coverage-low IssueLabel color-fg-on-emphasis mr-1">71.8%</span></div>
       </div>
     </div>
   </div>
@@ -717,25 +703,25 @@ document.addEventListener("DOMContentLoaded", () => {
         core/array.hpp
       </span>
     </div>
-    <div role="gridcell" class="color-fg-muted flex-auto min-width-0 d-flex flex-justify-end flex-wrap flex-items-baseline gcovr-m-l-5 gcovr-h-100" data-sort="47.5">
-      <span class="text-small color-fg-muted mr-2">445 / 936</span>
+    <div role="gridcell" class="color-fg-muted flex-auto min-width-0 d-flex flex-justify-end flex-wrap flex-items-baseline gcovr-m-l-5 gcovr-h-100" data-sort="48.4">
+      <span class="text-small color-fg-muted mr-2">459 / 948</span>
       <span class="meter Progress Progress--large d-inline-flex mr-2" style="width: 200px;">
-        <span class="Progress-item coverage-low" style="width: 47.5%"></span>
+        <span class="Progress-item coverage-low" style="width: 48.4%"></span>
       </span>
       <div class="Label--minw">
-        <span class="Label mr-1 Label--coverage-low">47.5%</span>
+        <span class="Label mr-1 Label--coverage-low">48.4%</span>
       </div>
     </div>
-    <div role="gridcell" class="color-fg-muted d-flex flex-justify-end flex-wrap col-1-5 gcovr-m-l-5" data-sort="39.8">
-      <span class="text-small color-fg-muted mr-2">141 / 354</span>
+    <div role="gridcell" class="color-fg-muted d-flex flex-justify-end flex-wrap col-1-5 gcovr-m-l-5" data-sort="40.8">
+      <span class="text-small color-fg-muted mr-2">147 / 360</span>
       <div class="Label--minw">
-        <span class="Label mr-1 Label--coverage-low">39.8%</span>
+        <span class="Label mr-1 Label--coverage-low">40.8%</span>
       </div>
     </div>
-    <div role="gridcell" class="color-fg-muted d-flex flex-justify-end flex-wrap col-1-5 gcovr-m-l-5" data-sort="53.1">
-      <span class="text-small color-fg-muted mr-2">153 / 288</span>
+    <div role="gridcell" class="color-fg-muted d-flex flex-justify-end flex-wrap col-1-5 gcovr-m-l-5" data-sort="54.1">
+      <span class="text-small color-fg-muted mr-2">158 / 292</span>
       <div class="Label--minw">
-        <span class="Label mr-1 Label--coverage-low">53.1%</span>
+        <span class="Label mr-1 Label--coverage-low">54.1%</span>
       </div >
     </div>
   </div>
@@ -1126,8 +1112,8 @@ document.addEventListener("DOMContentLoaded", () => {
         </main>
         <hr class="block-separator"/>
         <footer class="text-center">
-          Created using <a href="http://gcovr.com/en/8.8">GCOVR (Version 8.8)</a>
-          at 2026-11-29 17:07:20+00:00
+          Created using <a href="http://gcovr.com/en/8.9">GCOVR (Version 8.9)</a>
+          at 2026-12-02 23:21:26+00:00
         </footer>
       </div>
     </div>
