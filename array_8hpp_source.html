@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.8</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.9</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -341,7 +341,7 @@ $(function(){initNavTree('array_8hpp_source.html','',''); });
 <div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span></div>
 <div class="foldopen" id="foldopen00453" data-start="{" data-end="}">
 <div class="line"><a id="l00453" name="l00453"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1array.html#ab9a589363980b780c6ce065ce7264269">  453</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#ab9a589363980b780c6ce065ce7264269">findLast</a>(<span class="keyword">const</span> T &amp;<span class="keywordtype">object</span>)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt; 0; i--) {</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt;= 0; i--) {</div>
 <div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="classz_1_1core_1_1array.html#a05eecf0dc1fb018480e2f5d5b9ae3faa">eq</a>(<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.at(i), <span class="keywordtype">object</span>)) {</div>
 <div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>                <span class="keywordflow">return</span> i;</div>
 <div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>            }</div>
@@ -352,7 +352,7 @@ $(function(){initNavTree('array_8hpp_source.html','',''); });
 <div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span></div>
 <div class="foldopen" id="foldopen00473" data-start="{" data-end="}">
 <div class="line"><a id="l00473" name="l00473"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1array.html#aba4d8e8f2696cd5e912a2bc81ce07efc">  473</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#aba4d8e8f2696cd5e912a2bc81ce07efc">findLast</a>(std::function&lt;<span class="keywordtype">bool</span>(<span class="keyword">const</span> T &amp;)&gt; predicate)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt; 0; i--) {</div>
+<div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt;= 0; i--) {</div>
 <div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>            <span class="keywordflow">if</span> (predicate(<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.at(i))) {</div>
 <div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span>                <span class="keywordflow">return</span> i;</div>
 <div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>            }</div>
@@ -364,7 +364,7 @@ $(function(){initNavTree('array_8hpp_source.html','',''); });
 <div class="line"><a id="l00482" name="l00482"></a><span class="lineno">  482</span></div>
 <div class="foldopen" id="foldopen00494" data-start="{" data-end="}">
 <div class="line"><a id="l00494" name="l00494"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1array.html#a3011c8dee95129223c63c7eefc80dbe6">  494</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#a3011c8dee95129223c63c7eefc80dbe6">findLast</a>(std::function&lt;<span class="keywordtype">bool</span>(<span class="keywordtype">int</span>, <span class="keyword">const</span> T &amp;)&gt; predicate)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt; 0; i--) {</div>
+<div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = (<span class="keywordtype">int</span>)<a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.size() - 1; i &gt;= 0; i--) {</div>
 <div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>            <span class="keywordflow">if</span> (predicate(i, <a class="code hl_variable" href="classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357">array_data</a>.at(i))) {</div>
 <div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>                <span class="keywordflow">return</span> i;</div>
 <div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>            }</div>
