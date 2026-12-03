@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.7</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.8</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -201,6 +201,18 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memdesc:a782fbadf6dc13541301ac6cadd450d7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the first element in the array that satisfies a given predicate.  <br /></td></tr>
 <tr class="memitem:a2b2b9fb56d85ee761e6c2cfa7a391a1b" id="r_a2b2b9fb56d85ee761e6c2cfa7a391a1b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b2b9fb56d85ee761e6c2cfa7a391a1b">find</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate) const</td></tr>
 <tr class="memdesc:a2b2b9fb56d85ee761e6c2cfa7a391a1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the first element in the array that satisfies a given predicate.  <br /></td></tr>
+<tr class="memitem:ab9a589363980b780c6ce065ce7264269" id="r_ab9a589363980b780c6ce065ce7264269"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9a589363980b780c6ce065ce7264269">findLast</a> (const T &amp;object) const</td></tr>
+<tr class="memdesc:ab9a589363980b780c6ce065ce7264269"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the last index of a given object in the array.  <br /></td></tr>
+<tr class="memitem:aba4d8e8f2696cd5e912a2bc81ce07efc" id="r_aba4d8e8f2696cd5e912a2bc81ce07efc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba4d8e8f2696cd5e912a2bc81ce07efc">findLast</a> (std::function&lt; bool(const T &amp;)&gt; predicate) const</td></tr>
+<tr class="memdesc:aba4d8e8f2696cd5e912a2bc81ce07efc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the last element in the array that satisfies a given predicate.  <br /></td></tr>
+<tr class="memitem:a3011c8dee95129223c63c7eefc80dbe6" id="r_a3011c8dee95129223c63c7eefc80dbe6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3011c8dee95129223c63c7eefc80dbe6">findLast</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate) const</td></tr>
+<tr class="memdesc:a3011c8dee95129223c63c7eefc80dbe6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the last element in the array that satisfies a given predicate.  <br /></td></tr>
+<tr class="memitem:af4d0d2d752fb76894608aa94d521c6b7" id="r_af4d0d2d752fb76894608aa94d521c6b7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4d0d2d752fb76894608aa94d521c6b7">removeLast</a> (const T &amp;object)</td></tr>
+<tr class="memdesc:af4d0d2d752fb76894608aa94d521c6b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last occurence of a given object from the array.  <br /></td></tr>
+<tr class="memitem:a3a82f411707954e7da62088c09a38ae1" id="r_a3a82f411707954e7da62088c09a38ae1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a82f411707954e7da62088c09a38ae1">removeLast</a> (std::function&lt; bool(const T &amp;)&gt; predicate)</td></tr>
+<tr class="memdesc:a3a82f411707954e7da62088c09a38ae1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element in the array that satisfies a given predicate.  <br /></td></tr>
+<tr class="memitem:ac52232291e1c7e94e0e06231cac7397d" id="r_ac52232291e1c7e94e0e06231cac7397d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac52232291e1c7e94e0e06231cac7397d">removeLast</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate)</td></tr>
+<tr class="memdesc:ac52232291e1c7e94e0e06231cac7397d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element in the array that satisfies a given predicate.  <br /></td></tr>
 <tr class="memitem:a0c339681af40a2d14e88ebff2e89cd07" id="r_a0c339681af40a2d14e88ebff2e89cd07"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c339681af40a2d14e88ebff2e89cd07">contains</a> (const T &amp;object) const noexcept</td></tr>
 <tr class="memdesc:a0c339681af40a2d14e88ebff2e89cd07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
 <tr class="memitem:a9b3f85208265752de00e1edf9785a5ec" id="r_a9b3f85208265752de00e1edf9785a5ec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b3f85208265752de00e1edf9785a5ec">contains</a> (std::function&lt; bool(const T &amp;)&gt; predicate) const</td></tr>
@@ -1065,6 +1077,117 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first index where the predicate returned true. <b>-1</b> if the predicate never returned true. </dd></dl>
+
+</div>
+</div>
+<a id="ab9a589363980b780c6ce065ce7264269" name="ab9a589363980b780c6ce065ce7264269"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9a589363980b780c6ce065ce7264269">&#9670;&#160;</a></span>findLast() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::findLast </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the last index of a given object in the array. </p>
+<p>Locates the desired index using a linear search.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>the object to search for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last index that the object was found at. <b>-1</b> if it was not found. </dd></dl>
+
+</div>
+</div>
+<a id="aba4d8e8f2696cd5e912a2bc81ce07efc" name="aba4d8e8f2696cd5e912a2bc81ce07efc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba4d8e8f2696cd5e912a2bc81ce07efc">&#9670;&#160;</a></span>findLast() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::findLast </td>
+          <td>(</td>
+          <td class="paramtype">std::function&lt; bool(const T &amp;)&gt;</td>          <td class="paramname"><span class="paramname"><em>predicate</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the index of the last element in the array that satisfies a given predicate. </p>
+<p>Locates the desired index using a linear search, as the search condition may not be ordered in the same way the elements are.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">predicate</td><td>The predicate to run on each element.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last index where the predicate returned true. <b>-1</b> if the predicate never returned true. </dd></dl>
+
+</div>
+</div>
+<a id="a3011c8dee95129223c63c7eefc80dbe6" name="a3011c8dee95129223c63c7eefc80dbe6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3011c8dee95129223c63c7eefc80dbe6">&#9670;&#160;</a></span>findLast() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::findLast </td>
+          <td>(</td>
+          <td class="paramtype">std::function&lt; bool(int, const T &amp;)&gt;</td>          <td class="paramname"><span class="paramname"><em>predicate</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the index of the last element in the array that satisfies a given predicate. </p>
+<p>Locates the desired index using a linear search, as the search condition may not be ordered in the same way the elements are.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">predicate</td><td>The predicate to run on each pair of index and element.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last index where the predicate returned true. <b>-1</b> if the predicate never returned true. </dd></dl>
 
 </div>
 </div>
@@ -2288,6 +2411,117 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A reference to this array after modification. </dd></dl>
+
+</div>
+</div>
+<a id="af4d0d2d752fb76894608aa94d521c6b7" name="af4d0d2d752fb76894608aa94d521c6b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4d0d2d752fb76894608aa94d521c6b7">&#9670;&#160;</a></span>removeLast() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::removeLast </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the last occurence of a given object from the array. </p>
+<p>If the object wasn't found, then no operation is performed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>The object to search for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if the object was found and removed, false if not found. </dd></dl>
+
+</div>
+</div>
+<a id="a3a82f411707954e7da62088c09a38ae1" name="a3a82f411707954e7da62088c09a38ae1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a82f411707954e7da62088c09a38ae1">&#9670;&#160;</a></span>removeLast() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::removeLast </td>
+          <td>(</td>
+          <td class="paramtype">std::function&lt; bool(const T &amp;)&gt;</td>          <td class="paramname"><span class="paramname"><em>predicate</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the last element in the array that satisfies a given predicate. </p>
+<p>If the object wasn't found, then no operation is performed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">predicate</td><td>The predicate to run on each element. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if the object was found and removed, false if not found. </dd></dl>
+
+</div>
+</div>
+<a id="ac52232291e1c7e94e0e06231cac7397d" name="ac52232291e1c7e94e0e06231cac7397d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac52232291e1c7e94e0e06231cac7397d">&#9670;&#160;</a></span>removeLast() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::removeLast </td>
+          <td>(</td>
+          <td class="paramtype">std::function&lt; bool(int, const T &amp;)&gt;</td>          <td class="paramname"><span class="paramname"><em>predicate</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the last element in the array that satisfies a given predicate. </p>
+<p>If the object wasn't found, then no operation is performed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">predicate</td><td>The predicate to run on each pair of index and element. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if the object was found and removed, false if not found. </dd></dl>
 
 </div>
 </div>

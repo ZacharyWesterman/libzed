@@ -8,7 +8,7 @@ var searchData=
   ['findafter_5',['findAfter',['../classz_1_1core_1_1string.html#a9d2f2d957cc32c166bfb80b3b701ee08',1,'z::core::string']]],
   ['findbefore_6',['findBefore',['../classz_1_1core_1_1string.html#aa9c542fcf7f12913c2d3af154c300c28',1,'z::core::string']]],
   ['findinsert_7',['findInsert',['../classz_1_1core_1_1sortedArray.html#ac6dfb18cdfcffdbaea58277aa8afb473',1,'z::core::sortedArray']]],
-  ['findlast_8',['findLast',['../classz_1_1core_1_1string.html#a515118a25d1706ee8e91754c30d55218',1,'z::core::string']]],
+  ['findlast_8',['findLast',['../classz_1_1core_1_1array.html#ab9a589363980b780c6ce065ce7264269',1,'z::core::array::findLast(const T &amp;object) const'],['../classz_1_1core_1_1array.html#aba4d8e8f2696cd5e912a2bc81ce07efc',1,'z::core::array::findLast(std::function&lt; bool(const T &amp;)&gt; predicate) const'],['../classz_1_1core_1_1array.html#a3011c8dee95129223c63c7eefc80dbe6',1,'z::core::array::findLast(std::function&lt; bool(int, const T &amp;)&gt; predicate) const'],['../classz_1_1core_1_1string.html#a515118a25d1706ee8e91754c30d55218',1,'z::core::string::findLast()']]],
   ['findpermutations_9',['findPermutations',['../classz_1_1util_1_1dictionary.html#a0ef68a6c6d94ea37d5eecea064dd6695',1,'z::util::dictionary']]],
   ['flatten_10',['flatten',['../classz_1_1core_1_1generator.html#ab145f434041830c7422fb9c4e7bd41cc',1,'z::core::generator']]],
   ['floating_11',['floating',['../classz_1_1core_1_1string.html#a3d27dfd8e5df8288d8859c087fe67cc1',1,'z::core::string::floating()'],['../classz_1_1util_1_1generic.html#aaa2a34b19d6b8929b42d36465301120f',1,'z::util::generic::floating()']]],
