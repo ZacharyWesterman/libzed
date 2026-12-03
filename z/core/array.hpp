@@ -451,7 +451,7 @@ public:
 	 * @b -1 if it was not found.
 	 */
 	int findLast(const T &object) const {
-		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
 			if (eq(array_data.at(i), object)) {
 				return i;
 			}
@@ -471,7 +471,7 @@ public:
 	 * @b -1 if the predicate never returned true.
 	 */
 	int findLast(std::function<bool(const T &)> predicate) const {
-		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
 			if (predicate(array_data.at(i))) {
 				return i;
 			}
@@ -492,7 +492,7 @@ public:
 	 * @b -1 if the predicate never returned true.
 	 */
 	int findLast(std::function<bool(int, const T &)> predicate) const {
-		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
 			if (predicate(i, array_data.at(i))) {
 				return i;
 			}
