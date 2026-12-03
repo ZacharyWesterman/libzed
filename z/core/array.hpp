@@ -441,6 +441,115 @@ public:
 	}
 
 	/**
+	 * @brief Find the last index of a given object in the array.
+	 *
+	 * Locates the desired index using a linear search.
+	 *
+	 * @param object the object to search for.
+	 *
+	 * @return The last index that the object was found at.
+	 * @b -1 if it was not found.
+	 */
+	int findLast(const T &object) const {
+		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+			if (eq(array_data.at(i), object)) {
+				return i;
+			}
+		}
+		return -1;
+	}
+
+	/**
+	 * @brief Find the index of the last element in the array that satisfies a given predicate.
+	 *
+	 * Locates the desired index using a linear search,
+	 * as the search condition may not be ordered in the same way the elements are.
+	 *
+	 * @param predicate The predicate to run on each element.
+	 *
+	 * @return The last index where the predicate returned true.
+	 * @b -1 if the predicate never returned true.
+	 */
+	int findLast(std::function<bool(const T &)> predicate) const {
+		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+			if (predicate(array_data.at(i))) {
+				return i;
+			}
+		}
+
+		return -1;
+	}
+
+	/**
+	 * @brief Find the index of the last element in the array that satisfies a given predicate.
+	 *
+	 * Locates the desired index using a linear search,
+	 * as the search condition may not be ordered in the same way the elements are.
+	 *
+	 * @param predicate The predicate to run on each pair of index and element.
+	 *
+	 * @return The last index where the predicate returned true.
+	 * @b -1 if the predicate never returned true.
+	 */
+	int findLast(std::function<bool(int, const T &)> predicate) const {
+		for (int i = (int)array_data.size() - 1; i > 0; i--) {
+			if (predicate(i, array_data.at(i))) {
+				return i;
+			}
+		}
+
+		return -1;
+	}
+
+	/**
+	 * @brief Remove the last occurence of a given object from the array.
+	 *
+	 * If the object wasn't found, then no operation is performed.
+	 *
+	 * @param object The object to search for.
+	 * @returns True if the object was found and removed, false if not found.
+	 */
+	inline bool removeLast(const T &object) {
+		const auto ix = findLast(object);
+		if (ix > -1) {
+			remove(ix);
+		}
+		return ix > -1;
+	}
+
+	/**
+	 * @brief Remove the last element in the array that satisfies a given predicate.
+	 *
+	 * If the object wasn't found, then no operation is performed.
+	 *
+	 * @param predicate The predicate to run on each element.
+	 * @returns True if the object was found and removed, false if not found.
+	 */
+	inline bool removeLast(std::function<bool(const T &)> predicate) {
+		const auto ix = findLast(predicate);
+		if (ix > -1) {
+			remove(ix);
+		}
+		return ix > -1;
+	}
+
+	/**
+	 * @brief Remove the last element in the array that satisfies a given predicate.
+	 *
+	 * If the object wasn't found, then no operation is performed.
+	 *
+	 * @param predicate The predicate to run on each pair of index and element.
+	 * @returns True if the object was found and removed, false if not found.
+	 */
+	inline bool removeLast(std::function<bool(int, const T &)> predicate) {
+		const auto ix = findLast(predicate);
+		if (ix > -1) {
+			remove(ix);
+		}
+		return ix > -1;
+	}
+
+	/**
 	 * @brief Check if a given object is in the array.
 	 *
 	 * @param object the object to search for.
