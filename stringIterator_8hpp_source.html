@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.10</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.1</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -109,34 +109,31 @@ $(function(){initNavTree('stringIterator_8hpp_source.html','',''); });
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacez_1_1core.html">core</a> {</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">template</span> &lt;encoding E&gt;</div>
 <div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html">   17</a></span><span class="keyword">class </span><a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">stringIterator</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html">   17</a></span><span class="keyword">class </span><a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> {</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    uint8_t *data;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    uint32_t chr;</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">   29</a></span>    <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">stringIterator</a>(uint8_t *ptr, <span class="keywordtype">size_t</span> offset) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a7cadf7ee50f8a820e9440a10ec1a0a5d">   36</a></span>    <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">stringIterator</a> <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a7cadf7ee50f8a820e9440a10ec1a0a5d">operator++</a>() noexcept;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
-<div class="foldopen" id="foldopen00045" data-start="{" data-end="}">
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a8f9c9a3e4853b17037614186809e0384">   45</a></span>    <span class="keywordtype">bool</span> operator!=(const <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">stringIterator</a> &amp;other) const noexcept {</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordflow">return</span> data != other.data;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">size_t</span> offset;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">size_t</span> len;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">   31</a></span>    <span class="keyword">inline</span> <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a>(uint8_t *ptr, <span class="keywordtype">size_t</span> offset, <span class="keywordtype">size_t</span> len) noexcept : data(ptr), offset(offset), len(len) {}</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a7cadf7ee50f8a820e9440a10ec1a0a5d">   38</a></span>    <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a7cadf7ee50f8a820e9440a10ec1a0a5d">operator++</a>() noexcept;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a8f9c9a3e4853b17037614186809e0384">   47</a></span>    <span class="keywordtype">bool</span> operator!=(const <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> &amp;other) const noexcept {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordflow">return</span> offset &lt; other.offset;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    }</div>
 </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
-<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a9bba4fe915e1162ee1524851dec51e6a">   54</a></span>    <span class="keyword">const</span> uint32_t &amp;<a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a9bba4fe915e1162ee1524851dec51e6a">operator*</a>() const noexcept {</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">return</span> chr;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    }</div>
-</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1stringIterator.html#a7cd6ba50d3df069b2579d7f522e9f078">   56</a></span>    uint32_t <a class="code hl_function" href="classz_1_1core_1_1stringIterator.html#a7cd6ba50d3df069b2579d7f522e9f078">operator*</a>() const noexcept;</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>};</div>
 </div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>} <span class="comment">// namespace core</span></div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>} <span class="comment">// namespace z</span></div>
-<div class="ttc" id="aclassz_1_1core_1_1stringIterator_html_a0f114d9e406204643544a460e51931e1"><div class="ttname"><a href="classz_1_1core_1_1stringIterator.html#a0f114d9e406204643544a460e51931e1">z::core::stringIterator::stringIterator</a></div><div class="ttdeci">stringIterator(uint8_t *ptr, size_t offset) noexcept</div><div class="ttdoc">Constructor.</div></div>
 <div class="ttc" id="aclassz_1_1core_1_1stringIterator_html_a7cadf7ee50f8a820e9440a10ec1a0a5d"><div class="ttname"><a href="classz_1_1core_1_1stringIterator.html#a7cadf7ee50f8a820e9440a10ec1a0a5d">z::core::stringIterator::operator++</a></div><div class="ttdeci">stringIterator operator++() noexcept</div><div class="ttdoc">Increment the current character we&#39;re pointing to.</div></div>
-<div class="ttc" id="aclassz_1_1core_1_1stringIterator_html_a9bba4fe915e1162ee1524851dec51e6a"><div class="ttname"><a href="classz_1_1core_1_1stringIterator.html#a9bba4fe915e1162ee1524851dec51e6a">z::core::stringIterator::operator*</a></div><div class="ttdeci">const uint32_t &amp; operator*() const noexcept</div><div class="ttdoc">Dereference operator.</div><div class="ttdef"><b>Definition</b> stringIterator.hpp:54</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1stringIterator_html_a7cd6ba50d3df069b2579d7f522e9f078"><div class="ttname"><a href="classz_1_1core_1_1stringIterator.html#a7cd6ba50d3df069b2579d7f522e9f078">z::core::stringIterator::operator*</a></div><div class="ttdeci">uint32_t operator*() const noexcept</div><div class="ttdoc">Dereference operator.</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1stringIterator_html_ae9ec0a37f0a0354b9f26b16b2c49e37d"><div class="ttname"><a href="classz_1_1core_1_1stringIterator.html#ae9ec0a37f0a0354b9f26b16b2c49e37d">z::core::stringIterator::stringIterator</a></div><div class="ttdeci">stringIterator(uint8_t *ptr, size_t offset, size_t len) noexcept</div><div class="ttdoc">Constructor.</div><div class="ttdef"><b>Definition</b> stringIterator.hpp:31</div></div>
 <div class="ttc" id="aencoding_8hpp_html"><div class="ttname"><a href="encoding_8hpp.html">encoding.hpp</a></div></div>
 <div class="ttc" id="anamespacez_1_1core_html"><div class="ttname"><a href="namespacez_1_1core.html">z::core</a></div><div class="ttdoc">Section containing core functions and classes.</div></div>
 </div><!-- fragment --></div><!-- contents -->

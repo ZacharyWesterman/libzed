@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.12.10</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.1</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -107,22 +107,22 @@ $(function(){initNavTree('classz_1_1core_1_1stringIterator.html','','classz_1_1c
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a0f114d9e406204643544a460e51931e1" id="r_a0f114d9e406204643544a460e51931e1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f114d9e406204643544a460e51931e1">stringIterator</a> (uint8_t *ptr, size_t offset) noexcept</td></tr>
-<tr class="memdesc:a0f114d9e406204643544a460e51931e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
-<tr class="memitem:a7cadf7ee50f8a820e9440a10ec1a0a5d" id="r_a7cadf7ee50f8a820e9440a10ec1a0a5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a0f114d9e406204643544a460e51931e1">stringIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cadf7ee50f8a820e9440a10ec1a0a5d">operator++</a> () noexcept</td></tr>
+<tr class="memitem:ae9ec0a37f0a0354b9f26b16b2c49e37d" id="r_ae9ec0a37f0a0354b9f26b16b2c49e37d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> (uint8_t *ptr, size_t offset, size_t len) noexcept</td></tr>
+<tr class="memdesc:ae9ec0a37f0a0354b9f26b16b2c49e37d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="memitem:a7cadf7ee50f8a820e9440a10ec1a0a5d" id="r_a7cadf7ee50f8a820e9440a10ec1a0a5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cadf7ee50f8a820e9440a10ec1a0a5d">operator++</a> () noexcept</td></tr>
 <tr class="memdesc:a7cadf7ee50f8a820e9440a10ec1a0a5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increment the current character we're pointing to.  <br /></td></tr>
-<tr class="memitem:a8f9c9a3e4853b17037614186809e0384" id="r_a8f9c9a3e4853b17037614186809e0384"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f9c9a3e4853b17037614186809e0384">operator!=</a> (const <a class="el" href="#a0f114d9e406204643544a460e51931e1">stringIterator</a> &amp;other) const noexcept</td></tr>
+<tr class="memitem:a8f9c9a3e4853b17037614186809e0384" id="r_a8f9c9a3e4853b17037614186809e0384"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f9c9a3e4853b17037614186809e0384">operator!=</a> (const <a class="el" href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> &amp;other) const noexcept</td></tr>
 <tr class="memdesc:a8f9c9a3e4853b17037614186809e0384"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality operator.  <br /></td></tr>
-<tr class="memitem:a9bba4fe915e1162ee1524851dec51e6a" id="r_a9bba4fe915e1162ee1524851dec51e6a"><td class="memItemLeft" align="right" valign="top">const uint32_t &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bba4fe915e1162ee1524851dec51e6a">operator*</a> () const noexcept</td></tr>
-<tr class="memdesc:a9bba4fe915e1162ee1524851dec51e6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dereference operator.  <br /></td></tr>
+<tr class="memitem:a7cd6ba50d3df069b2579d7f522e9f078" id="r_a7cd6ba50d3df069b2579d7f522e9f078"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cd6ba50d3df069b2579d7f522e9f078">operator*</a> () const noexcept</td></tr>
+<tr class="memdesc:a7cd6ba50d3df069b2579d7f522e9f078"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dereference operator.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt;<br />
 class z::core::stringIterator&lt; E &gt;</div><p>A class for iterating over each character in a string. </p>
 <p>Since some string encoding schemes (i.e. UTF-8) have multi-character sequences That represent a single "character", this iterator allows for looping over each character in strings of different encoding identically. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a0f114d9e406204643544a460e51931e1" name="a0f114d9e406204643544a460e51931e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f114d9e406204643544a460e51931e1">&#9670;&#160;</a></span>stringIterator()</h2>
+<a id="ae9ec0a37f0a0354b9f26b16b2c49e37d" name="ae9ec0a37f0a0354b9f26b16b2c49e37d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">&#9670;&#160;</a></span>stringIterator()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,12 +140,17 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -155,6 +160,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <table class="params">
     <tr><td class="paramname">ptr</td><td>Pointer to the string data. </td></tr>
     <tr><td class="paramname">offset</td><td>The current index in the string data. </td></tr>
+    <tr><td class="paramname">len</td><td>The length of the string data. </td></tr>
   </table>
   </dd>
 </dl>
@@ -176,7 +182,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
         <tr>
           <td class="memname">bool <a class="el" href="classz_1_1core_1_1stringIterator.html">z::core::stringIterator</a>&lt; E &gt;::operator!= </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a0f114d9e406204643544a460e51931e1">stringIterator</a>&lt; E &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a>&lt; E &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -198,8 +204,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="a9bba4fe915e1162ee1524851dec51e6a" name="a9bba4fe915e1162ee1524851dec51e6a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9bba4fe915e1162ee1524851dec51e6a">&#9670;&#160;</a></span>operator*()</h2>
+<a id="a7cd6ba50d3df069b2579d7f522e9f078" name="a7cd6ba50d3df069b2579d7f522e9f078"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cd6ba50d3df069b2579d7f522e9f078">&#9670;&#160;</a></span>operator*()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -210,7 +216,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const uint32_t &amp; <a class="el" href="classz_1_1core_1_1stringIterator.html">z::core::stringIterator</a>&lt; E &gt;::operator* </td>
+          <td class="memname">uint32_t <a class="el" href="classz_1_1core_1_1stringIterator.html">z::core::stringIterator</a>&lt; E &gt;::operator* </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -218,7 +224,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -240,7 +246,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a0f114d9e406204643544a460e51931e1">stringIterator</a> <a class="el" href="classz_1_1core_1_1stringIterator.html">z::core::stringIterator</a>&lt; E &gt;::operator++ </td>
+          <td class="memname"><a class="el" href="#ae9ec0a37f0a0354b9f26b16b2c49e37d">stringIterator</a> <a class="el" href="classz_1_1core_1_1stringIterator.html">z::core::stringIterator</a>&lt; E &gt;::operator++ </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
