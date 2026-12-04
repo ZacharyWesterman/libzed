@@ -5,13 +5,13 @@ namespace z {
 namespace file {
 
 zstring read(const zpath &filename) {
-	std::ifstream file(filename.cstring());
+	std::ifstream file(filename.cstring(), std::ios::binary);
 
 	if (!file) {
 		throw unreadable(filename);
 	}
 
-	return zstring().readall(file).trimIn('\n');
+	return zstring().readall(file);
 }
 
 } // namespace file
