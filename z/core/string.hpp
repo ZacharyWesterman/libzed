@@ -1553,7 +1553,7 @@ public:
 	 * @return An iterator on the first character in the string.
 	 */
 	stringIterator<E> begin() const noexcept override {
-		return stringIterator<E>(data, 0, data_len);
+		return stringIterator<E>(data, 0, character_ct);
 	}
 
 	/**
@@ -1565,7 +1565,7 @@ public:
 	 * @return An iterator after the last character in the string.
 	 */
 	stringIterator<E> end() const noexcept override {
-		return stringIterator<E>(data, data_len, data_len);
+		return stringIterator<E>(data, character_ct, character_ct);
 	}
 
 #ifdef __has_include

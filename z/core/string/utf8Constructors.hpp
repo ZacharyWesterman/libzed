@@ -29,7 +29,7 @@ string<utf8>::string(wchar_t chr) noexcept {
 	int len = toUTF8(data, chr);
 	data[len] = 0;
 
-	character_ct = 1;
+	character_ct = len;
 }
 
 template <>
@@ -40,7 +40,7 @@ string<utf8>::string(const uint32_t &chr) noexcept {
 	int len = toUTF8(data, chr);
 	data[len] = 0;
 
-	character_ct = 1;
+	character_ct = len;
 }
 
 template <>

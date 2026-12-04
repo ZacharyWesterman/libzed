@@ -96,10 +96,10 @@ uint32_t string<utf8>::at(int index) const noexcept {
 /// operators
 template <>
 string<utf8> &string<utf8>::operator+=(const string<utf8> &other) noexcept {
-	int new_size = data_len + other.data_len + 1;
+	int new_size = character_ct + other.character_ct + 1;
 	this->increase(new_size);
 
-	for (int i = 0; i < other.data_len; i++) {
+	for (int i = 0; i < other.character_ct; i++) {
 		data[character_ct + i] = other.data[i];
 	}
 	data[new_size - 1] = 0;
