@@ -572,7 +572,55 @@ int string<utf8>::length() const noexcept {
 
 template <>
 string<utf8> string<utf8>::substr(int index, int count) const noexcept {
-	return string<utf8>(string<utf32>(*this).substr(index, count));
+	string<utf8> result;
+
+	if (index < 0) {
+		index += character_ct;
+	}
+
+	if (count < 0) {
+		if (index >= character_ct) {
+			index = character_ct - 1;
+		}
+		if (index < 0) {
+			return result;
+		}
+
+		count = -count;
+		if (count > (character_ct - index)) {
+			count = character_ct - index;
+		}
+		result.increase(count);
+
+		int beg = index - count + 1;
+		for (int i = beg; i <= index; i++) {
+			result.data[index - i] = data[i];
+		}
+		result.data[count] = 0;
+		result.character_ct = count;
+	} else if (count) {
+		if (index >= character_ct) {
+			return result;
+		}
+		if (index < 0) {
+			index = 0;
+		}
+
+		if (count > (character_ct - index)) {
+			count = character_ct - index;
+		}
+		result.increase(count);
+
+		int end = index + count;
+		for (int i = index; i < end; i++) {
+			result.data[i - index] = data[i];
+		}
+
+		result.data[count] = 0;
+		result.character_ct = count;
+	}
+
+	return result;
 }
 
 template <>
