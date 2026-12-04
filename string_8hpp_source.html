@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.3</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.5</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -666,13 +666,13 @@ $(function(){initNavTree('string_8hpp_source.html','',''); });
 <div class="line"><a id="l01546" name="l01546"></a><span class="lineno"> 1546</span></div>
 <div class="foldopen" id="foldopen01555" data-start="{" data-end="}">
 <div class="line"><a id="l01555" name="l01555"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1string.html#a9e7221c8193852126febe812132eaa86"> 1555</a></span>    <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a> <a class="code hl_function" href="classz_1_1core_1_1string.html#a9e7221c8193852126febe812132eaa86">begin</a>() const noexcept<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l01556" name="l01556"></a><span class="lineno"> 1556</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a>(data, 0, data_len);</div>
+<div class="line"><a id="l01556" name="l01556"></a><span class="lineno"> 1556</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a>(data, 0, character_ct * charSize());</div>
 <div class="line"><a id="l01557" name="l01557"></a><span class="lineno"> 1557</span>    }</div>
 </div>
 <div class="line"><a id="l01558" name="l01558"></a><span class="lineno"> 1558</span></div>
 <div class="foldopen" id="foldopen01567" data-start="{" data-end="}">
 <div class="line"><a id="l01567" name="l01567"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1string.html#a4f4aebe7cc1f04c303fa6c402212f675"> 1567</a></span>    <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a> <a class="code hl_function" href="classz_1_1core_1_1string.html#a4f4aebe7cc1f04c303fa6c402212f675">end</a>() const noexcept<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l01568" name="l01568"></a><span class="lineno"> 1568</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a>(data, data_len, data_len);</div>
+<div class="line"><a id="l01568" name="l01568"></a><span class="lineno"> 1568</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1stringIterator.html">stringIterator&lt;E&gt;</a>(data, character_ct * charSize(), character_ct * charSize());</div>
 <div class="line"><a id="l01569" name="l01569"></a><span class="lineno"> 1569</span>    }</div>
 </div>
 <div class="line"><a id="l01570" name="l01570"></a><span class="lineno"> 1570</span> </div>
