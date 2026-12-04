@@ -1,7 +1,6 @@
 #pragma once
 
 #include <complex>
-#include <cstring>
 #include <functional>
 #include <initializer_list>
 #include <type_traits>
@@ -408,6 +407,12 @@ public:
 	 * single-byte format. `NULL` otherwise.
 	 */
 	const char *cstring() const noexcept;
+
+#if __cplusplus >= 202002L
+	inline const char8_t *unicode() const noexcept {
+		return (const char8_t *)cstring();
+	}
+#endif
 
 	/**
 	 * @brief Get the two-byte cstring pointer.
@@ -1548,7 +1553,7 @@ public:
 	 * @return An iterator on the first character in the string.
 	 */
 	stringIterator<E> begin() const noexcept override {
-		return stringIterator<E>(data, 0);
+		return stringIterator<E>(data, 0, character_ct);
 	}
 
 	/**
@@ -1560,7 +1565,7 @@ public:
 	 * @return An iterator after the last character in the string.
 	 */
 	stringIterator<E> end() const noexcept override {
-		return stringIterator<E>(data, character_ct);
+		return stringIterator<E>(data, character_ct, character_ct);
 	}
 
 #ifdef __has_include

@@ -17,7 +17,8 @@ template <encoding E>
 class stringIterator {
 private:
 	uint8_t *data;
-	uint32_t chr;
+	size_t offset;
+	size_t len;
 
 public:
 	/**
@@ -25,8 +26,9 @@ public:
 	 *
 	 * @param ptr Pointer to the string data.
 	 * @param offset The current index in the string data.
+	 * @param len The length of the string data.
 	 */
-	stringIterator(uint8_t *ptr, size_t offset) noexcept;
+	inline stringIterator(uint8_t *ptr, size_t offset, size_t len) noexcept : data(ptr), offset(offset), len(len) {}
 
 	/**
 	 * @brief Increment the current character we're pointing to.
@@ -43,7 +45,7 @@ public:
 	 * @return True if this and other are pointing to the same character in the same string, false otherwise.
 	 */
 	bool operator!=(const stringIterator &other) const noexcept {
-		return data != other.data;
+		return offset < other.offset;
 	}
 
 	/**
@@ -51,9 +53,7 @@ public:
 	 *
 	 * @return The current character this iterator is pointing to, converted to UTF 32.
 	 */
-	const uint32_t &operator*() const noexcept {
-		return chr;
-	}
+	uint32_t operator*() const noexcept;
 };
 } // namespace core
 } // namespace z
