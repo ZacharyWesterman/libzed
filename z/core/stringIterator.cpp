@@ -1,5 +1,6 @@
 #include "stringIterator.hpp"
 #include "charFunctions.hpp"
+#include <iostream>
 
 namespace z {
 namespace core {
@@ -18,7 +19,7 @@ stringIterator<utf16> stringIterator<utf16>::operator++() noexcept {
 
 template <>
 stringIterator<utf8> stringIterator<utf8>::operator++() noexcept {
-	auto ct = lenFromUTF8(data);
+	auto ct = lenFromUTF8(&data[offset]);
 	offset += ct ? ct : 1;
 	if (offset > len) {
 		offset = len;
