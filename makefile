@@ -111,15 +111,14 @@ endif
 #Show all warnings & handle exceptions,
 #Let compiler know we're making a library,
 #And separate the data & function sections so that unused symbols can be stripped.
+#Also, some versions of GCC will falsely complain about "writing 1 byte into a region of size 0". Disable this warning with `-Wno-stringop-overflow`.
 CCFLAGS = -std=$(STD) $(CCTARGET) \
 	-W -Wall -Wextra -Wno-psabi -Werror \
+	-Wno-stringop-overflow \
 	-pedantic -fexceptions \
 	-fPIC \
 	-fdata-sections -ffunction-sections \
 	$(EXTRA_CFLAGS)
-
-#Some versions of GCC will falsely complain about "writing 1 byte into a region of size 0". Disable this warning.
-Z_STRING_FLAGS = -Wno-stringop-overflow
 
 LFLAGS = -shared $(CCTARGET) $(EXTRA_LFLAGS)
 
@@ -231,7 +230,7 @@ $(STATIC_LIB): $(OBJS)
 	$(CC) $(CCFLAGS) -MMD -MP -o $@ -c $<
 
 z/core/string.o: z/core/string.cpp z/core/string.hpp $(wildcard z/core/string/*.hpp)
-	$(CC) $(CCFLAGS) $(Z_STRING_FLAGS) -MMD -MP -o $@ -c $<
+	$(CC) $(CCFLAGS) -MMD -MP -o $@ -c $<
 
 z/file/library.o: z/file/library.cpp z/file/library.hpp
 	$(CC) $(CCFLAGS) -MMD -MP -o $@ -c $<
