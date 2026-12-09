@@ -1,12 +1,7 @@
 #include "list.hpp"
+#include <filesystem>
 
-#if defined(__linux__)
-#include <dirent.h>
-#elif defined(_WIN32)
-#include <windows.h>
-#else
-#warning file::list is incompatible with this OS! Please create a pull request or open an issue on GitHub.
-#endif
+namespace fs = std::filesystem;
 
 namespace z {
 namespace file {
@@ -15,19 +10,10 @@ namespace file {
  * @brief State management struct for directory scanning generators.
  */
 struct dirscan {
-#if defined(__linux__)
-	/// Directory handle.
-	DIR *dpdf;
-	/// File handle.
-	dirent *epdf;
-	/// The file type to filter by.
+	/// The directory iterator.
+	fs::directory_iterator iter;
+	/// The type of file to list.
 	zpath fileType;
-#elif defined(_WIN32)
-	/// Directory handle.
-	WIN32_FIND_DATA fd;
-	/// File handle.
-	HANDLE hFind;
-#endif
 	/// Whether to include hidden files in the output.
 	bool showAll;
 	/// Whether the directory has been opened yet.
@@ -45,58 +31,12 @@ core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileT
 		searchPath += "/";
 	}
 
-#if defined(_WIN32)
-	searchPath += "/*.";
-	searchPath += fileType;
-
-	WIN32_FIND_DATA fd;
-	HANDLE hFind = FindFirstFile(searchPath.cstring(), &fd);
-
 	return core::generator<zpath, dirscan *>(
 		new dirscan{
-			fd,
-			hFind,
-			false,
-			showAll,
-		},
-		[](auto &state) -> std::optional<zstring> {
-			if (!state) {
-				return {};
-			}
-			state->used = true;
-
-			while (state->hFind != INVALID_HANDLE_VALUE) {
-				if (state->fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
-					FindNextFile(state->hFind, &state->fd);
-					continue;
-				}
-
-				if (!state->showAll && state->fd.cFileName[0] == '.') {
-					continue;
-				}
-
-				const zpath filename(state->fd.cFileName);
-				FindNextFile(state->hFind, &state->fd);
-
-				return filename;
-			}
-
-			if (state->hFind != INVALID_HANDLE_VALUE) {
-				FindClose(state->hFind);
-				state->hFind = INVALID_HANDLE_VALUE;
-			}
-			delete state;
-			state = nullptr;
-			return {};
-		});
-#else
-	return core::generator<zpath, dirscan *>(
-		new dirscan{
-			opendir((char *)searchPath.cstring()),
-			nullptr,
+			fs::directory_iterator(searchPath.cstring()),
 			fileType,
-			false,
 			showAll,
+			false,
 		},
 		[](auto &state) -> std::optional<zstring> {
 			if (!state) {
@@ -104,34 +44,33 @@ core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileT
 			}
 			state->used = true;
 
-			// Get the next file
-			while (state->dpdf && (state->epdf = readdir(state->dpdf))) {
-				if (state->epdf->d_type == DT_DIR) {
+			while (true) {
+				if (state->iter == end(state->iter)) {
+					delete state;
+					state = nullptr;
+					return {};
+				}
+
+				const auto entry = *state->iter;
+				state->iter++;
+
+				if (entry.is_directory()) {
 					continue;
 				}
 
-				const zpath filename(state->epdf->d_name);
-
-				if (state->fileType != '*' && !filename.endsWith('.'_zs + state->fileType)) {
-					continue;
-				}
+				const zpath filename = entry.path().string();
 
 				if (!state->showAll && filename[0] == '.') {
 					continue;
 				}
 
+				if (state->fileType != '*' && !filename.endsWith('.'_zs + state->fileType)) {
+					continue;
+				}
+
 				return filename;
 			}
-
-			if (state->dpdf) {
-				closedir(state->dpdf);
-				state->dpdf = nullptr;
-			}
-			delete state;
-			state = nullptr;
-			return {};
 		});
-#endif
 }
 
 core::generator<zpath, dirscan *> listDirs(const zpath &dir, bool showAll) noexcept {
@@ -145,57 +84,12 @@ core::generator<zpath, dirscan *> listDirs(const zpath &dir, bool showAll) noexc
 		searchPath += "/";
 	}
 
-#if defined(_WIN32)
-	searchPath += "/*";
-
-	WIN32_FIND_DATA fd;
-	HANDLE hFind = FindFirstFile(searchPath.cstring(), &fd);
-
 	return core::generator<zpath, dirscan *>(
 		new dirscan{
-			fd,
-			hFind,
-			false,
-			showAll,
-		},
-		[](auto &state) -> std::optional<zstring> {
-			if (!state) {
-				return {};
-			}
-			state->used = true;
-
-			while (state->hFind != INVALID_HANDLE_VALUE) {
-				if (state->fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
-					FindNextFile(state->hFind, &state->fd);
-					continue;
-				}
-
-				if (!state->showAll && state->fd.cFileName[0] == '.') {
-					continue;
-				}
-
-				const zpath filename(state->fd.cFileName);
-				FindNextFile(state->hFind, &state->fd);
-
-				return filename;
-			}
-
-			if (state->hFind != INVALID_HANDLE_VALUE) {
-				FindClose(state->hFind);
-				state->hFind = INVALID_HANDLE_VALUE;
-			}
-			delete state;
-			state = nullptr;
-			return {};
-		});
-#else
-	return core::generator<zpath, dirscan *>(
-		new dirscan{
-			opendir((char *)searchPath.cstring()),
-			nullptr,
+			fs::directory_iterator(searchPath.cstring()),
 			"",
-			false,
 			showAll,
+			false,
 		},
 		[](auto &state) -> std::optional<zstring> {
 			if (!state) {
@@ -203,13 +97,21 @@ core::generator<zpath, dirscan *> listDirs(const zpath &dir, bool showAll) noexc
 			}
 			state->used = true;
 
-			// Get the next file
-			while (state->dpdf && (state->epdf = readdir(state->dpdf))) {
-				if (state->epdf->d_type != DT_DIR) {
+			while (true) {
+				if (state->iter == end(state->iter)) {
+					delete state;
+					state = nullptr;
+					return {};
+				}
+
+				const auto entry = *state->iter;
+				state->iter++;
+
+				if (!entry.is_directory()) {
 					continue;
 				}
 
-				const zpath filename(state->epdf->d_name);
+				const zpath filename = entry.path().string();
 
 				if (!state->showAll && filename[0] == '.') {
 					continue;
@@ -217,16 +119,7 @@ core::generator<zpath, dirscan *> listDirs(const zpath &dir, bool showAll) noexc
 
 				return filename;
 			}
-
-			if (state->dpdf) {
-				closedir(state->dpdf);
-				state->dpdf = nullptr;
-			}
-			delete state;
-			state = nullptr;
-			return {};
 		});
-#endif
 }
 
 } // namespace file
