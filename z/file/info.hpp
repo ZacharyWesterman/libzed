@@ -8,7 +8,7 @@
 #elif defined(__linux__)
 #define _stat stat
 #else
-#error file::info is incompatible with this OS! Please create a pull request or open an issue on GitHub.
+#warning file::info is incompatible with this OS! Please create a pull request or open an issue on GitHub.
 #endif
 
 namespace z {
