@@ -61,7 +61,7 @@ TGT := windows
 CC = i686-w64-mingw32-g++
 else
 ifneq ($(filter $(TGT),web webasm webassembly),)
-TGT := web
+TGT := webassembly
 CC = em++
 else
 
@@ -106,6 +106,10 @@ BITS = 64
 else
 ifeq ($(findstring i686,$(ARCH)),i686)
 BITS = 32
+else
+ifeq ($(findstring wasm,$(ARCH)),wasm)
+BITS = 64
+endif
 endif
 endif
 ifeq ($(BITS),)
@@ -121,7 +125,7 @@ endif
 #And separate the data & function sections so that unused symbols can be stripped.
 #Also, some versions of GCC will falsely complain about "writing 1 byte into a region of size 0". Disable this warning with `-Wno-stringop-overflow`.
 CCFLAGS = -std=$(STD) $(CCTARGET)
-ifneq ($(TGT),web)
+ifneq ($(TGT),webassembly)
 CCFLAGS += -W -Wall -Wextra -Wno-psabi -Werror -Wno-stringop-overflow
 endif
 CCFLAGS += -pedantic -fexceptions -fPIC \
@@ -164,13 +168,19 @@ RM = rm -f
 RMDIR = rm -rf
 endif
 
+ifeq ($(TGT),webassembly)
+AR = emar
+else
+AR = ar
+endif
+
 ifeq ($(OS),Windows_NT)
 RMOBJS = $(subst /,\,$(OBJS))
 SHARED_LIB = $(LIBNAME).dll
 else
 # link to std::filesystem if c++17 and linux
 ifneq (,$(findstring $(STD),c++17 gnu++17 c++20 gnu++20 c++23 gnu++23 c++26 gnu++26))
-ifneq ($(TGT),web)
+ifneq ($(TGT),webassembly)
 LFLAGS += -lstdc++fs
 endif
 endif
@@ -231,7 +241,7 @@ $(SHARED_LIB): $(OBJS)
 	$(LN) -o $@ $^ $(LFLAGS)
 
 $(STATIC_LIB): $(OBJS)
-	ar rcs $@ $^
+	$(AR) rcs $@ $^
 	ranlib $@
 
 -include $(DEPENDS)
