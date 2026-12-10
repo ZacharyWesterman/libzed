@@ -3,7 +3,7 @@
 #include <stdio.h>
 #if defined(_WIN32)
 #include <direct.h>
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #include <unistd.h>
 #define _chdir ::chdir
 #else

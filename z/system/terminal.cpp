@@ -3,7 +3,7 @@
 
 #if defined(_WIN32)
 #include <windows.h>
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #include <sys/ioctl.h>
 #include <unistd.h>
 #else
@@ -26,7 +26,7 @@ termsize terminal(const std::ostream &stream) noexcept {
 		csbi.srWindow.Right - csbi.srWindow.Left + 1,
 		csbi.srWindow.Bottom - csbi.srWindow.Top + 1,
 	};
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	auto FILE_HANDLE = (&stream == &std::cout) ? STDOUT_FILENO : STDERR_FILENO;
 	winsize w;
 	ioctl(FILE_HANDLE, TIOCGWINSZ, &w);

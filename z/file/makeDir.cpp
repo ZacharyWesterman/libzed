@@ -1,6 +1,6 @@
 #include "makeDir.hpp"
 
-#if defined(__linux__)
+#if defined(__linux__) || defined(__wasm__)
 #include <sys/stat.h>
 #elif defined(_WIN32)
 #include <direct.h>
@@ -11,7 +11,7 @@
 namespace z {
 namespace file {
 bool makeDir(const zpath &dir) noexcept {
-#if defined(__linux__)
+#if defined(__linux__) || defined(__wasm__)
 	return (mkdir((char *)dir.cstring(), S_IRWXU | S_IRWXG | S_IROTH | S_IXOTH) < 0);
 #elif defined(_WIN32)
 	return (_mkdir((char *)dir.cstring()) < 0);

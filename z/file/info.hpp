@@ -5,7 +5,7 @@
 #include <sys/stat.h>
 
 #if defined(_WIN32)
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #define _stat stat
 #else
 #warning file::info is incompatible with this OS! Please create a pull request or open an issue on GitHub.

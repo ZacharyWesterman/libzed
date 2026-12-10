@@ -2,7 +2,7 @@
 
 #if defined(_WIN32)
 #include <windows.h>
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #include <unistd.h>
 #define _getcwd getcwd
 #else
@@ -15,7 +15,7 @@ zpath executable() noexcept {
 	char buf[FILENAME_MAX + 1];
 #if defined(_WIN32)
 	long length = GetModuleFileNameA(nullptr, buf, FILENAME_MAX);
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	size_t length = readlink("/proc/self/exe", buf, FILENAME_MAX);
 #endif
 	buf[length] = '\0';

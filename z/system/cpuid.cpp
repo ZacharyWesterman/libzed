@@ -1,13 +1,15 @@
 #include "cpuid.hpp"
 
-#if !defined(__arm__) && !defined(__aarch64__)
+#if !defined(__arm__) && !defined(__aarch64__) && !defined(__wasm__)
 #include <cpuid.h>
 #endif
 
 namespace z {
 namespace system {
 void cpuid::det_vendor() noexcept {
-#if defined(__arm__) || defined(__aarch64__)
+#if defined(__wasm__)
+	_vendor = "WASM";
+#elif defined(__arm__) || defined(__aarch64__)
 	_vendor = "ARM";
 #else
 	uint32_t eax(0), ebx(0), ecx(0), edx(0);
@@ -37,7 +39,7 @@ void cpuid::det_vendor() noexcept {
 }
 
 void cpuid::det_cpu() noexcept {
-#if defined(__arm__) || defined(__aarch64__)
+#if defined(__wasm__) || defined(__arm__) || defined(__aarch64__)
 	_cpus = 1;
 	_cores = 1;
 #else

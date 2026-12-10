@@ -2,7 +2,7 @@
 
 #if defined(_WIN32)
 #include <windows.h>
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #include <limits.h>
 #include <stdlib.h>
 #else
@@ -16,7 +16,7 @@ zpath path(const zpath &filePath) noexcept {
 	char fullPath[MAX_PATH];
 
 	(void)GetFullPathName((const char *)filePath.cstring(), MAX_PATH, fullPath, NULL);
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	char fullPath[PATH_MAX];
 	char *ignored __attribute__((unused));
 	ignored = realpath((const char *)filePath.cstring(), fullPath);

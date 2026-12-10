@@ -50,19 +50,27 @@ ifneq ($(filter $(TGT),lin nix linux),)
 TGT :=
 endif
 
-#If we're cross-compiling for Windows.
+# 64-bit Windows
 ifneq ($(filter $(TGT),win64 win windows),)
+TGT := windows
 CC = x86_64-w64-mingw32-g++
 else
+# 32-bit Windows
 ifeq ($(TGT),win32)
+TGT := windows
 CC = i686-w64-mingw32-g++
 else
+ifneq ($(filter $(TGT),web webasm webassembly),)
+TGT := web
+CC = em++
+else
 
-#If not windows and not linux, error.
+#If not Windows, Linux or Webassembly, error.
 ifneq ($(TGT),)
-$(error ERROR: Invalid `TARGET=...` flag. Should be one of `win64`, `win32`, or `linux`)
+$(error ERROR: Invalid `TARGET=...` flag. Should be one of `win64`, `win32`, `linux`, or `web`)
 endif
 
+endif
 endif
 endif
 
@@ -112,11 +120,11 @@ endif
 #Let compiler know we're making a library,
 #And separate the data & function sections so that unused symbols can be stripped.
 #Also, some versions of GCC will falsely complain about "writing 1 byte into a region of size 0". Disable this warning with `-Wno-stringop-overflow`.
-CCFLAGS = -std=$(STD) $(CCTARGET) \
-	-W -Wall -Wextra -Wno-psabi -Werror \
-	-Wno-stringop-overflow \
-	-pedantic -fexceptions \
-	-fPIC \
+CCFLAGS = -std=$(STD) $(CCTARGET)
+ifneq ($(TGT),web)
+CCFLAGS += -W -Wall -Wextra -Wno-psabi -Werror -Wno-stringop-overflow
+endif
+CCFLAGS += -pedantic -fexceptions -fPIC \
 	-fdata-sections -ffunction-sections \
 	$(EXTRA_CFLAGS)
 
@@ -161,8 +169,10 @@ RMOBJS = $(subst /,\,$(OBJS))
 SHARED_LIB = $(LIBNAME).dll
 else
 # link to std::filesystem if c++17 and linux
-ifneq (,$(findstring $(STD),c++17 gnu++17 c++20 gnu++20))
+ifneq (,$(findstring $(STD),c++17 gnu++17 c++20 gnu++20 c++23 gnu++23 c++26 gnu++26))
+ifneq ($(TGT),web)
 LFLAGS += -lstdc++fs
+endif
 endif
 LFLAGS += -ldl
 RMOBJS = $(OBJS)

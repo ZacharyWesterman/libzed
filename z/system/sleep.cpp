@@ -1,6 +1,6 @@
 #include "sleep.hpp"
 
-#if defined(__linux__)
+#if defined(__linux__) || defined(__wasm__)
 #include <unistd.h>
 #elif defined(_WIN32)
 #include <windows.h>
@@ -13,7 +13,7 @@ namespace system {
 void sleep(double ms) noexcept {
 #if defined(_WIN32)
 	Sleep(ms);
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	usleep(ms * 1000);
 #endif
 }

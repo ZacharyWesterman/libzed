@@ -42,21 +42,40 @@ Windows:
 - libzed-win.a (static)
 - libzed.dll (dynamic)
 
+Webassembly:
+
+- libzed-web.a (static)
+- libzed-web.so (dynamic)
+
 All operating systems:
 
 - libzed-headers.zip (dev interface)
 " > build/release-notes.txt
 
+info "Building for Linux..."
+make clean &>/dev/null
+make TARGET=linux -j"$(nproc)" static dynamic headers >/dev/null
+mv libzed-headers.zip libzed.a build/
+mv -- *.so build/libzed.so
+
 info "Building for Windows..."
 make clean &>/dev/null
-make TARGET=win64 -j"$(nproc)" static dynamic &>/dev/null
+make TARGET=win64 -j"$(nproc)" static dynamic >/dev/null
 mv libzed.a build/libzed-win.a
 mv zed.dll build/
 
-info "Building for Linux..."
-make clean &>/dev/null
-make TARGET=linux -j"$(nproc)" static dynamic headers &>/dev/null
-mv libzed-headers.zip libzed.a build/
-mv -- *.so build/libzed.so
+if command -V em++ &>/dev/null || command -V webenv &>/dev/null; then
+    info "Building for Webassembly..."
+    make clean &>/dev/null
+    if command -V em++ &>/dev/null; then
+        make TARGET=web -j"$(nproc)" static dynamic >/dev/null
+    else
+        webenv make TARGET=web -j"$(nproc)" static dynamic >/dev/null
+    fi
+    mv -- *.so build/libzed-web.so
+    mv libzed.a build/libzed-web.a
+else
+    info "Webassembly build not available, skipping."
+fi
 
 info 'Done! Output files are stored in ./build/'

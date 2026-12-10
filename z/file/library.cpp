@@ -4,7 +4,7 @@
 
 #if defined(_WIN32)
 #include <windows.h>
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 #include <dlfcn.h>
 #else
 #warning file::library is incompatible with target OS! Please create a pull request or open an issue on GitHub.
@@ -31,7 +31,7 @@ bool library::load(const zpath &fileName, bool autoExtension) noexcept {
 	}
 	lib_ptr = (void *)LoadLibrary((char *)fname.cstring());
 	return (bool)lib_ptr;
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	if (autoExtension) {
 		fname.append(".so");
 	}
@@ -52,7 +52,7 @@ bool library::unload() noexcept {
 	} else {
 		return true;
 	}
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	if (lib_ptr) {
 		bool result = !dlclose(lib_ptr);
 		lib_ptr = nullptr;
@@ -79,7 +79,7 @@ void *library::getRawSymbol(const zpath &symbol_name) noexcept {
 	if (lib_ptr) {
 		symbol_pointer = (void *)GetProcAddress((HMODULE)lib_ptr, (const char *)symbol_name.cstring());
 	}
-#elif defined(__linux__)
+#elif defined(__linux__) || defined(__wasm__)
 	if (lib_ptr) {
 		symbol_pointer = dlsym(lib_ptr, (const char *)symbol_name.cstring());
 	}
