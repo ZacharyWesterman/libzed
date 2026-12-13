@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.12</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.13</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -327,12 +327,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> () noexcept
 <tr class="memdesc:aac2d440a910caf4f4bc2b8d6e503ea0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Less-than comparison.  <br /></td></tr>
 <tr class="memitem:ac882ad90bd12339c690e2978a06e1ed4" id="r_ac882ad90bd12339c690e2978a06e1ed4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac882ad90bd12339c690e2978a06e1ed4">operator&lt;=</a> (const <a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp;other) const noexcept</td></tr>
 <tr class="memdesc:ac882ad90bd12339c690e2978a06e1ed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Less-than or equal comparison.  <br /></td></tr>
-<tr class="memitem:acf1dfdbb3edc08ceda8bd1c5763df214" id="r_acf1dfdbb3edc08ceda8bd1c5763df214"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf1dfdbb3edc08ceda8bd1c5763df214">read</a> (std::istream &amp;stream, uint32_t delim=0) noexcept</td></tr>
-<tr class="memdesc:acf1dfdbb3edc08ceda8bd1c5763df214"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read string data from a stream until the given delimiter is encountered.  <br /></td></tr>
-<tr class="memitem:a4d740a2849ffb1ce941d0c1e8610a434" id="r_a4d740a2849ffb1ce941d0c1e8610a434"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d740a2849ffb1ce941d0c1e8610a434">readln</a> (std::istream &amp;stream) noexcept</td></tr>
-<tr class="memdesc:a4d740a2849ffb1ce941d0c1e8610a434"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read string data from a stream until a newline is encountered.  <br /></td></tr>
-<tr class="memitem:a9c11a8382545cf60d73e6b698476ef4e" id="r_a9c11a8382545cf60d73e6b698476ef4e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c11a8382545cf60d73e6b698476ef4e">readall</a> (std::istream &amp;stream) noexcept</td></tr>
-<tr class="memdesc:a9c11a8382545cf60d73e6b698476ef4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an entire stream's contents into this string.  <br /></td></tr>
 <tr class="memitem:a688c43a5c734afd91175627f9ed52172" id="r_a688c43a5c734afd91175627f9ed52172"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a688c43a5c734afd91175627f9ed52172">write</a> (std::ostream &amp;stream) const noexcept</td></tr>
 <tr class="memdesc:a688c43a5c734afd91175627f9ed52172"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write string data to a stream in that stream's encoding.  <br /></td></tr>
 <tr class="memitem:af2a16811f381346862dad279bdb8cd09" id="r_af2a16811f381346862dad279bdb8cd09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2a16811f381346862dad279bdb8cd09">writeln</a> (std::ostream &amp;stream) const noexcept</td></tr>
@@ -359,6 +353,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae15cbef274699bdde8e6dc795071497e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a string from a number with a fixed number of decimal places.  <br /></td></tr>
 <tr class="memitem:a3057fff2f65ef8a9939d2a4d00c7de4c" id="r_a3057fff2f65ef8a9939d2a4d00c7de4c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3057fff2f65ef8a9939d2a4d00c7de4c">numberFormat</a> (double value, int <a class="el" href="#ae15cbef274699bdde8e6dc795071497e">precision</a>=0, bool forcePrecision=false, char decimal='.', char thousands=',') noexcept</td></tr>
 <tr class="memdesc:a3057fff2f65ef8a9939d2a4d00c7de4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a string from a number with thousands separators.  <br /></td></tr>
+<tr class="memitem:ac870736ad2e0c7938afc5a3cfe8cc1d3" id="r_ac870736ad2e0c7938afc5a3cfe8cc1d3"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac870736ad2e0c7938afc5a3cfe8cc1d3">read</a> (std::istream &amp;stream, uint32_t delim=0) noexcept</td></tr>
+<tr class="memdesc:ac870736ad2e0c7938afc5a3cfe8cc1d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read string data from a stream until the given delimiter is encountered.  <br /></td></tr>
+<tr class="memitem:a10de0bba7da116346a8509b5fb635796" id="r_a10de0bba7da116346a8509b5fb635796"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10de0bba7da116346a8509b5fb635796">readln</a> (std::istream &amp;stream) noexcept</td></tr>
+<tr class="memdesc:a10de0bba7da116346a8509b5fb635796"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read string data from a stream until a newline is encountered.  <br /></td></tr>
+<tr class="memitem:a5ccd1f226499f3b7d35247aa5e922e54" id="r_a5ccd1f226499f3b7d35247aa5e922e54"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ccd1f226499f3b7d35247aa5e922e54">readall</a> (std::istream &amp;stream) noexcept</td></tr>
+<tr class="memdesc:a5ccd1f226499f3b7d35247aa5e922e54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an entire stream's contents into this string.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -372,7 +372,6 @@ Friends</h2></td></tr>
 class z::core::string&lt; E &gt;</div><p>A template class for character strings. </p>
 <p>This class focuses on how characters are encoded rather than character size. Possible encoding schemes are ASCII, UTF-8, UTF16, and UTF32.<br  />
  When characters are input or output, they are converted to or from their encoding scheme to a single UTF32 character. Thus, the "default" character type is <span class="tt">uint32_t</span>.</p>
-<p>Note this class is compatible with standard library streams, but also has <a class="el" href="#acf1dfdbb3edc08ceda8bd1c5763df214" title="Read string data from a stream until the given delimiter is encountered.">read()</a>, <a class="el" href="#a4d740a2849ffb1ce941d0c1e8610a434" title="Read string data from a stream until a newline is encountered.">readln()</a>, <a class="el" href="#a688c43a5c734afd91175627f9ed52172" title="Write string data to a stream in that stream&#39;s encoding.">write()</a>, <a class="el" href="#af2a16811f381346862dad279bdb8cd09" title="Write string data to a stream in its format, appending a newline.">writeln()</a> methods for interacting with core::stream objects (Useful if a specific encoding is strictly required).</p>
 <p>To keep string types short, you may append _u32, _u16, _u8, or _asc after any literals. For example, here are a few different ways to construct a UTF32 encoded string: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> str1 = <span class="stringliteral">&quot;hello world&quot;</span>_u32;</div>
 <div class="line"><span class="keyword">auto</span> str2 = L<span class="stringliteral">&quot;hello too!&quot;</span>_u32;</div>
 <div class="line"><span class="keyword">auto</span> str3 = <span class="charliteral">&#39;X&#39;</span>_u32;</div>
@@ -2725,8 +2724,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#adb98c8ecf3aa9a78a59d88cf2a94c7bc" title="Get the individual character count of the string.">chars()</a> </dd></dl>
 
 <p>Implements <a class="el" href="classz_1_1core_1_1arrayLike.html#a30c8a17bf72dfc917e57b2a7b0960cd5">z::core::arrayLike&lt; uint32_t, stringIterator&lt; utf8 &gt; &gt;</a>.</p>
-<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="regexConsole_8cpp-example.html#a1">regexConsole.cpp</a>.</dd>
-</dl>
 
 </div>
 </div>
@@ -3589,8 +3586,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="acf1dfdbb3edc08ceda8bd1c5763df214" name="acf1dfdbb3edc08ceda8bd1c5763df214"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acf1dfdbb3edc08ceda8bd1c5763df214">&#9670;&#160;</a></span>read()</h2>
+<a id="ac870736ad2e0c7938afc5a3cfe8cc1d3" name="ac870736ad2e0c7938afc5a3cfe8cc1d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac870736ad2e0c7938afc5a3cfe8cc1d3">&#9670;&#160;</a></span>read()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3601,7 +3598,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp; <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::read </td>
+          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::read </td>
           <td>(</td>
           <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
         </tr>
@@ -3613,13 +3610,13 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Read string data from a stream until the given delimiter is encountered. </p>
-<p>Reads until the delimiting character is encountered, or the stream is exhausted. If the delimiter is 0 or not given, the delimiter is assumed to be any white space character. Any data this string contains is wiped when this function is called.</p>
+<p>Reads until the delimiting character is encountered, or the stream is exhausted. If the delimiter is 0 or not given, the delimiter is assumed to be any white space character.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">stream</td><td>The stream to read from. </td></tr>
@@ -3627,12 +3624,12 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A reference to this string after reading. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The generated string. </dd></dl>
 
 </div>
 </div>
-<a id="a9c11a8382545cf60d73e6b698476ef4e" name="a9c11a8382545cf60d73e6b698476ef4e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c11a8382545cf60d73e6b698476ef4e">&#9670;&#160;</a></span>readall()</h2>
+<a id="a5ccd1f226499f3b7d35247aa5e922e54" name="a5ccd1f226499f3b7d35247aa5e922e54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ccd1f226499f3b7d35247aa5e922e54">&#9670;&#160;</a></span>readall()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3643,7 +3640,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp; <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::readall </td>
+          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::readall </td>
           <td>(</td>
           <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
           <td></td>
@@ -3651,25 +3648,25 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Read an entire stream's contents into this string. </p>
-<p>Reads until the stream is exhausted. Any data this string contains is wiped when this function is called.</p>
+<p>Reads until the stream is exhausted.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">stream</td><td>The stream to read from.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A reference to this string after reading the line. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The generated string. </dd></dl>
 
 </div>
 </div>
-<a id="a4d740a2849ffb1ce941d0c1e8610a434" name="a4d740a2849ffb1ce941d0c1e8610a434"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4d740a2849ffb1ce941d0c1e8610a434">&#9670;&#160;</a></span>readln()</h2>
+<a id="a10de0bba7da116346a8509b5fb635796" name="a10de0bba7da116346a8509b5fb635796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10de0bba7da116346a8509b5fb635796">&#9670;&#160;</a></span>readln()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3680,7 +3677,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> &amp; <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::readln </td>
+          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a> <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::readln </td>
           <td>(</td>
           <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
           <td></td>
@@ -3688,20 +3685,20 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Read string data from a stream until a newline is encountered. </p>
-<p>Reads until a newline is encountered (either <span class="tt">\r\n</span> or <span class="tt">\n</span>), or the stream is exhausted. Any data this string contains is wiped when this function is called.</p>
+<p>Reads until a newline is encountered (either <span class="tt">\r\n</span> or <span class="tt">\n</span>), or the stream is exhausted.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">stream</td><td>The stream to read from.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A reference to this string after reading the line. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The generated string. </dd></dl>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="regexConsole_8cpp-example.html#a0">regexConsole.cpp</a>.</dd>
 </dl>
 
@@ -3982,8 +3979,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 <p>Convert to a std::string. </p>
 <dl class="section return"><dt>Returns</dt><dd>A std::string representation, always in UTF-8. </dd></dl>
-<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="regexConsole_8cpp-example.html#a2">regexConsole.cpp</a>.</dd>
-</dl>
 
 </div>
 </div>
@@ -4571,8 +4566,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
     <tr><td class="paramname">stream</td><td>The stream to write to. </td></tr>
   </table>
   </dd>
-</dl>
-<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="regexConsole_8cpp-example.html#a3">regexConsole.cpp</a>.</dd>
 </dl>
 
 </div>
