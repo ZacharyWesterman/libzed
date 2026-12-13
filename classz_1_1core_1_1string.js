@@ -91,6 +91,7 @@ var classz_1_1core_1_1string =
     [ "str", "classz_1_1core_1_1string.html#a20b02bcd4f40fc6252a022e5eb3cbb42", null ],
     [ "substr", "classz_1_1core_1_1string.html#a4b9cc5a51836a8ac806459bcf458ca02", null ],
     [ "substr", "classz_1_1core_1_1string.html#aaa571037a910a6408277e5d823a15fa8", null ],
+    [ "to", "classz_1_1core_1_1string.html#a41fa82aa6d4a71a8888b78667b7d9d62", null ],
     [ "toCamel", "classz_1_1core_1_1string.html#a2c91321592069c6e469f316ed4768161", null ],
     [ "toLower", "classz_1_1core_1_1string.html#a107966535eeea6ce8a56cde347c4115e", null ],
     [ "toUpper", "classz_1_1core_1_1string.html#ab858ad0c918d33c423295aa9cdb8943a", null ],

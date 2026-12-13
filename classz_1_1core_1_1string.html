@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.14</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.15</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -335,6 +335,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> () noexcept
 <tr class="memdesc:a9e7221c8193852126febe812132eaa86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the beginning of the string.  <br /></td></tr>
 <tr class="memitem:a4f4aebe7cc1f04c303fa6c402212f675" id="r_a4f4aebe7cc1f04c303fa6c402212f675"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f4aebe7cc1f04c303fa6c402212f675">end</a> () const noexcept override</td></tr>
 <tr class="memdesc:a4f4aebe7cc1f04c303fa6c402212f675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the end of the string.  <br /></td></tr>
+<tr class="memitem:a41fa82aa6d4a71a8888b78667b7d9d62" id="r_a41fa82aa6d4a71a8888b78667b7d9d62"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E_TO, typename = typename std::enable_if&lt;E_TO != E&gt;::type&gt; </td></tr>
+<tr class="memitem:a41fa82aa6d4a71a8888b78667b7d9d62 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&lt; E_TO &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41fa82aa6d4a71a8888b78667b7d9d62">to</a> () const noexcept</td></tr>
+<tr class="memdesc:a41fa82aa6d4a71a8888b78667b7d9d62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this string to a specific encoding.  <br /></td></tr>
 <tr class="memitem:a20b02bcd4f40fc6252a022e5eb3cbb42" id="r_a20b02bcd4f40fc6252a022e5eb3cbb42"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20b02bcd4f40fc6252a022e5eb3cbb42">str</a> () const noexcept</td></tr>
 <tr class="memdesc:a20b02bcd4f40fc6252a022e5eb3cbb42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert to a std::string.  <br /></td></tr>
 <tr class="memitem:af961e6ffe4c5ea1182a7b02f64513da6" id="r_af961e6ffe4c5ea1182a7b02f64513da6"><td class="memItemLeft" align="right" valign="top">hash32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af961e6ffe4c5ea1182a7b02f64513da6">hash</a> () const noexcept</td></tr>
@@ -4060,6 +4063,45 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <dl class="section return"><dt>Returns</dt><dd>A subset of the original string.</dd></dl>
 <p>If count is 0, a null string is returned. If count is negative, characters are added in reverse order. <br  />
  e.g. for <span class="tt"><a class="el" href="classz_1_1core_1_1string.html" title="A template class for character strings.">string</a> <a class="el" href="#a20b02bcd4f40fc6252a022e5eb3cbb42" title="Convert to a std::string.">str</a> = "example"</span>, <span class="tt">str.substr(2,3)</span> will give <span class="tt">"amp"</span>, and <span class="tt">str.substr(5,-3)</span> will give <span class="tt">"pma"</span>. </p>
+
+</div>
+</div>
+<a id="a41fa82aa6d4a71a8888b78667b7d9d62" name="a41fa82aa6d4a71a8888b78667b7d9d62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41fa82aa6d4a71a8888b78667b7d9d62">&#9670;&#160;</a></span>to()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E = utf8&gt; </div>
+<div class="memtemplate">
+template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E_TO, typename = typename std::enable_if&lt;E_TO != E&gt;::type&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&lt; E_TO &gt; <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::to </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this string to a specific encoding. </p>
+<dl class="section note"><dt>Note</dt><dd>This function is only available when both encodings are different. </dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">E_TO</td><td>The encoding to convert to. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The string in the chosen encoding. </dd></dl>
 
 </div>
 </div>
