@@ -654,13 +654,11 @@ string<utf32> &string<utf32>::toCamel() noexcept {
 }
 
 template <>
-string<utf32> &string<utf32>::read(std::istream &stream, uint32_t delim) noexcept {
-	character_ct = 0;
-	uint32_t *data32 = (uint32_t *)data;
-	data32[0] = 0;
+string<utf32> string<utf32>::read(std::istream &stream, uint32_t delim) noexcept {
+	string<utf32> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -678,29 +676,19 @@ string<utf32> &string<utf32>::read(std::istream &stream, uint32_t delim) noexcep
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data32 = (uint32_t *)data;
-		data32[character_ct++] = last;
-
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data32 = (uint32_t *)data;
-	data32[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<utf32> &string<utf32>::readln(std::istream &stream) noexcept {
-	character_ct = 0;
-
-	uint32_t *data32 = (uint32_t *)data;
-	data32[0] = 0;
+string<utf32> string<utf32>::readln(std::istream &stream) noexcept {
+	string<utf32> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -722,29 +710,19 @@ string<utf32> &string<utf32>::readln(std::istream &stream) noexcept {
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data32 = (uint32_t *)data;
-		data32[character_ct++] = last;
-
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data32 = (uint32_t *)data;
-	data32[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<utf32> &string<utf32>::readall(std::istream &stream) noexcept {
-	character_ct = 0;
-
-	uint32_t *data32 = (uint32_t *)data;
-	data32[0] = 0;
+string<utf32> string<utf32>::readall(std::istream &stream) noexcept {
+	string<utf32> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -762,18 +740,11 @@ string<utf32> &string<utf32>::readall(std::istream &stream) noexcept {
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data32 = (uint32_t *)data;
-		data32[character_ct++] = last;
-
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data32 = (uint32_t *)data;
-	data32[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>

@@ -961,12 +961,11 @@ string<ascii> string<ascii>::operator+(const string<ascii> &other) const noexcep
 }
 
 template <>
-string<ascii> &string<ascii>::read(std::istream &stream, uint32_t delim) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<ascii> string<ascii>::read(std::istream &stream, uint32_t delim) noexcept {
+	string<ascii> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -984,25 +983,19 @@ string<ascii> &string<ascii>::read(std::istream &stream, uint32_t delim) noexcep
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data[character_ct++] = (last > 0xFF) ? '?' : last;
-
+		result += (last > 0xFF) ? '?' : last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<ascii> &string<ascii>::readln(std::istream &stream) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<ascii> string<ascii>::readln(std::istream &stream) noexcept {
+	string<ascii> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -1024,25 +1017,19 @@ string<ascii> &string<ascii>::readln(std::istream &stream) noexcept {
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data[character_ct++] = (last > 0xFF) ? '?' : last;
-
+		result += (last > 0xFF) ? '?' : last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<ascii> &string<ascii>::readall(std::istream &stream) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<ascii> string<ascii>::readall(std::istream &stream) noexcept {
+	string<ascii> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -1060,16 +1047,11 @@ string<ascii> &string<ascii>::readall(std::istream &stream) noexcept {
 			last = fromUTF8(c);
 		}
 
-		increase(character_ct);
-		data[character_ct++] = (last > 0xFF) ? '?' : last;
-
+		result += (last > 0xFF) ? '?' : last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>

@@ -8,11 +8,10 @@
 
 int main() {
 	std::regex regex;
-	zstring pattern;
 
 	while (!std::cin.eof()) {
 		// Get regex pattern to match against, exiting if user hits ctrl-D.
-		pattern.readln(std::cin);
+		auto pattern = zstring::readln(std::cin);
 		if (std::cin.eof() && !pattern.length()) {
 			break;
 		}
@@ -27,8 +26,7 @@ int main() {
 
 		// Prompt for the string to match to the regex pattern.
 		zstring(":").write(std::cout);
-		zstring text;
-		text.readln(std::cin);
+		auto text = zstring::readln(std::cin);
 
 		// Show what substring the regex matched, if anything.
 		auto match = std::regex_search(text.str(), regex);

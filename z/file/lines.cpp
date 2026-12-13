@@ -28,7 +28,7 @@ core::generator<zstring, fileHandle> lines(const zpath &filename) {
 				throw unreadable(file.filename);
 			}
 
-			const auto result = zstring().readln(*file.stream);
+			const auto result = zstring::readln(*file.stream);
 
 			// If a stream ends with a line ending, ignore that last one.
 			if (!result.length() && file.stream->eof()) {
@@ -51,7 +51,7 @@ core::generator<zstring, fileHandle> lines(std::istream &stream) noexcept {
 				return {};
 			}
 
-			const auto result = zstring().readln(*file.stream);
+			const auto result = zstring::readln(*file.stream);
 
 			// If a stream ends with a line ending, ignore that last one.
 			if (!result.length() && file.stream->eof()) {

@@ -1027,35 +1027,29 @@ string<utf8> string<utf8>::operator+(const string<utf8> &other) const noexcept {
 }
 
 template <>
-string<utf8> &string<utf8>::read(std::istream &stream, uint32_t delim) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<utf8> string<utf8>::read(std::istream &stream, uint32_t delim) noexcept {
+	string<utf8> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
 
 	while (!stream.eof() && stream.good() && !(delim ? (last == delim) : isWhiteSpace(last))) {
-		increase(character_ct);
-		data[character_ct++] = last;
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<utf8> &string<utf8>::readln(std::istream &stream) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<utf8> string<utf8>::readln(std::istream &stream) noexcept {
+	string<utf8> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
@@ -1065,38 +1059,29 @@ string<utf8> &string<utf8>::readln(std::istream &stream) noexcept {
 			break;
 		}
 
-		increase(character_ct);
-		data[character_ct++] = last;
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>
-string<utf8> &string<utf8>::readall(std::istream &stream) noexcept {
-	character_ct = 0;
-	data[0] = 0;
+string<utf8> string<utf8>::readall(std::istream &stream) noexcept {
+	string<utf8> result;
 
 	if (stream.fail() || stream.eof()) {
-		return *this;
+		return result;
 	}
 
 	uint32_t last = stream.get();
 
 	while (!stream.eof() && stream.good()) {
-		increase(character_ct);
-		data[character_ct++] = last;
+		result += last;
 		last = stream.get();
 	}
 
-	increase(character_ct);
-	data[character_ct] = 0;
-
-	return *this;
+	return result;
 }
 
 template <>

@@ -11,7 +11,7 @@ zstring read(const zpath &filename) {
 		throw unreadable(filename);
 	}
 
-	return zstring().readall(file);
+	return zstring::readall(file);
 }
 
 } // namespace file

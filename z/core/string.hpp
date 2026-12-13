@@ -36,10 +36,6 @@ namespace core {
  * encoding scheme to a single UTF32 character. Thus, the "default" character
  * type is `uint32_t`.
  *
- * Note this class is compatible with standard library streams, but also has
- * read(), readln(), write(), writeln() methods for interacting with core::stream
- * objects (Useful if a specific encoding is strictly required).
- *
  * To keep string types short, you may append _u32, _u16, _u8, or _asc after any literals.
  * For example, here are a few different ways to construct a UTF32 encoded string:
  * ```
@@ -1491,38 +1487,35 @@ public:
 	 *
 	 * Reads until the delimiting character is encountered, or the stream is exhausted.
 	 * If the delimiter is 0 or not given, the delimiter is assumed to be any white space character.
-	 * Any data this string contains is wiped when this function is called.
 	 *
 	 * @param stream The stream to read from.
 	 * @param delim The delimiter to read until.
 	 *
-	 * @return A reference to this string after reading.
+	 * @return The generated string.
 	 */
-	string &read(std::istream &stream, uint32_t delim = 0) noexcept;
+	static string read(std::istream &stream, uint32_t delim = 0) noexcept;
 
 	/**
 	 * @brief Read string data from a stream until a newline is encountered.
 	 *
 	 * Reads until a newline is encountered (either `\r\n` or `\n`), or the stream is exhausted.
-	 * Any data this string contains is wiped when this function is called.
 	 *
 	 * @param stream The stream to read from.
 	 *
-	 * @return A reference to this string after reading the line.
+	 * @return The generated string.
 	 */
-	string &readln(std::istream &stream) noexcept;
+	static string readln(std::istream &stream) noexcept;
 
 	/**
 	 * @brief Read an entire stream's contents into this string.
 	 *
 	 * Reads until the stream is exhausted.
-	 * Any data this string contains is wiped when this function is called.
 	 *
 	 * @param stream The stream to read from.
 	 *
-	 * @return A reference to this string after reading the line.
+	 * @return The generated string.
 	 */
-	string &readall(std::istream &stream) noexcept;
+	static string readall(std::istream &stream) noexcept;
 
 	/**
 	 * @brief Write string data to a stream in that stream's encoding.
