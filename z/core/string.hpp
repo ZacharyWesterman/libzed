@@ -1573,6 +1573,17 @@ public:
 		return stringIterator<E>(data, character_ct * charSize(), character_ct * charSize());
 	}
 
+	/**
+	 * @brief Convert this string to a specific encoding.
+	 * @note This function is only available when both encodings are different.
+	 * @tparam E_TO The encoding to convert to.
+	 * @return The string in the chosen encoding.
+	 */
+	template <encoding E_TO, typename = typename std::enable_if<E_TO != E>::type>
+	inline string<E_TO> to() const noexcept {
+		return string<E_TO>(*this);
+	}
+
 #ifdef __has_include
 #if __has_include(<cereal/cereal.hpp>)
 
