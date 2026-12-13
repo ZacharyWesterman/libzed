@@ -24,21 +24,6 @@ void string<ascii>::increase(int max_chars) noexcept {
 }
 
 template <>
-const char *string<ascii>::cstring() const noexcept {
-	return (char *)data;
-}
-
-template <>
-const uint16_t *string<ascii>::nstring() const noexcept {
-	return nullptr;
-}
-
-template <>
-const uint32_t *string<ascii>::wstring() const noexcept {
-	return nullptr;
-}
-
-template <>
 void string<ascii>::initChar(uint32_t chr, int index) noexcept {
 	data[index] = chr;
 }

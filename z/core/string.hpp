@@ -398,33 +398,45 @@ public:
 
 	/**
 	 * @brief Get the single-byte cstring pointer.
-	 *
-	 * @return A pointer to the string data, if this string is in a
-	 * single-byte format. `NULL` otherwise.
+	 * @note This function is only available for ascii or utf8 encoded strings.
+	 * @return A pointer to the string data.
 	 */
-	const char *cstring() const noexcept;
+	inline const char *cstring() const noexcept {
+		static_assert(E == utf8 || E == ascii, "This function is only available for ascii or utf8 encoded strings.");
+		return (const char *)data;
+	}
 
 #if __cplusplus >= 202002L
+	/**
+	 * @brief Get the single-byte cstring pointer for utf8 strings only.
+	 * @note This function is only available for utf8 encoded strings.
+	 * @return A pointer to the string data.
+	 */
 	inline const char8_t *unicode() const noexcept {
-		return (const char8_t *)cstring();
+		static_assert(E == utf8, "This function is only available for utf8 encoded strings.");
+		return (const char8_t *)data;
 	}
 #endif
 
 	/**
 	 * @brief Get the two-byte cstring pointer.
-	 *
-	 * @return A pointer to the string data, if this string is in a
-	 * two-byte format. `NULL` otherwise.
+	 * @note This function is only available for utf16 encoded strings.
+	 * @return A pointer to the string data.
 	 */
-	const uint16_t *nstring() const noexcept;
+	inline const uint16_t *nstring() const noexcept {
+		static_assert(E == utf16, "This function is only available for utf16 encoded strings.");
+		return (const uint16_t *)data;
+	}
 
 	/**
 	 * @brief Get the four-byte cstring pointer.
-	 *
-	 * @return A pointer to the string data, if this string is in a
-	 * four-byte format. `NULL` otherwise.
+	 * @note This function is only available for utf32 encoded strings.
+	 * @return A pointer to the string data.
 	 */
-	const uint32_t *wstring() const noexcept;
+	inline const uint32_t *wstring() const noexcept {
+		static_assert(E == utf32, "This function is only available for utf32 encoded strings.");
+		return (const uint32_t *)data;
+	}
 
 	/**
 	 * @brief Get the encoding of this string.

@@ -58,21 +58,6 @@ uint32_t string<utf16>::at(int index) const noexcept {
 }
 
 template <>
-const char *string<utf16>::cstring() const noexcept {
-	return 0;
-}
-
-template <>
-const uint16_t *string<utf16>::nstring() const noexcept {
-	return (uint16_t *)data;
-}
-
-template <>
-const uint32_t *string<utf16>::wstring() const noexcept {
-	return 0;
-}
-
-template <>
 void string<utf16>::initChar(uint32_t chr, int index) noexcept {
 	uint16_t *data16 = (uint16_t *)data;
 	data16[index] = chr;
