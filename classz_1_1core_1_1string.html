@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.13</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.14</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -1708,13 +1708,14 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get the single-byte cstring pointer. </p>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data, if this string is in a single-byte format. <span class="tt">NULL</span> otherwise. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>This function is only available for ascii or utf8 encoded strings. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data. </dd></dl>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="hash32_8cpp-example.html#a0">hash32.cpp</a>.</dd>
 </dl>
 
@@ -2778,13 +2779,14 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get the two-byte cstring pointer. </p>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data, if this string is in a two-byte format. <span class="tt">NULL</span> otherwise. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>This function is only available for utf16 encoded strings. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data. </dd></dl>
 
 </div>
 </div>
@@ -4628,13 +4630,14 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get the four-byte cstring pointer. </p>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data, if this string is in a four-byte format. <span class="tt">NULL</span> otherwise. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>This function is only available for utf32 encoded strings. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to the string data. </dd></dl>
 
 </div>
 </div>
