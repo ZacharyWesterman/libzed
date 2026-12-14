@@ -1,12 +1,11 @@
 #include <iostream>
-#include <z/system/cpuid.hpp>
+#include <z/system/cpu.hpp>
+
+namespace cpu = z::system::cpu;
 
 int main() {
-	z::system::cpuid hardware;
-
-	("CPU vendor:    "_zs + hardware.vendor()).writeln(std::cout);
-	("Thread count:  "_zs + hardware.cpus()).writeln(std::cout);
-	("Logical cores: "_zs + hardware.cores()).writeln(std::cout);
+	("CPU vendor:    "_zs + cpu::vendor()).writeln(std::cout);
+	("Logical cores: "_zs + cpu::count()).writeln(std::cout);
 
 	return 0;
 }

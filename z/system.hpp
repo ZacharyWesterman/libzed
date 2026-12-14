@@ -6,6 +6,6 @@
  *
  **/
 
-#include "system/cpuid.hpp"
+#include "system/cpu.hpp"
 #include "system/sleep.hpp"
 #include "system/terminal.hpp"
