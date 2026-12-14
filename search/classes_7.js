@@ -10,8 +10,7 @@ var searchData=
   ['iterable_7',['iterable',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20circulariterator_3c_20type_2c_20len_20_3e_20_3e_8',['iterable&lt; circularIterator&lt; TYPE, LEN &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20generatoriter_3c_20t_2c_20s_20_3e_20_3e_9',['iterable&lt; generatorIter&lt; T, S &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterable_3c_20stringiterator_3c_20e_20_3e_20_3e_10',['iterable&lt; stringIterator&lt; E &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterable_3c_20stringiterator_3c_20utf8_20_3e_20_3e_11',['iterable&lt; stringIterator&lt; utf8 &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterable_3c_20t_20_2a_20_3e_12',['iterable&lt; T * &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterable_3c_20zstring_20_2a_2a_20_3e_13',['iterable&lt; zstring ** &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]]
+  ['iterable_3c_20stringiterator_3c_20utf8_20_3e_20_3e_10',['iterable&lt; stringIterator&lt; utf8 &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
+  ['iterable_3c_20t_20_2a_20_3e_11',['iterable&lt; T * &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
+  ['iterable_3c_20zstring_20_2a_2a_20_3e_12',['iterable&lt; zstring ** &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]]
 ];

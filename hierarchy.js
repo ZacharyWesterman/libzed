@@ -2,7 +2,6 @@ var hierarchy =
 [
     [ "z::core::circularIterator&lt; TYPE, LEN &gt;", "classz_1_1core_1_1circularIterator.html", null ],
     [ "z::core::generator&lt; T, S &gt;::countedState", "structz_1_1core_1_1generator_1_1countedState.html", null ],
-    [ "z::system::cpuid", "classz_1_1system_1_1cpuid.html", null ],
     [ "z::util::dictRange", "classz_1_1util_1_1dictRange.html", null ],
     [ "z::core::types::equalExists&lt; T, Arg &gt;", "structz_1_1core_1_1types_1_1equalExists.html", null ],
     [ "std::false_type", null, [
@@ -32,7 +31,8 @@ var hierarchy =
               [ "z::util::dictionary", "classz_1_1util_1_1dictionary.html", null ]
             ] ]
           ] ]
-        ] ]
+        ] ],
+        [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ]
       ] ]
     ] ],
     [ "z::core::indexable&lt; const TYPE &amp; &gt;", "classz_1_1core_1_1indexable.html", [
@@ -46,10 +46,6 @@ var hierarchy =
     [ "z::core::indexable&lt; uint32_t &gt;", "classz_1_1core_1_1indexable.html", [
       [ "z::core::arrayLike< uint32_t, stringIterator< utf8 > >", "classz_1_1core_1_1arrayLike.html", [
         [ "z::core::string< E >", "classz_1_1core_1_1string.html", null ]
-      ] ],
-      [ "z::core::arrayLike< uint32_t, stringIterator< E > >", "classz_1_1core_1_1arrayLike.html", [
-        [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ],
-        [ "z::core::string< ascii >", "classz_1_1core_1_1string.html", null ]
       ] ]
     ] ],
     [ "z::core::iterable&lt; ITER &gt;", "classz_1_1core_1_1iterable.html", [
@@ -60,9 +56,6 @@ var hierarchy =
     ] ],
     [ "z::core::iterable&lt; generatorIter&lt; T, S &gt; &gt;", "classz_1_1core_1_1iterable.html", [
       [ "z::core::generator< T, S >", "classz_1_1core_1_1generator.html", null ]
-    ] ],
-    [ "z::core::iterable&lt; stringIterator&lt; E &gt; &gt;", "classz_1_1core_1_1iterable.html", [
-      [ "z::core::arrayLike< uint32_t, stringIterator< E > >", "classz_1_1core_1_1arrayLike.html", null ]
     ] ],
     [ "z::core::iterable&lt; stringIterator&lt; utf8 &gt; &gt;", "classz_1_1core_1_1iterable.html", [
       [ "z::core::arrayLike< uint32_t, stringIterator< utf8 > >", "classz_1_1core_1_1arrayLike.html", null ]
@@ -88,7 +81,6 @@ var hierarchy =
       [ "z::core::array< generic >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::array< zstring * >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ],
-      [ "z::core::string< ascii >", "classz_1_1core_1_1string.html", null ],
       [ "z::core::array< T >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::circularBuffer< TYPE, LEN >", "classz_1_1core_1_1circularBuffer.html", null ],
       [ "z::core::string< E >", "classz_1_1core_1_1string.html", null ],

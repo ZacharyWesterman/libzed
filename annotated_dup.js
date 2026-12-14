@@ -39,7 +39,6 @@ var annotated_dup =
         [ "fileHandle", "structz_1_1file_1_1fileHandle.html", "structz_1_1file_1_1fileHandle" ]
       ] ],
       [ "system", "namespacez_1_1system.html", [
-        [ "cpuid", "classz_1_1system_1_1cpuid.html", "classz_1_1system_1_1cpuid" ],
         [ "termsize", "structz_1_1system_1_1termsize.html", "structz_1_1system_1_1termsize" ]
       ] ],
       [ "util", "namespacez_1_1util.html", [
