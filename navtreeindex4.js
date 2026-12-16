@@ -1,7 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"namespacez_1_1core.html#ae24a96ef3b3eb94ad9586ab5380d93d2":[2,0,0,0,30],
-"namespacez_1_1core.html#ae24d2d7940342449f4248b0df4dcb245":[2,0,0,0,53],
 "namespacez_1_1core.html#ae6b3eefa6cb5f87bd29869300854f948":[2,0,0,0,46],
 "namespacez_1_1core.html#ae6cdd37aef07fdd2c22a569638b4ddc9":[2,0,0,0,54],
 "namespacez_1_1core.html#af5ef5dfe830a9916bbeec9bb49ab7908":[2,0,0,0,24],

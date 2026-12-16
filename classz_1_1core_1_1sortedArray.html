@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.16</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.17</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -129,8 +129,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0426c1d898d3c961d11de31a6d9dcee6"><td class="mdescLeft">&#160;</td><td class="mdescRight">List-initialized constructor.  <br /></td></tr>
 <tr class="memitem:af2aad907c648bba1790267bbd2a7c009" id="r_af2aad907c648bba1790267bbd2a7c009"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2aad907c648bba1790267bbd2a7c009">add</a> (const T &amp;object) override</td></tr>
 <tr class="memdesc:af2aad907c648bba1790267bbd2a7c009"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an object to the array.  <br /></td></tr>
-<tr class="memitem:a9059a4f42345670c84ef031e3062f3ad" id="r_a9059a4f42345670c84ef031e3062f3ad"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9059a4f42345670c84ef031e3062f3ad">find</a> (const T &amp;object) const override</td></tr>
-<tr class="memdesc:a9059a4f42345670c84ef031e3062f3ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
 <tr class="memitem:ac6dfb18cdfcffdbaea58277aa8afb473" id="r_ac6dfb18cdfcffdbaea58277aa8afb473"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6dfb18cdfcffdbaea58277aa8afb473">findInsert</a> (const T &amp;object, bool allowDuplicates=true) const</td></tr>
 <tr class="memdesc:ac6dfb18cdfcffdbaea58277aa8afb473"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find an index where the given object can be inserted while keeping the array sorted.  <br /></td></tr>
 <tr class="memitem:a03dfc7c2f42a1ba00aed7c831844d8d6" id="r_a03dfc7c2f42a1ba00aed7c831844d8d6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03dfc7c2f42a1ba00aed7c831844d8d6">shuffle</a> () noexcept override</td></tr>
@@ -209,22 +207,21 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memdesc:a53898d4cdcd8deca56222d91fbac56ea inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
 <tr class="memitem:a5b7826865b60c95fc4980ee755a289a5 inherit pub_methods_classz_1_1core_1_1array" id="r_a5b7826865b60c95fc4980ee755a289a5"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a5b7826865b60c95fc4980ee755a289a5">operator[]</a> (int index)</td></tr>
 <tr class="memdesc:a5b7826865b60c95fc4980ee755a289a5 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
-<tr class="memitem:a782fbadf6dc13541301ac6cadd450d7f inherit pub_methods_classz_1_1core_1_1array" id="r_a782fbadf6dc13541301ac6cadd450d7f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a782fbadf6dc13541301ac6cadd450d7f">find</a> (std::function&lt; bool(const T &amp;)&gt; predicate) const</td></tr>
-<tr class="memdesc:a782fbadf6dc13541301ac6cadd450d7f inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the first element in the array that satisfies a given predicate.  <br /></td></tr>
-<tr class="memitem:a2b2b9fb56d85ee761e6c2cfa7a391a1b inherit pub_methods_classz_1_1core_1_1array" id="r_a2b2b9fb56d85ee761e6c2cfa7a391a1b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a2b2b9fb56d85ee761e6c2cfa7a391a1b">find</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate) const</td></tr>
-<tr class="memdesc:a2b2b9fb56d85ee761e6c2cfa7a391a1b inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the first element in the array that satisfies a given predicate.  <br /></td></tr>
-<tr class="memitem:ab9a589363980b780c6ce065ce7264269 inherit pub_methods_classz_1_1core_1_1array" id="r_ab9a589363980b780c6ce065ce7264269"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#ab9a589363980b780c6ce065ce7264269">findLast</a> (const T &amp;object) const</td></tr>
-<tr class="memdesc:ab9a589363980b780c6ce065ce7264269 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the last index of a given object in the array.  <br /></td></tr>
-<tr class="memitem:aba4d8e8f2696cd5e912a2bc81ce07efc inherit pub_methods_classz_1_1core_1_1array" id="r_aba4d8e8f2696cd5e912a2bc81ce07efc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#aba4d8e8f2696cd5e912a2bc81ce07efc">findLast</a> (std::function&lt; bool(const T &amp;)&gt; predicate) const</td></tr>
-<tr class="memdesc:aba4d8e8f2696cd5e912a2bc81ce07efc inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the last element in the array that satisfies a given predicate.  <br /></td></tr>
-<tr class="memitem:a3011c8dee95129223c63c7eefc80dbe6 inherit pub_methods_classz_1_1core_1_1array" id="r_a3011c8dee95129223c63c7eefc80dbe6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a3011c8dee95129223c63c7eefc80dbe6">findLast</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate) const</td></tr>
-<tr class="memdesc:a3011c8dee95129223c63c7eefc80dbe6 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of the last element in the array that satisfies a given predicate.  <br /></td></tr>
-<tr class="memitem:af4d0d2d752fb76894608aa94d521c6b7 inherit pub_methods_classz_1_1core_1_1array" id="r_af4d0d2d752fb76894608aa94d521c6b7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#af4d0d2d752fb76894608aa94d521c6b7">removeLast</a> (const T &amp;object)</td></tr>
-<tr class="memdesc:af4d0d2d752fb76894608aa94d521c6b7 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last occurence of a given object from the array.  <br /></td></tr>
-<tr class="memitem:a3a82f411707954e7da62088c09a38ae1 inherit pub_methods_classz_1_1core_1_1array" id="r_a3a82f411707954e7da62088c09a38ae1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a3a82f411707954e7da62088c09a38ae1">removeLast</a> (std::function&lt; bool(const T &amp;)&gt; predicate)</td></tr>
-<tr class="memdesc:a3a82f411707954e7da62088c09a38ae1 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element in the array that satisfies a given predicate.  <br /></td></tr>
-<tr class="memitem:ac52232291e1c7e94e0e06231cac7397d inherit pub_methods_classz_1_1core_1_1array" id="r_ac52232291e1c7e94e0e06231cac7397d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#ac52232291e1c7e94e0e06231cac7397d">removeLast</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate)</td></tr>
-<tr class="memdesc:ac52232291e1c7e94e0e06231cac7397d inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element in the array that satisfies a given predicate.  <br /></td></tr>
+<tr class="memitem:ae51a765fcea608c8a657224cc666d8aa inherit pub_methods_classz_1_1core_1_1array" id="r_ae51a765fcea608c8a657224cc666d8aa"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:ae51a765fcea608c8a657224cc666d8aa inherit pub_methods_classz_1_1core_1_1array template"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#ae51a765fcea608c8a657224cc666d8aa">find</a> (U valueOrPredicate, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const</td></tr>
+<tr class="memdesc:ae51a765fcea608c8a657224cc666d8aa inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the first index of an object in the array.  <br /></td></tr>
+<tr class="memitem:a77a49d8ee5f996955db5dc1eca31df65 inherit pub_methods_classz_1_1core_1_1array" id="r_a77a49d8ee5f996955db5dc1eca31df65"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:a77a49d8ee5f996955db5dc1eca31df65 inherit pub_methods_classz_1_1core_1_1array template"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a77a49d8ee5f996955db5dc1eca31df65">findLast</a> (U valueOrPredicate, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const</td></tr>
+<tr class="memdesc:a77a49d8ee5f996955db5dc1eca31df65 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the last index of an object in the array.  <br /></td></tr>
+<tr class="memitem:a0c2367394e2e093ccf5cac566062979c inherit pub_methods_classz_1_1core_1_1array" id="r_a0c2367394e2e093ccf5cac566062979c"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:a0c2367394e2e093ccf5cac566062979c inherit pub_methods_classz_1_1core_1_1array template"><td class="memItemLeft" align="right" valign="top">std::optional&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a0c2367394e2e093ccf5cac566062979c">get</a> (U valueOrPredicate, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const</td></tr>
+<tr class="memdesc:a0c2367394e2e093ccf5cac566062979c inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find and return the first occurrence of an object in the array, if it exists.  <br /></td></tr>
+<tr class="memitem:af009c47574cf7baf30c11936e3c52a38 inherit pub_methods_classz_1_1core_1_1array" id="r_af009c47574cf7baf30c11936e3c52a38"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:af009c47574cf7baf30c11936e3c52a38 inherit pub_methods_classz_1_1core_1_1array template"><td class="memItemLeft" align="right" valign="top">std::optional&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#af009c47574cf7baf30c11936e3c52a38">getLast</a> (U valueOrPredicate, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const</td></tr>
+<tr class="memdesc:af009c47574cf7baf30c11936e3c52a38 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find and return the last occurrence of an object in the array, if it exists.  <br /></td></tr>
+<tr class="memitem:aa2d11eb893c3503b69178d012dd42f91 inherit pub_methods_classz_1_1core_1_1array" id="r_aa2d11eb893c3503b69178d012dd42f91"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:aa2d11eb893c3503b69178d012dd42f91 inherit pub_methods_classz_1_1core_1_1array template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#aa2d11eb893c3503b69178d012dd42f91">removeLast</a> (U valueOrPredicate)</td></tr>
+<tr class="memdesc:aa2d11eb893c3503b69178d012dd42f91 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last occurrence of an object in the array, if it exists.  <br /></td></tr>
 <tr class="memitem:a0c339681af40a2d14e88ebff2e89cd07 inherit pub_methods_classz_1_1core_1_1array" id="r_a0c339681af40a2d14e88ebff2e89cd07"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a0c339681af40a2d14e88ebff2e89cd07">contains</a> (const T &amp;object) const noexcept</td></tr>
 <tr class="memdesc:a0c339681af40a2d14e88ebff2e89cd07 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
 <tr class="memitem:a9b3f85208265752de00e1edf9785a5ec inherit pub_methods_classz_1_1core_1_1array" id="r_a9b3f85208265752de00e1edf9785a5ec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a9b3f85208265752de00e1edf9785a5ec">contains</a> (std::function&lt; bool(const T &amp;)&gt; predicate) const</td></tr>
@@ -288,8 +285,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memitem:af1f9e1261e762890f03307911b90bc14 inherit pub_methods_classz_1_1core_1_1array" id="r_af1f9e1261e762890f03307911b90bc14"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> () const noexcept override</td></tr>
 <tr class="memdesc:af1f9e1261e762890f03307911b90bc14 inherit pub_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get pointer to the end of the array.  <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a5d8d7d271ff8f9fe69233f7d25844dc8" id="r_a5d8d7d271ff8f9fe69233f7d25844dc8"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d8d7d271ff8f9fe69233f7d25844dc8">getIndexOf</a> (const T &amp;object, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const override</td></tr>
+<tr class="memdesc:a5d8d7d271ff8f9fe69233f7d25844dc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
 <tr class="inherit_header pro_methods_classz_1_1core_1_1array"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classz_1_1core_1_1array')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classz_1_1core_1_1array.html">z::core::array&lt; T &gt;</a></td></tr>
 <tr class="memitem:a3e92206f09413a1724056a4a290baed3 inherit pro_methods_classz_1_1core_1_1array" id="r_a3e92206f09413a1724056a4a290baed3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a3e92206f09413a1724056a4a290baed3">init</a> (const T &amp;arg1)</td></tr>
 <tr class="memdesc:a3e92206f09413a1724056a4a290baed3 inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function for single object initialization.  <br /></td></tr>
@@ -302,6 +301,13 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memdesc:abd8f5b09464f513dd7fd41b261560e6f inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if one object is greater than another.  <br /></td></tr>
 <tr class="memitem:aec8b916d493639f1265ce405a5265466 inherit pro_methods_classz_1_1core_1_1array" id="r_aec8b916d493639f1265ce405a5265466"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#aec8b916d493639f1265ce405a5265466">lt</a> (const T &amp;arg1, const T &amp;arg2) const</td></tr>
 <tr class="memdesc:aec8b916d493639f1265ce405a5265466 inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if one object is less than another.  <br /></td></tr>
+<tr class="memitem:af8a066ef1234bc4815282425af00cc9d inherit pro_methods_classz_1_1core_1_1array" id="r_af8a066ef1234bc4815282425af00cc9d"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#af8a066ef1234bc4815282425af00cc9d">getIndexOf</a> (std::function&lt; bool(int, const T &amp;)&gt; predicate, int start, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>) const</td></tr>
+<tr class="memdesc:af8a066ef1234bc4815282425af00cc9d inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of an object in the array with a predicate.  <br /></td></tr>
+<tr class="memitem:a1d6e43341581b997bdc2be28d6bf1831 inherit pro_methods_classz_1_1core_1_1array" id="r_a1d6e43341581b997bdc2be28d6bf1831"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a1d6e43341581b997bdc2be28d6bf1831">getIndexOf</a> (std::function&lt; bool(const T &amp;)&gt; predicate, int start, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>) const</td></tr>
+<tr class="memdesc:a1d6e43341581b997bdc2be28d6bf1831 inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the index of an object in the array with a predicate.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_attribs_classz_1_1core_1_1array"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_classz_1_1core_1_1array')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classz_1_1core_1_1array.html">z::core::array&lt; T &gt;</a></td></tr>
 <tr class="memitem:a48670e71295cab3fd47f40c1c84ec357 inherit pro_attribs_classz_1_1core_1_1array" id="r_a48670e71295cab3fd47f40c1c84ec357"><td class="memItemLeft" align="right" valign="top">
 std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>array_data</b></td></tr>
@@ -399,46 +405,6 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="a9059a4f42345670c84ef031e3062f3ad" name="a9059a4f42345670c84ef031e3062f3ad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9059a4f42345670c84ef031e3062f3ad">&#9670;&#160;</a></span>find()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int <a class="el" href="classz_1_1core_1_1sortedArray.html">z::core::sortedArray</a>&lt; T &gt;::find </td>
-          <td>(</td>
-          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Check if a given object is in the array. </p>
-<p>Locates the desired index using a binary search, as the array is expected to be sorted.</p>
-<p>/note The objects this array contains must be trivially comparable, or have <a class="el" href="classz_1_1core_1_1array.html#a130988c06198f98bf7b2eab6b94de5af" title="Array greater-than operator.">operator&gt;()</a> and <a class="el" href="classz_1_1core_1_1array.html#a70552b7a320b77bc4cf47f7e73cfcfed" title="Array less-than operator.">operator&lt;()</a> defined.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">object</td><td>the object to search for.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>The first index that the object was found at. <b>-1</b> if it was not found. </dd></dl>
-
-<p>Reimplemented from <a class="el" href="classz_1_1core_1_1array.html#a40863d5a8c5134a849e13f84a11889e6">z::core::array&lt; T &gt;</a>.</p>
-
-</div>
-</div>
 <a id="ac6dfb18cdfcffdbaea58277aa8afb473" name="ac6dfb18cdfcffdbaea58277aa8afb473"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac6dfb18cdfcffdbaea58277aa8afb473">&#9670;&#160;</a></span>findInsert()</h2>
 
@@ -478,6 +444,55 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first index where the object can be inserted. </dd></dl>
+
+</div>
+</div>
+<a id="a5d8d7d271ff8f9fe69233f7d25844dc8" name="a5d8d7d271ff8f9fe69233f7d25844dc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d8d7d271ff8f9fe69233f7d25844dc8">&#9670;&#160;</a></span>getIndexOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="classz_1_1core_1_1sortedArray.html">z::core::sortedArray</a>&lt; T &gt;::getIndexOf </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>start</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a given object is in the array. </p>
+<p>Locates the desired index using a binary search, as the array is expected to be sorted.</p>
+<p>/note The objects this array contains must be trivially comparable, or have <a class="el" href="classz_1_1core_1_1array.html#a130988c06198f98bf7b2eab6b94de5af" title="Array greater-than operator.">operator&gt;()</a> and <a class="el" href="classz_1_1core_1_1array.html#a70552b7a320b77bc4cf47f7e73cfcfed" title="Array less-than operator.">operator&lt;()</a> defined.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>the object to search for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The first index that the object was found at. <b>-1</b> if it was not found. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classz_1_1core_1_1array.html#ab1e7a3748c5ce001719b1c3d6702502b">z::core::array&lt; T &gt;</a>.</p>
 
 </div>
 </div>
