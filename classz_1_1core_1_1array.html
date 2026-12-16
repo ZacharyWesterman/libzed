@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.17</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.19</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -1175,7 +1175,7 @@ template&lt;typename T&gt; </div>
 <p>Find the index of an object in the array by value. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">predicate</td><td>The value to search for. </td></tr>
+    <tr><td class="paramname">object</td><td>The value to search for. </td></tr>
     <tr><td class="paramname">start</td><td>The starting index, inclusive. If negative, offset is backwards from the end of the array. </td></tr>
     <tr><td class="paramname">end</td><td>The ending index, exclusive. If negative, offset is backwards from the end of the array. </td></tr>
   </table>
@@ -1183,7 +1183,7 @@ template&lt;typename T&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first index that the object was found at. <b>-1</b> if it was not found. </dd></dl>
 
-<p>Reimplemented in <a class="el" href="classz_1_1core_1_1sortedArray.html#a5d8d7d271ff8f9fe69233f7d25844dc8">z::core::sortedArray&lt; T &gt;</a>.</p>
+<p>Reimplemented in <a class="el" href="classz_1_1core_1_1sortedArray.html#ac2e998c2f345b7834584567680079b54">z::core::sortedArray&lt; T &gt;</a>.</p>
 
 </div>
 </div>
@@ -2490,8 +2490,8 @@ template&lt;typename T&gt; </div>
 <p>This function applies a binary operation (provided as a lambda) to combine the elements of the array into a single value. If the array is empty, the provided default value is returned.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">defaultValue</td><td>The value to return if the array is empty. </td></tr>
     <tr><td class="paramname">lambda</td><td>A function that takes two elements of type <span class="tt">T</span> and returns their combined result of type <span class="tt">T</span>. </td></tr>
+    <tr><td class="paramname">defaultValue</td><td>The value to return if the array is empty. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2597,9 +2597,7 @@ template&lt;typename U&gt; </div>
 </ul>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">valueOrPredicate</td><td>The value or predicate to search with. </td></tr>
-    <tr><td class="paramname">start</td><td>The starting index, inclusive. If negative, offset is backwards from the end of the array. </td></tr>
-    <tr><td class="paramname">end</td><td>The ending index, exclusive. If negative, offset is backwards from the end of the array.</td></tr>
+    <tr><td class="paramname">valueOrPredicate</td><td>The value or predicate to search with.</td></tr>
   </table>
   </dd>
 </dl>

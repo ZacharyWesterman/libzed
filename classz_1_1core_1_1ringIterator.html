@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libzed: z::core::circularIterator&lt; TYPE, LEN &gt; Class Template Reference</title>
+<title>libzed: z::core::ringIterator&lt; T, LEN &gt; Class Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.17</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.19</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -70,7 +70,7 @@ $(function() { codefold.init(); });
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('classz_1_1core_1_1circularIterator.html','','classz_1_1core_1_1circularIterator-members'); });
+$(function(){initNavTree('classz_1_1core_1_1ringIterator.html','','classz_1_1core_1_1ringIterator-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -96,56 +96,55 @@ $(function(){initNavTree('classz_1_1core_1_1circularIterator.html','','classz_1_
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">z::core::circularIterator&lt; TYPE, LEN &gt; Class Template Reference</div></div>
+  <div class="headertitle"><div class="title">z::core::ringIterator&lt; T, LEN &gt; Class Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>A custom iterator for circular buffers.  
+<p>A custom iterator for iterating over elements in a ring buffer.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="circularBuffer_8hpp_source.html">circularBuffer.hpp</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="ringBuffer_8hpp_source.html">ringBuffer.hpp</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a95815db4b258044a328edc70f86470c6" id="r_a95815db4b258044a328edc70f86470c6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95815db4b258044a328edc70f86470c6">circularIterator</a> (const TYPE *buffer, int index) noexcept</td></tr>
-<tr class="memdesc:a95815db4b258044a328edc70f86470c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
-<tr class="memitem:a5eedf077e91dd10f8660e30be69252e3" id="r_a5eedf077e91dd10f8660e30be69252e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a95815db4b258044a328edc70f86470c6">circularIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5eedf077e91dd10f8660e30be69252e3">operator++</a> () noexcept</td></tr>
-<tr class="memdesc:a5eedf077e91dd10f8660e30be69252e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move to the next spot in the buffer.  <br /></td></tr>
-<tr class="memitem:aa08c23d40eee0e494b30f94965a3e124" id="r_aa08c23d40eee0e494b30f94965a3e124"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa08c23d40eee0e494b30f94965a3e124">operator!=</a> (const <a class="el" href="#a95815db4b258044a328edc70f86470c6">circularIterator</a> &amp;other) const noexcept</td></tr>
-<tr class="memdesc:aa08c23d40eee0e494b30f94965a3e124"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inequality operator.  <br /></td></tr>
-<tr class="memitem:abdb53306a38dd15cccd69838aa395539" id="r_abdb53306a38dd15cccd69838aa395539"><td class="memItemLeft" align="right" valign="top">const TYPE &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdb53306a38dd15cccd69838aa395539">operator*</a> () const noexcept</td></tr>
-<tr class="memdesc:abdb53306a38dd15cccd69838aa395539"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dereference operator.  <br /></td></tr>
+<tr class="memitem:a1cdf2ea73cdb5c46e7373b8be672d0ec" id="r_a1cdf2ea73cdb5c46e7373b8be672d0ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">ringIterator</a> (const T *data, size_t index)</td></tr>
+<tr class="memdesc:a1cdf2ea73cdb5c46e7373b8be672d0ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="memitem:a810fbfe8aa78d010ba5dc02ab08a1621" id="r_a810fbfe8aa78d010ba5dc02ab08a1621"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">ringIterator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a810fbfe8aa78d010ba5dc02ab08a1621">operator++</a> ()</td></tr>
+<tr class="memdesc:a810fbfe8aa78d010ba5dc02ab08a1621"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increment the current index.  <br /></td></tr>
+<tr class="memitem:a91810fe96c00241176c41ebfbc00b8b4" id="r_a91810fe96c00241176c41ebfbc00b8b4"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91810fe96c00241176c41ebfbc00b8b4">operator*</a> ()</td></tr>
+<tr class="memdesc:a91810fe96c00241176c41ebfbc00b8b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dereference operator.  <br /></td></tr>
+<tr class="memitem:a38f1e2956eff93bc2a4c219d8c0e67d3" id="r_a38f1e2956eff93bc2a4c219d8c0e67d3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38f1e2956eff93bc2a4c219d8c0e67d3">operator!=</a> (const <a class="el" href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">ringIterator</a> &amp;other) const</td></tr>
+<tr class="memdesc:a38f1e2956eff93bc2a4c219d8c0e67d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality operator.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;typename TYPE, unsigned int LEN&gt;<br />
-class z::core::circularIterator&lt; TYPE, LEN &gt;</div><p>A custom iterator for circular buffers. </p>
-<p>This iterator allows C++'s range based for loop syntax. </p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T, size_t LEN&gt;<br />
+class z::core::ringIterator&lt; T, LEN &gt;</div><p>A custom iterator for iterating over elements in a ring buffer. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a95815db4b258044a328edc70f86470c6" name="a95815db4b258044a328edc70f86470c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a95815db4b258044a328edc70f86470c6">&#9670;&#160;</a></span>circularIterator()</h2>
+<a id="a1cdf2ea73cdb5c46e7373b8be672d0ec" name="a1cdf2ea73cdb5c46e7373b8be672d0ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">&#9670;&#160;</a></span>ringIterator()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename TYPE, unsigned int LEN&gt; </div>
+template&lt;typename T, size_t LEN&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classz_1_1core_1_1circularIterator.html">z::core::circularIterator</a>&lt; TYPE, LEN &gt;::circularIterator </td>
+          <td class="memname"><a class="el" href="classz_1_1core_1_1ringIterator.html">z::core::ringIterator</a>&lt; T, LEN &gt;::ringIterator </td>
           <td>(</td>
-          <td class="paramtype">const TYPE *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+          <td class="paramtype">const T *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -153,8 +152,8 @@ template&lt;typename TYPE, unsigned int LEN&gt; </div>
 <p>Constructor. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">buffer</td><td>The raw buffer data. </td></tr>
-    <tr><td class="paramname">index</td><td>The current index in the buffer. </td></tr>
+    <tr><td class="paramname">data</td><td>The buffer data. </td></tr>
+    <tr><td class="paramname">index</td><td>The index in the buffer. </td></tr>
   </table>
   </dd>
 </dl>
@@ -162,85 +161,49 @@ template&lt;typename TYPE, unsigned int LEN&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="aa08c23d40eee0e494b30f94965a3e124" name="aa08c23d40eee0e494b30f94965a3e124"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa08c23d40eee0e494b30f94965a3e124">&#9670;&#160;</a></span>operator!=()</h2>
+<a id="a38f1e2956eff93bc2a4c219d8c0e67d3" name="a38f1e2956eff93bc2a4c219d8c0e67d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38f1e2956eff93bc2a4c219d8c0e67d3">&#9670;&#160;</a></span>operator!=()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename TYPE, unsigned int LEN&gt; </div>
+template&lt;typename T, size_t LEN&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool <a class="el" href="classz_1_1core_1_1circularIterator.html">z::core::circularIterator</a>&lt; TYPE, LEN &gt;::operator!= </td>
+          <td class="memname">bool <a class="el" href="classz_1_1core_1_1ringIterator.html">z::core::ringIterator</a>&lt; T, LEN &gt;::operator!= </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a95815db4b258044a328edc70f86470c6">circularIterator</a>&lt; TYPE, LEN &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">ringIterator</a>&lt; T, LEN &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Inequality operator. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">other</td><td>The other iterator to compare against. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>True if these iterators are not pointing at the same item, false otherwise. </dd></dl>
+<p>Equality operator. </p>
+<dl class="section return"><dt>Returns</dt><dd>True if this and other are pointing to the same index, false otherwise. </dd></dl>
 
 </div>
 </div>
-<a id="abdb53306a38dd15cccd69838aa395539" name="abdb53306a38dd15cccd69838aa395539"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abdb53306a38dd15cccd69838aa395539">&#9670;&#160;</a></span>operator*()</h2>
+<a id="a91810fe96c00241176c41ebfbc00b8b4" name="a91810fe96c00241176c41ebfbc00b8b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91810fe96c00241176c41ebfbc00b8b4">&#9670;&#160;</a></span>operator*()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename TYPE, unsigned int LEN&gt; </div>
+template&lt;typename T, size_t LEN&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const TYPE &amp; <a class="el" href="classz_1_1core_1_1circularIterator.html">z::core::circularIterator</a>&lt; TYPE, LEN &gt;::operator* </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Dereference operator. </p>
-<dl class="section return"><dt>Returns</dt><dd>The data at the current index. </dd></dl>
-
-</div>
-</div>
-<a id="a5eedf077e91dd10f8660e30be69252e3" name="a5eedf077e91dd10f8660e30be69252e3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5eedf077e91dd10f8660e30be69252e3">&#9670;&#160;</a></span>operator++()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TYPE, unsigned int LEN&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="#a95815db4b258044a328edc70f86470c6">circularIterator</a> <a class="el" href="classz_1_1core_1_1circularIterator.html">z::core::circularIterator</a>&lt; TYPE, LEN &gt;::operator++ </td>
+          <td class="memname">T <a class="el" href="classz_1_1core_1_1ringIterator.html">z::core::ringIterator</a>&lt; T, LEN &gt;::operator* </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -248,18 +211,48 @@ template&lt;typename TYPE, unsigned int LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Move to the next spot in the buffer. </p>
-<dl class="section return"><dt>Returns</dt><dd>A new iterator at the next index. </dd></dl>
+<p>Dereference operator. </p>
+<dl class="section return"><dt>Returns</dt><dd>The data this iterator is pointing to. </dd></dl>
+
+</div>
+</div>
+<a id="a810fbfe8aa78d010ba5dc02ab08a1621" name="a810fbfe8aa78d010ba5dc02ab08a1621"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a810fbfe8aa78d010ba5dc02ab08a1621">&#9670;&#160;</a></span>operator++()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, size_t LEN&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1cdf2ea73cdb5c46e7373b8be672d0ec">ringIterator</a> &amp; <a class="el" href="classz_1_1core_1_1ringIterator.html">z::core::ringIterator</a>&lt; T, LEN &gt;::operator++ </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Increment the current index. </p>
+<dl class="section return"><dt>Returns</dt><dd>This iterator after incrementing. </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>z/core/<a class="el" href="circularBuffer_8hpp_source.html">circularBuffer.hpp</a></li>
+<li>z/core/<a class="el" href="ringBuffer_8hpp_source.html">ringBuffer.hpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -274,7 +267,7 @@ template&lt;typename TYPE, unsigned int LEN&gt; </div>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>z</b></li><li class="navelem"><a href="namespacez_1_1core.html">core</a></li><li class="navelem"><a href="classz_1_1core_1_1circularIterator.html">circularIterator</a></li>
+    <li class="navelem"><b>z</b></li><li class="navelem"><a href="namespacez_1_1core.html">core</a></li><li class="navelem"><a href="classz_1_1core_1_1ringIterator.html">ringIterator</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

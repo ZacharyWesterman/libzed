@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.17</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.19</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -287,8 +287,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a5d8d7d271ff8f9fe69233f7d25844dc8" id="r_a5d8d7d271ff8f9fe69233f7d25844dc8"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d8d7d271ff8f9fe69233f7d25844dc8">getIndexOf</a> (const T &amp;object, int start=0, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>=-1) const override</td></tr>
-<tr class="memdesc:a5d8d7d271ff8f9fe69233f7d25844dc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
+<tr class="memitem:ac2e998c2f345b7834584567680079b54" id="r_ac2e998c2f345b7834584567680079b54"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac2e998c2f345b7834584567680079b54">getIndexOf</a> (const T &amp;object, int start, int <a class="el" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>) const override</td></tr>
+<tr class="memdesc:ac2e998c2f345b7834584567680079b54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a given object is in the array.  <br /></td></tr>
 <tr class="inherit_header pro_methods_classz_1_1core_1_1array"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classz_1_1core_1_1array')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classz_1_1core_1_1array.html">z::core::array&lt; T &gt;</a></td></tr>
 <tr class="memitem:a3e92206f09413a1724056a4a290baed3 inherit pro_methods_classz_1_1core_1_1array" id="r_a3e92206f09413a1724056a4a290baed3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1array.html#a3e92206f09413a1724056a4a290baed3">init</a> (const T &amp;arg1)</td></tr>
 <tr class="memdesc:a3e92206f09413a1724056a4a290baed3 inherit pro_methods_classz_1_1core_1_1array"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function for single object initialization.  <br /></td></tr>
@@ -447,8 +447,8 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="a5d8d7d271ff8f9fe69233f7d25844dc8" name="a5d8d7d271ff8f9fe69233f7d25844dc8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d8d7d271ff8f9fe69233f7d25844dc8">&#9670;&#160;</a></span>getIndexOf()</h2>
+<a id="ac2e998c2f345b7834584567680079b54" name="ac2e998c2f345b7834584567680079b54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2e998c2f345b7834584567680079b54">&#9670;&#160;</a></span>getIndexOf()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -466,12 +466,12 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>start</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>end</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -486,7 +486,9 @@ template&lt;typename T&gt; </div>
 <p>/note The objects this array contains must be trivially comparable, or have <a class="el" href="classz_1_1core_1_1array.html#a130988c06198f98bf7b2eab6b94de5af" title="Array greater-than operator.">operator&gt;()</a> and <a class="el" href="classz_1_1core_1_1array.html#a70552b7a320b77bc4cf47f7e73cfcfed" title="Array less-than operator.">operator&lt;()</a> defined.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">object</td><td>the object to search for.</td></tr>
+    <tr><td class="paramname">object</td><td>the object to search for. </td></tr>
+    <tr><td class="paramname">start</td><td>The starting index, inclusive. If negative, offset is backwards from the end of the array. </td></tr>
+    <tr><td class="paramname">end</td><td>The ending index, exclusive. If negative, offset is backwards from the end of the array.</td></tr>
   </table>
   </dd>
 </dl>

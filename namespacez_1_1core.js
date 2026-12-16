@@ -2,8 +2,6 @@ var namespacez_1_1core =
 [
     [ "array", "classz_1_1core_1_1array.html", "classz_1_1core_1_1array" ],
     [ "arrayLike", "classz_1_1core_1_1arrayLike.html", "classz_1_1core_1_1arrayLike" ],
-    [ "circularIterator", "classz_1_1core_1_1circularIterator.html", "classz_1_1core_1_1circularIterator" ],
-    [ "circularBuffer", "classz_1_1core_1_1circularBuffer.html", "classz_1_1core_1_1circularBuffer" ],
     [ "generatorIter", "classz_1_1core_1_1generatorIter.html", "classz_1_1core_1_1generatorIter" ],
     [ "generator", "classz_1_1core_1_1generator.html", "classz_1_1core_1_1generator" ],
     [ "hash32gen", "structz_1_1core_1_1hash32gen.html", null ],
@@ -12,6 +10,8 @@ var namespacez_1_1core =
     [ "iterable", "classz_1_1core_1_1iterable.html", "classz_1_1core_1_1iterable" ],
     [ "memoize&lt; R(Args...)&gt;", "classz_1_1core_1_1memoize_3_01R_07Args_8_8_8_08_4.html", "classz_1_1core_1_1memoize_3_01R_07Args_8_8_8_08_4" ],
     [ "refArray", "classz_1_1core_1_1refArray.html", "classz_1_1core_1_1refArray" ],
+    [ "ringIterator", "classz_1_1core_1_1ringIterator.html", "classz_1_1core_1_1ringIterator" ],
+    [ "ringBuffer", "classz_1_1core_1_1ringBuffer.html", "classz_1_1core_1_1ringBuffer" ],
     [ "sentinel", "classz_1_1core_1_1sentinel.html", "classz_1_1core_1_1sentinel" ],
     [ "sizable", "classz_1_1core_1_1sizable.html", "classz_1_1core_1_1sizable" ],
     [ "sortedArray", "classz_1_1core_1_1sortedArray.html", "classz_1_1core_1_1sortedArray" ],
