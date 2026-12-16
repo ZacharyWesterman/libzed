@@ -16,6 +16,23 @@ namespace core {
  */
 template <typename T>
 class sortedArray : public array<T> {
+protected:
+	/**
+	 * @brief Check if a given object is in the array.
+	 *
+	 * Locates the desired index using a binary search,
+	 * as the array is expected to be sorted.
+	 *
+	 * /note The objects this array contains must be trivially
+	 * comparable, or have operator>() and operator<() defined.
+	 *
+	 * @param object the object to search for.
+	 *
+	 * @return The first index that the object was found at.
+	 * @b -1 if it was not found.
+	 */
+	virtual int getIndexOf(const T &object, int start = 0, int end = -1) const override;
+
 public:
 	/// Default constructor.
 	sortedArray() {}
@@ -49,22 +66,6 @@ public:
 	virtual int add(const T &object) override;
 
 	/**
-	 * @brief Check if a given object is in the array.
-	 *
-	 * Locates the desired index using a binary search,
-	 * as the array is expected to be sorted.
-	 *
-	 * /note The objects this array contains must be trivially
-	 * comparable, or have operator>() and operator<() defined.
-	 *
-	 * @param object the object to search for.
-	 *
-	 * @return The first index that the object was found at.
-	 * @b -1 if it was not found.
-	 */
-	virtual int find(const T &object) const override;
-
-	/**
 	 * @brief Find an index where the given object
 	 * can be inserted while keeping the array sorted.
 	 *
@@ -95,13 +96,13 @@ int sortedArray<T>::add(const T &object) {
 }
 
 template <typename T>
-int sortedArray<T>::find(const T &object) const {
+int sortedArray<T>::getIndexOf(const T &object, int begin, int end) const {
 	if (this->array_data.size() == 0) {
 		return -1;
 	}
 
-	int left = 0;
-	int right = this->array_data.size() - 1;
+	int left = begin;
+	int right = end - 1;
 
 	while (left < right) {
 		int center = (left + right) / 2;

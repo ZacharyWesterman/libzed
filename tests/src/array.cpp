@@ -429,3 +429,15 @@ TEST_CASE("Defaulted array indexing", "[array]") {
 	REQUIRE(arr1.pop_or(0) == 0);
 	REQUIRE(arr2.pop_or(0) == 0);
 }
+
+TEST_CASE("Array searching", "[array]") {
+	array<int> arr = {3, 1, 4, 1, 5, 9, 2, 6};
+
+	REQUIRE(arr.find(4) == 2);
+	REQUIRE(arr.find(1) == 1);
+	REQUIRE(arr.findLast(1) == 3);
+	REQUIRE(arr.find(999) == -1);
+	REQUIRE(arr.findLast(999) == -1);
+	REQUIRE(arr.find(1, 1) == 1);
+	REQUIRE(arr.find(1, 2) == 3);
+}

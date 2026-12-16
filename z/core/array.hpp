@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <functional>
 #include <initializer_list>
+#include <optional>
 #include <random>
 #include <stdexcept>
 #include <vector>
@@ -105,6 +106,48 @@ protected:
 	 */
 	virtual bool lt(const T &arg1, const T &arg2) const {
 		return lesser(arg1, arg2);
+	}
+
+	/**
+	 * @brief Find the index of an object in the array with a predicate.
+	 * @param predicate The predicate to apply to each index/item pair. If it returns true, the object is found.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 * @return The first index that the object was found at.
+	 * @b -1 if it was not found.
+	 */
+	virtual int getIndexOf(std::function<bool(int, const T &)> predicate, int start, int end) const {
+		int increment = start < end ? 1 : -1;
+		for (int i = start; i != end; i += increment) {
+			if (predicate(i, array_data[i])) {
+				return i;
+			}
+		}
+		return -1;
+	}
+
+	/**
+	 * @brief Find the index of an object in the array with a predicate.
+	 * @param predicate The predicate to apply to each item. If it returns true, the object is found.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 * @return The first index that the object was found at.
+	 * @b -1 if it was not found.
+	 */
+	virtual int getIndexOf(std::function<bool(const T &)> predicate, int start, int end) const {
+		return getIndexOf([&predicate](int, const T &item) { return predicate(item); }, start, end);
+	}
+
+	/**
+	 * @brief Find the index of an object in the array by value.
+	 * @param predicate The value to search for.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 * @return The first index that the object was found at.
+	 * @b -1 if it was not found.
+	 */
+	virtual int getIndexOf(const T &object, int start, int end) const {
+		return getIndexOf([&object, this](int, const T &item) { return eq(item, object); }, start, end);
 	}
 
 public:
@@ -378,171 +421,138 @@ public:
 	}
 
 	/**
-	 * @brief Find the index of a given object in the array.
+	 * @brief Find the first index of an object in the array.
 	 *
-	 * Locates the desired index using a linear search,
-	 * as the array is expected to be unsorted.
+	 * Locates the desired index using either exact object comparison or a predicate to apply to each item.
+	 * The actual searching algorithm may differ based on whether the array is guaranteed to be sorted.
 	 *
-	 * @param object the object to search for.
+	 * Possible types for valueOrPredicate are:
+	 *
+	 * - `const T& object` - Search by comparing each object in the array to this object.
+	 *
+	 * - `fn(const T& object) -> bool` - Run this function on each object; if it returns true, the object is found.
+	 *
+	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
+	 *
+	 * @param valueOrPredicate The value or predicate to search with.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
 	 *
 	 * @return The first index that the object was found at.
 	 * @b -1 if it was not found.
 	 */
-	virtual int find(const T &object) const {
-		for (int i = 0; i < (int)array_data.size(); i++) {
-			if (eq(array_data.at(i), object)) {
-				return i;
-			}
-		}
-
-		return -1;
+	template <typename U>
+	inline int find(U valueOrPredicate, int start = 0, int end = -1) const {
+		return getIndexOf(valueOrPredicate, start < 0 ? length() + start : start, end < 0 ? length() + end + 1 : end);
 	}
 
 	/**
-	 * @brief Find the index of the first element in the array that satisfies a given predicate.
+	 * @brief Find the last index of an object in the array.
 	 *
-	 * Locates the desired index using a linear search,
-	 * as the search condition may not be ordered in the same way the elements are.
+	 * Locates the desired index using either exact object comparison or a predicate to apply to each item.
+	 * The actual searching algorithm may differ based on whether the array is guaranteed to be sorted.
 	 *
-	 * @param predicate The predicate to run on each element.
+	 * Possible types for valueOrPredicate are:
 	 *
-	 * @return The first index where the predicate returned true.
-	 * @b -1 if the predicate never returned true.
-	 */
-	int find(std::function<bool(const T &)> predicate) const {
-		for (int i = 0; i < (int)array_data.size(); i++) {
-			if (predicate(array_data.at(i))) {
-				return i;
-			}
-		}
-
-		return -1;
-	}
-
-	/**
-	 * @brief Find the index of the first element in the array that satisfies a given predicate.
+	 * - `const T& object` - Search by comparing each object in the array to this object.
 	 *
-	 * Locates the desired index using a linear search,
-	 * as the search condition may not be ordered in the same way the elements are.
+	 * - `fn(const T& object) -> bool` - Run this function on each object; if it returns true, the object is found.
 	 *
-	 * @param predicate The predicate to run on each pair of index and element.
+	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
 	 *
-	 * @return The first index where the predicate returned true.
-	 * @b -1 if the predicate never returned true.
-	 */
-	int find(std::function<bool(int, const T &)> predicate) const {
-		for (int i = 0; i < (int)array_data.size(); i++) {
-			if (predicate(i, array_data.at(i))) {
-				return i;
-			}
-		}
-
-		return -1;
-	}
-
-	/**
-	 * @brief Find the last index of a given object in the array.
-	 *
-	 * Locates the desired index using a linear search.
-	 *
-	 * @param object the object to search for.
+	 * @param valueOrPredicate The value or predicate to search with.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
 	 *
 	 * @return The last index that the object was found at.
 	 * @b -1 if it was not found.
 	 */
-	int findLast(const T &object) const {
-		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
-			if (eq(array_data.at(i), object)) {
-				return i;
-			}
-		}
-		return -1;
+	template <typename U>
+	inline int findLast(U valueOrPredicate, int start = 0, int end = -1) const {
+		return getIndexOf(valueOrPredicate, end < 0 ? length() + end : end, start < 0 ? length() + start + 1 : start);
 	}
 
 	/**
-	 * @brief Find the index of the last element in the array that satisfies a given predicate.
+	 * @brief Find and return the first occurrence of an object in the array, if it exists.
 	 *
-	 * Locates the desired index using a linear search,
-	 * as the search condition may not be ordered in the same way the elements are.
+	 * Locates the desired index using either exact object comparison or a predicate to apply to each item.
+	 * The actual searching algorithm may differ based on whether the array is guaranteed to be sorted.
 	 *
-	 * @param predicate The predicate to run on each element.
+	 * Possible types for valueOrPredicate are:
 	 *
-	 * @return The last index where the predicate returned true.
-	 * @b -1 if the predicate never returned true.
+	 * - `const T& object` - Search by comparing each object in the array to this object.
+	 *
+	 * - `fn(const T& object) -> bool` - Run this function on each object; if it returns true, the object is found.
+	 *
+	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
+	 *
+	 * @param valueOrPredicate The value or predicate to search with.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 *
+	 * @return The located item, if it was found.
 	 */
-	int findLast(std::function<bool(const T &)> predicate) const {
-		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
-			if (predicate(array_data.at(i))) {
-				return i;
-			}
-		}
-
-		return -1;
-	}
-
-	/**
-	 * @brief Find the index of the last element in the array that satisfies a given predicate.
-	 *
-	 * Locates the desired index using a linear search,
-	 * as the search condition may not be ordered in the same way the elements are.
-	 *
-	 * @param predicate The predicate to run on each pair of index and element.
-	 *
-	 * @return The last index where the predicate returned true.
-	 * @b -1 if the predicate never returned true.
-	 */
-	int findLast(std::function<bool(int, const T &)> predicate) const {
-		for (int i = (int)array_data.size() - 1; i >= 0; i--) {
-			if (predicate(i, array_data.at(i))) {
-				return i;
-			}
-		}
-
-		return -1;
-	}
-
-	/**
-	 * @brief Remove the last occurence of a given object from the array.
-	 *
-	 * If the object wasn't found, then no operation is performed.
-	 *
-	 * @param object The object to search for.
-	 * @returns True if the object was found and removed, false if not found.
-	 */
-	inline bool removeLast(const T &object) {
-		const auto ix = findLast(object);
+	template <typename U>
+	inline std::optional<T> get(U valueOrPredicate, int start = 0, int end = -1) const {
+		int ix = find(valueOrPredicate, start, end);
 		if (ix > -1) {
-			remove(ix);
+			return array_data[ix];
 		}
-		return ix > -1;
+		return {};
 	}
 
 	/**
-	 * @brief Remove the last element in the array that satisfies a given predicate.
+	 * @brief Find and return the last occurrence of an object in the array, if it exists.
 	 *
-	 * If the object wasn't found, then no operation is performed.
+	 * Locates the desired index using either exact object comparison or a predicate to apply to each item.
+	 * The actual searching algorithm may differ based on whether the array is guaranteed to be sorted.
 	 *
-	 * @param predicate The predicate to run on each element.
-	 * @returns True if the object was found and removed, false if not found.
+	 * Possible types for valueOrPredicate are:
+	 *
+	 * - `const T& object` - Search by comparing each object in the array to this object.
+	 *
+	 * - `fn(const T& object) -> bool` - Run this function on each object; if it returns true, the object is found.
+	 *
+	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
+	 *
+	 * @param valueOrPredicate The value or predicate to search with.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 *
+	 * @return The located item, if it was found.
 	 */
-	inline bool removeLast(std::function<bool(const T &)> predicate) {
-		const auto ix = findLast(predicate);
+	template <typename U>
+	inline std::optional<T> getLast(U valueOrPredicate, int start = 0, int end = -1) const {
+		int ix = findLast(valueOrPredicate, start, end);
 		if (ix > -1) {
-			remove(ix);
+			return array_data[ix];
 		}
-		return ix > -1;
+		return {};
 	}
 
 	/**
-	 * @brief Remove the last element in the array that satisfies a given predicate.
+	 * @brief Remove the last occurrence of an object in the array, if it exists.
 	 *
-	 * If the object wasn't found, then no operation is performed.
+	 * Locates the desired index using either exact object comparison or a predicate to apply to each item.
+	 * The actual searching algorithm may differ based on whether the array is guaranteed to be sorted.
 	 *
-	 * @param predicate The predicate to run on each pair of index and element.
-	 * @returns True if the object was found and removed, false if not found.
+	 * Possible types for valueOrPredicate are:
+	 *
+	 * - `const T& object` - Search by comparing each object in the array to this object.
+	 *
+	 * - `fn(const T& object) -> bool` - Run this function on each object; if it returns true, the object is found.
+	 *
+	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
+	 *
+	 * @param valueOrPredicate The value or predicate to search with.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
+	 *
+	 * @return True if the object was found and removed, false if not found.
 	 */
-	inline bool removeLast(std::function<bool(int, const T &)> predicate) {
-		const auto ix = findLast(predicate);
+	template <typename U>
+	inline bool removeLast(U valueOrPredicate) {
+		const auto ix = findLast(valueOrPredicate);
 		if (ix > -1) {
 			remove(ix);
 		}
@@ -556,7 +566,7 @@ public:
 	 *
 	 * @return \b true if the object was found in the array, \b false otherwise.
 	 */
-	bool contains(const T &object) const noexcept {
+	inline bool contains(const T &object) const noexcept {
 		return find(object) > -1;
 	}
 
@@ -570,7 +580,7 @@ public:
 	 *
 	 * @return \b true if the predicate returned true on one of the elements, \b false otherwise.
 	 */
-	bool contains(std::function<bool(const T &)> predicate) const {
+	inline bool contains(std::function<bool(const T &)> predicate) const {
 		return find(predicate) > -1;
 	}
 
@@ -584,7 +594,7 @@ public:
 	 *
 	 * @return \b true if the predicate returned true on one of the elements, \b false otherwise.
 	 */
-	bool contains(std::function<bool(int, const T &)> predicate) const {
+	inline bool contains(std::function<bool(int, const T &)> predicate) const {
 		return find(predicate) > -1;
 	}
 
@@ -593,7 +603,7 @@ public:
 	 *
 	 * Sorts the array in-place, mutating existing values.
 	 */
-	void sort() noexcept {
+	inline void sort() noexcept {
 		sort(*this);
 	}
 
