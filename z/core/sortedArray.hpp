@@ -1,11 +1,9 @@
 #pragma once
-#ifndef SORTEDARRAY_H_INCLUDED
-#define SORTEDARRAY_H_INCLUDED
 
 #include "array.hpp"
 
-namespace z {
-namespace core {
+namespace z::core {
+
 /**
  * @brief An extension of the core::array class
  * which attempts to keep all data sorted.
@@ -103,8 +101,8 @@ int sortedArray<T>::getIndexOf(const T &object, int begin, int end) const {
 		return -1;
 	}
 
-	int left = begin < 0 ? length() - begin : begin;
-	int right = end < 0 ? length() - end : end - 1;
+	int left = begin < 0 ? this->array_data.size() - begin : begin;
+	int right = end < 0 ? this->array_data.size() - end : end - 1;
 
 	while (left < right) {
 		int center = (left + right) / 2;
@@ -155,7 +153,4 @@ int sortedArray<T>::findInsert(const T &object, bool allowDuplicates) const {
 	}
 }
 
-} // namespace core
-} // namespace z
-
-#endif // SORTEDARRAY_H_INCLUDED
+} // namespace z::core
