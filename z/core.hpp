@@ -16,8 +16,8 @@
 
 /// Arrays
 #include "core/array.hpp"
-#include "core/circularBuffer.hpp"
 #include "core/refArray.hpp"
+#include "core/ringBuffer.hpp"
 #include "core/sortedArray.hpp"
 #include "core/sortedRefArray.hpp"
 

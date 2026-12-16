@@ -27,11 +27,13 @@ protected:
 	 * comparable, or have operator>() and operator<() defined.
 	 *
 	 * @param object the object to search for.
+	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
+	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
 	 *
 	 * @return The first index that the object was found at.
 	 * @b -1 if it was not found.
 	 */
-	virtual int getIndexOf(const T &object, int start = 0, int end = -1) const override;
+	virtual int getIndexOf(const T &object, int start, int end) const override;
 
 public:
 	/// Default constructor.
@@ -101,8 +103,8 @@ int sortedArray<T>::getIndexOf(const T &object, int begin, int end) const {
 		return -1;
 	}
 
-	int left = begin;
-	int right = end - 1;
+	int left = begin < 0 ? length() - begin : begin;
+	int right = end < 0 ? length() - end : end - 1;
 
 	while (left < right) {
 		int center = (left + right) / 2;

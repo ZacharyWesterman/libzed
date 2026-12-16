@@ -140,7 +140,7 @@ protected:
 
 	/**
 	 * @brief Find the index of an object in the array by value.
-	 * @param predicate The value to search for.
+	 * @param object The value to search for.
 	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
 	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
 	 * @return The first index that the object was found at.
@@ -545,8 +545,6 @@ public:
 	 * - `fn(int index, const T& object) -> bool` - Run this function on each index/object pair; if it returns true, the object is found.
 	 *
 	 * @param valueOrPredicate The value or predicate to search with.
-	 * @param start The starting index, inclusive. If negative, offset is backwards from the end of the array.
-	 * @param end The ending index, exclusive. If negative, offset is backwards from the end of the array.
 	 *
 	 * @return True if the object was found and removed, false if not found.
 	 */
@@ -770,8 +768,8 @@ public:
 	 * This function applies a binary operation (provided as a lambda) to combine the elements of the array into a single value.
 	 * If the array is empty, the provided default value is returned.
 	 *
-	 * @param defaultValue The value to return if the array is empty.
 	 * @param lambda A function that takes two elements of type `T` and returns their combined result of type `T`.
+	 * @param defaultValue The value to return if the array is empty.
 	 * @return The result of the reduction operation.
 	 */
 	T reduce(std::function<T(const T &, const T &)> lambda, const T &defaultValue = {}) const;
