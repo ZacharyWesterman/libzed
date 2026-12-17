@@ -7,21 +7,20 @@ namespace core {
 	template <> \
 	array<string<E>> split(const string<E> &input, const string<E> &delim) noexcept { \
 		array<string<E>> list; \
-		int beg = 0; \
-		int len = delim.length(); \
-		if (!len) { \
+		if (!delim.length()) { \
 			for (auto i : input) { \
 				list.add(string<E>(i)); \
 			} \
 			return list; \
 		} \
-		int end = input.findAfter(delim, beg); \
-		while (end >= 0) { \
-			list.add(input.substr(beg, end - beg)); \
-			beg = end + len; \
-			end = input.findAfter(delim, beg); \
+		int last_ix = 0; \
+		int next_ix = input.find(delim); \
+		while (next_ix > -1) { \
+			list.add(input.substr(last_ix, next_ix - last_ix)); \
+			last_ix = next_ix + 1; \
+			next_ix = input.findAfter(delim, next_ix + 1); \
 		} \
-		list.add(input.substr(beg, input.length() - beg)); \
+		list.add(input.substr(last_ix, input.length() - last_ix)); \
 		return list; \
 	} \
 \
@@ -30,6 +29,10 @@ namespace core {
 		array<string<E>> list; \
 		const int len = input.length(); \
 		if (!count) { \
+			return list; \
+		} \
+		if (!len) { \
+			list.add(input); \
 			return list; \
 		} \
 		for (int i = 0; i < len; i += count) { \
