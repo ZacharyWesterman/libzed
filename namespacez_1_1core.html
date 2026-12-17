@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.19</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.20</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -241,6 +241,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ae6cdd37aef07fdd2c22a569638b4ddc9" id="r_ae6cdd37aef07fdd2c22a569638b4ddc9"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </td></tr>
 <tr class="memitem:ae6cdd37aef07fdd2c22a569638b4ddc9 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1array.html">array</a>&lt; <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6cdd37aef07fdd2c22a569638b4ddc9">split</a> (const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;input, const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;delim=&quot;&quot;) noexcept</td></tr>
 <tr class="memdesc:ae6cdd37aef07fdd2c22a569638b4ddc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into an array of strings according to a specified delimiter.  <br /></td></tr>
+<tr class="memitem:af4f6d6de23dc804b0ddf905db52fb0a6" id="r_af4f6d6de23dc804b0ddf905db52fb0a6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </td></tr>
+<tr class="memitem:af4f6d6de23dc804b0ddf905db52fb0a6 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1array.html">array</a>&lt; <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4f6d6de23dc804b0ddf905db52fb0a6">split</a> (const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;input, unsigned int count) noexcept</td></tr>
+<tr class="memdesc:af4f6d6de23dc804b0ddf905db52fb0a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into an array of strings according to a specified character count.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -1397,7 +1400,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ae6cdd37aef07fdd2c22a569638b4ddc9" name="ae6cdd37aef07fdd2c22a569638b4ddc9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6cdd37aef07fdd2c22a569638b4ddc9">&#9670;&#160;</a></span>split()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6cdd37aef07fdd2c22a569638b4ddc9">&#9670;&#160;</a></span>split() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1434,6 +1437,48 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A null array if the input string has 0 characters. Otherwise, an array containing all substrings between any occurring delimiters.</dd></dl>
+<dl class="section user"><dt>Re-Entry: This function is thread-safe. Simultaneous calls will not cause data races.</dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="af4f6d6de23dc804b0ddf905db52fb0a6" name="af4f6d6de23dc804b0ddf905db52fb0a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4f6d6de23dc804b0ddf905db52fb0a6">&#9670;&#160;</a></span>split() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classz_1_1core_1_1array.html">array</a>&lt; <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &gt; z::core::split </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Split a string into an array of strings according to a specified character count. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">input</td><td>The string to split into an array. </td></tr>
+    <tr><td class="paramname">count</td><td>The maximum number of characters each output string will contain.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>An empty array if the count is 0. Otherwise, an array containing all substrings of at <b>most</b> the given length.</dd></dl>
 <dl class="section user"><dt>Re-Entry: This function is thread-safe. Simultaneous calls will not cause data races.</dt><dd></dd></dl>
 
 </div>

@@ -34,7 +34,10 @@ var hierarchy =
             ] ]
           ] ]
         ] ],
-        [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ]
+        [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ],
+        [ "z::core::string< z::ascii >", "classz_1_1core_1_1string.html", null ],
+        [ "z::core::string< z::utf16 >", "classz_1_1core_1_1string.html", null ],
+        [ "z::core::string< z::utf32 >", "classz_1_1core_1_1string.html", null ]
       ] ]
     ] ],
     [ "z::core::indexable&lt; const zstring *&amp; &gt;", "classz_1_1core_1_1indexable.html", [
@@ -79,6 +82,9 @@ var hierarchy =
       [ "z::core::array< generic >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::array< zstring * >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::string< z::utf8 >", "classz_1_1core_1_1string.html", null ],
+      [ "z::core::string< z::ascii >", "classz_1_1core_1_1string.html", null ],
+      [ "z::core::string< z::utf16 >", "classz_1_1core_1_1string.html", null ],
+      [ "z::core::string< z::utf32 >", "classz_1_1core_1_1string.html", null ],
       [ "z::core::array< T >", "classz_1_1core_1_1array.html", null ],
       [ "z::core::ringBuffer< T, LEN >", "classz_1_1core_1_1ringBuffer.html", null ],
       [ "z::core::string< E >", "classz_1_1core_1_1string.html", null ],
