@@ -149,6 +149,7 @@ void trimFloatBuf(int base, bool force, uint8_t *fbuf, int *fbufsiz, uint8_t *ib
 #include "string/shared.hpp"
 #define ENCODING utf32
 #include "string/shared.hpp"
+#undef ENCODING
 
 std::ostream &operator<<(std::ostream &stream, const z::core::string<z::utf8> &object) {
 	return stream << object.cstring();

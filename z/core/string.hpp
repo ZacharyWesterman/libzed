@@ -1656,6 +1656,10 @@ public:
 
 typedef z::core::string<> zstring;
 typedef z::core::string<z::utf8> zpath;
+typedef z::core::string<z::ascii> zstringa;
+typedef z::core::string<z::utf8> zstring8;
+typedef z::core::string<z::utf16> zstring16;
+typedef z::core::string<z::utf32> zstring32;
 
 // Custom literals for simple string construction
 z::core::string<z::utf32> operator""_u32(char value);
