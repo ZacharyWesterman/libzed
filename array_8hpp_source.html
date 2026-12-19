@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.21</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.22</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -338,7 +338,7 @@ $(function(){initNavTree('array_8hpp_source.html','',''); });
 <div class="line"><a id="l00470" name="l00470"></a><span class="lineno">  470</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> U&gt;</div>
 <div class="foldopen" id="foldopen00471" data-start="{" data-end="}">
 <div class="line"><a id="l00471" name="l00471"></a><span class="lineno"><a class="line" href="classz_1_1core_1_1array.html#a77a49d8ee5f996955db5dc1eca31df65">  471</a></span>    <span class="keyword">inline</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#a77a49d8ee5f996955db5dc1eca31df65">findLast</a>(U valueOrPredicate, <span class="keywordtype">int</span> start = 0, <span class="keywordtype">int</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> = -1)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#af8a066ef1234bc4815282425af00cc9d">getIndexOf</a>(valueOrPredicate, <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> &lt; 0 ? <a class="code hl_function" href="classz_1_1core_1_1array.html#a614ba0dff2431f71493d3d720c7d3ad2">length</a>() + <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> : <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a>, start &lt; 0 ? <a class="code hl_function" href="classz_1_1core_1_1array.html#a614ba0dff2431f71493d3d720c7d3ad2">length</a>() + start + 1 : start);</div>
+<div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classz_1_1core_1_1array.html#af8a066ef1234bc4815282425af00cc9d">getIndexOf</a>(valueOrPredicate, <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> &lt; 0 ? <a class="code hl_function" href="classz_1_1core_1_1array.html#a614ba0dff2431f71493d3d720c7d3ad2">length</a>() + <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> : <a class="code hl_function" href="classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14">end</a> - 1, (start &lt; 0 ? <a class="code hl_function" href="classz_1_1core_1_1array.html#a614ba0dff2431f71493d3d720c7d3ad2">length</a>() + start : start) + 1);</div>
 <div class="line"><a id="l00473" name="l00473"></a><span class="lineno">  473</span>    }</div>
 </div>
 <div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span></div>
