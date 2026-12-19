@@ -469,7 +469,7 @@ public:
 	 */
 	template <typename U>
 	inline int findLast(U valueOrPredicate, int start = 0, int end = -1) const {
-		return getIndexOf(valueOrPredicate, end < 0 ? length() + end : end, start < 0 ? length() + start + 1 : start);
+		return getIndexOf(valueOrPredicate, end < 0 ? length() + end : end - 1, (start < 0 ? length() + start : start) + 1);
 	}
 
 	/**
