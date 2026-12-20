@@ -13,14 +13,14 @@ struct dirscan {
 	/// The directory iterator.
 	fs::directory_iterator iter;
 	/// The type of file to list.
-	zpath fileType;
+	zpath ext;
 	/// Whether to include hidden files in the output.
 	bool showAll;
 	/// Whether the directory has been opened yet.
 	bool used;
 };
 
-core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileType, bool showAll) noexcept {
+core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &ext, bool showAll) noexcept {
 	core::array<zpath> output;
 
 	zpath searchPath = dir;
@@ -34,7 +34,7 @@ core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileT
 	return core::generator<zpath, dirscan *>(
 		new dirscan{
 			fs::directory_iterator(searchPath.cstring()),
-			fileType,
+			ext,
 			showAll,
 			false,
 		},
@@ -64,7 +64,7 @@ core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileT
 					continue;
 				}
 
-				if (state->fileType != '*' && !filename.endsWith('.'_zs + state->fileType)) {
+				if (state->ext.length() && !filename.endsWith(state->ext)) {
 					continue;
 				}
 

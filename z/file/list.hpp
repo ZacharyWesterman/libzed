@@ -23,16 +23,17 @@ struct dirscan;
  * @param dir the working directory. If \b dir is \b "",
  * then it is assumed to be the current working directory.
  *
- * @param fileType the file extension. If the type is \b "*",
- * then all types are accepted. Otherwise, the file type
- * is expected to have no leading period.
+ * @param ext the file extension. If an empty string,
+ * then all files are accepted. Otherwise, specifying an ext
+ * (including the dot, e.g. `.png`) will match all files that
+ * end with that text.
  *
  * @param showAll flag specifying whether to include
  * hidden files in the output.
  *
  * @return A generator that will list all files of the given type in the given directory.
  */
-core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &fileType = "*", bool showAll = true) noexcept;
+core::generator<zpath, dirscan *> listFiles(const zpath &dir, const zpath &ext = "", bool showAll = true) noexcept;
 
 /**
  * @brief List all sub-directories
