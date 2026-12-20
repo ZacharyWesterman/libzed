@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.23</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.24</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -140,8 +140,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab9558d9c2412deec9cd0c57ae5b0a5ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the contents of a file line-by-line.  <br /></td></tr>
 <tr class="memitem:ae90375dfecef1a06e0bb9bb9dd8ece1a" id="r_ae90375dfecef1a06e0bb9bb9dd8ece1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zstring, <a class="el" href="structz_1_1file_1_1fileHandle.html">fileHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae90375dfecef1a06e0bb9bb9dd8ece1a">lines</a> (std::istream &amp;stream) noexcept</td></tr>
 <tr class="memdesc:ae90375dfecef1a06e0bb9bb9dd8ece1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the contents of a stream line-by-line.  <br /></td></tr>
-<tr class="memitem:aa78dbac04643f2ac515f827d4000df6d" id="r_aa78dbac04643f2ac515f827d4000df6d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa78dbac04643f2ac515f827d4000df6d">listFiles</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, const zpath &amp;fileType=&quot;*&quot;, bool showAll=true) noexcept</td></tr>
-<tr class="memdesc:aa78dbac04643f2ac515f827d4000df6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all files of a given type in the given directory.  <br /></td></tr>
+<tr class="memitem:a6a251563b5baf14b8abdb8aa6d370adb" id="r_a6a251563b5baf14b8abdb8aa6d370adb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a251563b5baf14b8abdb8aa6d370adb">listFiles</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, const zpath &amp;<a class="el" href="#aec397eb177f1cd7dd7c89c2d5c1e426a">ext</a>=&quot;&quot;, bool showAll=true) noexcept</td></tr>
+<tr class="memdesc:a6a251563b5baf14b8abdb8aa6d370adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all files of a given type in the given directory.  <br /></td></tr>
 <tr class="memitem:a91b5304d64b9bdb448c5ebe0a8a795b4" id="r_a91b5304d64b9bdb448c5ebe0a8a795b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zpath, dirscan * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91b5304d64b9bdb448c5ebe0a8a795b4">listDirs</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>, bool showAll=false) noexcept</td></tr>
 <tr class="memdesc:a91b5304d64b9bdb448c5ebe0a8a795b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">List all sub-directories in the given directory.  <br /></td></tr>
 <tr class="memitem:ace9a92a8d06c47199b8e0b9afc21b470" id="r_ace9a92a8d06c47199b8e0b9afc21b470"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace9a92a8d06c47199b8e0b9afc21b470">makeDir</a> (const zpath &amp;<a class="el" href="#a04e1e094b61e5d83b5ae4497ae65074f">dir</a>) noexcept</td></tr>
@@ -560,8 +560,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aa78dbac04643f2ac515f827d4000df6d" name="aa78dbac04643f2ac515f827d4000df6d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa78dbac04643f2ac515f827d4000df6d">&#9670;&#160;</a></span>listFiles()</h2>
+<a id="a6a251563b5baf14b8abdb8aa6d370adb" name="a6a251563b5baf14b8abdb8aa6d370adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a251563b5baf14b8abdb8aa6d370adb">&#9670;&#160;</a></span>listFiles()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -577,7 +577,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const zpath &amp;</td>          <td class="paramname"><span class="paramname"><em>fileType</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;*&quot;</span>, </td>
+          <td class="paramtype">const zpath &amp;</td>          <td class="paramname"><span class="paramname"><em>ext</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -597,7 +597,7 @@ Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">dir</td><td>the working directory. If <b>dir</b> is <b>""</b>, then it is assumed to be the current working directory.</td></tr>
-    <tr><td class="paramname">fileType</td><td>the file extension. If the type is <b>"*"</b>, then all types are accepted. Otherwise, the file type is expected to have no leading period.</td></tr>
+    <tr><td class="paramname">ext</td><td>the file extension. If an empty string, then all files are accepted. Otherwise, specifying an ext (including the dot, e.g. <span class="tt">.png</span>) will match all files that end with that text.</td></tr>
     <tr><td class="paramname">showAll</td><td>flag specifying whether to include hidden files in the output.</td></tr>
   </table>
   </dd>
