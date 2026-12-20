@@ -13,6 +13,7 @@
 #include "file/execdir.hpp"
 #include "file/executable.hpp"
 #include "file/exists.hpp"
+#include "file/ext.hpp"
 #include "file/list.hpp"
 #include "file/makeDir.hpp"
 #include "file/path.hpp"

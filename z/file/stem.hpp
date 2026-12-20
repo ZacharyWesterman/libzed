@@ -1,3 +1,6 @@
+#pragma once
+/// @file stem.hpp
+
 #include "../core/string.hpp"
 
 namespace z::file {
@@ -10,6 +13,6 @@ namespace z::file {
  * @param path The file name.
  * @return The stem of the file name.
  */
-zpath stem(const zpath &path);
+zpath stem(const zpath &path) noexcept;
 
 } // namespace z::file

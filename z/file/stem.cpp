@@ -1,9 +1,8 @@
 #include "stem.hpp"
-#include "exceptions.hpp"
 
 namespace z::file {
 
-zpath stem(const zpath &path) {
+zpath stem(const zpath &path) noexcept {
 	auto slash = path.findLast("/");
 	auto dot = path.findLast(".");
 
