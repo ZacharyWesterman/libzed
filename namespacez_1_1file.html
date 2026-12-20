@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.22</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.23</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -134,6 +134,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a41f863b6ddde6ae39cbb591c38db0e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the full path of the running executable.  <br /></td></tr>
 <tr class="memitem:aa2db5230e856498aab43ce0f1a5f11e1" id="r_aa2db5230e856498aab43ce0f1a5f11e1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2db5230e856498aab43ce0f1a5f11e1">exists</a> (const zpath &amp;pathname) noexcept</td></tr>
 <tr class="memdesc:aa2db5230e856498aab43ce0f1a5f11e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether a file or directory with the given name exists.  <br /></td></tr>
+<tr class="memitem:aec397eb177f1cd7dd7c89c2d5c1e426a" id="r_aec397eb177f1cd7dd7c89c2d5c1e426a"><td class="memItemLeft" align="right" valign="top">zpath&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec397eb177f1cd7dd7c89c2d5c1e426a">ext</a> (const zpath &amp;<a class="el" href="#a6ad404e75472a7ea87b52f98cdad7ce8">path</a>) noexcept</td></tr>
+<tr class="memdesc:aec397eb177f1cd7dd7c89c2d5c1e426a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the extension of a file name.  <br /></td></tr>
 <tr class="memitem:ab9558d9c2412deec9cd0c57ae5b0a5ee" id="r_ab9558d9c2412deec9cd0c57ae5b0a5ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zstring, <a class="el" href="structz_1_1file_1_1fileHandle.html">fileHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9558d9c2412deec9cd0c57ae5b0a5ee">lines</a> (const zpath &amp;filename)</td></tr>
 <tr class="memdesc:ab9558d9c2412deec9cd0c57ae5b0a5ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the contents of a file line-by-line.  <br /></td></tr>
 <tr class="memitem:ae90375dfecef1a06e0bb9bb9dd8ece1a" id="r_ae90375dfecef1a06e0bb9bb9dd8ece1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">core::generator</a>&lt; zstring, <a class="el" href="structz_1_1file_1_1fileHandle.html">fileHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae90375dfecef1a06e0bb9bb9dd8ece1a">lines</a> (std::istream &amp;stream) noexcept</td></tr>
@@ -154,8 +156,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6a3d8734325b192871b75dae9514cceb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shorten the given directory string.  <br /></td></tr>
 <tr class="memitem:a4f8eff2e02ed88ca3b04d76c1008885a" id="r_a4f8eff2e02ed88ca3b04d76c1008885a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f8eff2e02ed88ca3b04d76c1008885a">size</a> (const zpath &amp;<a class="el" href="#a6ad404e75472a7ea87b52f98cdad7ce8">path</a>)</td></tr>
 <tr class="memdesc:a4f8eff2e02ed88ca3b04d76c1008885a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a file in bytes.  <br /></td></tr>
-<tr class="memitem:a9a49881e5ffc510e3a90e1800c001cce" id="r_a9a49881e5ffc510e3a90e1800c001cce"><td class="memItemLeft" align="right" valign="top">zpath&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a49881e5ffc510e3a90e1800c001cce">stem</a> (const zpath &amp;<a class="el" href="#a6ad404e75472a7ea87b52f98cdad7ce8">path</a>)</td></tr>
-<tr class="memdesc:a9a49881e5ffc510e3a90e1800c001cce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the stem of a file name.  <br /></td></tr>
+<tr class="memitem:a1615e8254f01bdc8b591045fec5b0b3c" id="r_a1615e8254f01bdc8b591045fec5b0b3c"><td class="memItemLeft" align="right" valign="top">zpath&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1615e8254f01bdc8b591045fec5b0b3c">stem</a> (const zpath &amp;<a class="el" href="#a6ad404e75472a7ea87b52f98cdad7ce8">path</a>) noexcept</td></tr>
+<tr class="memdesc:a1615e8254f01bdc8b591045fec5b0b3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the stem of a file name.  <br /></td></tr>
 <tr class="memitem:af5591ecd6550ce0c937bbb7bf8236cf8" id="r_af5591ecd6550ce0c937bbb7bf8236cf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5591ecd6550ce0c937bbb7bf8236cf8">write</a> (const zstring &amp;contents, const zpath &amp;filename, bool append=false)</td></tr>
 <tr class="memdesc:af5591ecd6550ce0c937bbb7bf8236cf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the contents of a string to a specified file.  <br /></td></tr>
 </table>
@@ -412,6 +414,41 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><b>True</b> if the file or directory exists. <b>False</b> otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="aec397eb177f1cd7dd7c89c2d5c1e426a" name="aec397eb177f1cd7dd7c89c2d5c1e426a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec397eb177f1cd7dd7c89c2d5c1e426a">&#9670;&#160;</a></span>ext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">zpath z::file::ext </td>
+          <td>(</td>
+          <td class="paramtype">const zpath &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the extension of a file name. </p>
+<p>For example, given a file <span class="tt">/path/to/file.<a class="el" href="#aec397eb177f1cd7dd7c89c2d5c1e426a" title="Get the extension of a file name.">ext</a></span>, this function will output <span class="tt">.<a class="el" href="#aec397eb177f1cd7dd7c89c2d5c1e426a" title="Get the extension of a file name.">ext</a></span>. If the file does not have an extension, an empty string is returned.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>The file name. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The file extension. </dd></dl>
 
 </div>
 </div>
@@ -772,11 +809,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a9a49881e5ffc510e3a90e1800c001cce" name="a9a49881e5ffc510e3a90e1800c001cce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9a49881e5ffc510e3a90e1800c001cce">&#9670;&#160;</a></span>stem()</h2>
+<a id="a1615e8254f01bdc8b591045fec5b0b3c" name="a1615e8254f01bdc8b591045fec5b0b3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1615e8254f01bdc8b591045fec5b0b3c">&#9670;&#160;</a></span>stem()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">zpath z::file::stem </td>
@@ -785,10 +825,15 @@ Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Get the stem of a file name. </p>
-<p>For example, given a file <span class="tt">/path/to/file.ext</span>, this function will output <span class="tt"><a class="el" href="namespacez_1_1file.html" title="This section contains file management functions and classes.">file</a></span>.</p>
+<p>For example, given a file <span class="tt">/path/to/file.<a class="el" href="#aec397eb177f1cd7dd7c89c2d5c1e426a" title="Get the extension of a file name.">ext</a></span>, this function will output <span class="tt"><a class="el" href="namespacez_1_1file.html" title="This section contains file management functions and classes.">file</a></span>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">path</td><td>The file name. </td></tr>

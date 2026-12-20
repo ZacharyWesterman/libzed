@@ -9,6 +9,7 @@ var dir_9a8214962be111a432ef85a20e528316 =
     [ "execdir.hpp", "execdir_8hpp_source.html", null ],
     [ "executable.hpp", "executable_8hpp_source.html", null ],
     [ "exists.hpp", "exists_8hpp_source.html", null ],
+    [ "ext.hpp", "ext_8hpp.html", "ext_8hpp" ],
     [ "info.hpp", "info_8hpp_source.html", null ],
     [ "library.hpp", "library_8hpp_source.html", null ],
     [ "lines.hpp", "lines_8hpp_source.html", null ],
@@ -19,6 +20,6 @@ var dir_9a8214962be111a432ef85a20e528316 =
     [ "remove.hpp", "remove_8hpp_source.html", null ],
     [ "shorten.hpp", "shorten_8hpp_source.html", null ],
     [ "size.hpp", "size_8hpp_source.html", null ],
-    [ "stem.hpp", "stem_8hpp_source.html", null ],
+    [ "stem.hpp", "stem_8hpp.html", "stem_8hpp" ],
     [ "write.hpp", "write_8hpp_source.html", null ]
 ];

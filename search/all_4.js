@@ -14,5 +14,7 @@ var searchData=
   ['execdir_11',['execdir',['../namespacez_1_1file.html#a497fc168cc1b68e5f10e51e7a40a914b',1,'z::file']]],
   ['executable_12',['executable',['../namespacez_1_1file.html#a41f863b6ddde6ae39cbb591c38db0e99',1,'z::file']]],
   ['exhausted_13',['exhausted',['../classz_1_1util_1_1dictRange.html#a1c079fd5551c8686fcb20372d82c4d6b',1,'z::util::dictRange']]],
-  ['exists_14',['exists',['../classz_1_1file_1_1info.html#a7441681a6584a45ea87fedbf41feb37f',1,'z::file::info::exists()'],['../namespacez_1_1file.html#aa2db5230e856498aab43ce0f1a5f11e1',1,'z::file::exists()']]]
+  ['exists_14',['exists',['../classz_1_1file_1_1info.html#a7441681a6584a45ea87fedbf41feb37f',1,'z::file::info::exists()'],['../namespacez_1_1file.html#aa2db5230e856498aab43ce0f1a5f11e1',1,'z::file::exists(const zpath &amp;pathname) noexcept']]],
+  ['ext_15',['ext',['../namespacez_1_1file.html#aec397eb177f1cd7dd7c89c2d5c1e426a',1,'z::file']]],
+  ['ext_2ehpp_16',['ext.hpp',['../ext_8hpp.html',1,'']]]
 ];

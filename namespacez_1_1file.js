@@ -13,6 +13,7 @@ var namespacez_1_1file =
     [ "execdir", "namespacez_1_1file.html#a497fc168cc1b68e5f10e51e7a40a914b", null ],
     [ "executable", "namespacez_1_1file.html#a41f863b6ddde6ae39cbb591c38db0e99", null ],
     [ "exists", "namespacez_1_1file.html#aa2db5230e856498aab43ce0f1a5f11e1", null ],
+    [ "ext", "namespacez_1_1file.html#aec397eb177f1cd7dd7c89c2d5c1e426a", null ],
     [ "lines", "namespacez_1_1file.html#ab9558d9c2412deec9cd0c57ae5b0a5ee", null ],
     [ "lines", "namespacez_1_1file.html#ae90375dfecef1a06e0bb9bb9dd8ece1a", null ],
     [ "listDirs", "namespacez_1_1file.html#a91b5304d64b9bdb448c5ebe0a8a795b4", null ],
@@ -23,6 +24,6 @@ var namespacez_1_1file =
     [ "remove", "namespacez_1_1file.html#a9565ebf975f279fe0f3ae5ee03497015", null ],
     [ "shorten", "namespacez_1_1file.html#a6a3d8734325b192871b75dae9514cceb", null ],
     [ "size", "namespacez_1_1file.html#a4f8eff2e02ed88ca3b04d76c1008885a", null ],
-    [ "stem", "namespacez_1_1file.html#a9a49881e5ffc510e3a90e1800c001cce", null ],
+    [ "stem", "namespacez_1_1file.html#a1615e8254f01bdc8b591045fec5b0b3c", null ],
     [ "write", "namespacez_1_1file.html#af5591ecd6550ce0c937bbb7bf8236cf8", null ]
 ];
