@@ -5,7 +5,7 @@ using z::core::array;
 using z::core::join;
 
 int main() {
-	array<zstring> strings = {"123", "abc", "11", "-400"};
+	const array<zstring> strings = {"123", "abc", "11", "-400"};
 
 	// Convert all the string values to integers.
 	// Note that non-numeric strings all go to zero.
@@ -21,4 +21,8 @@ int main() {
 	("Number list = ["_zs + join(numbers, ", ") + "]").writeln(std::cout);
 	("Sum of all numbers = "_zs + total_sum).writeln(std::cout);
 	("Sum of non-negative numbers = "_zs + nonneg_sum).writeln(std::cout);
+
+	for (auto [index, value] : strings.enumerate()) {
+		std::cout << index << ": " << value << std::endl;
+	}
 }

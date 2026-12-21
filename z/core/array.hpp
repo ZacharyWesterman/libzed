@@ -37,6 +37,39 @@ namespace core {
  */
 template <typename T>
 class array : public sizable, public arrayLike<const T &, T *> {
+private:
+	template <typename U>
+	struct enumeration {
+		U *data;
+		int length;
+
+		struct iterator {
+			U *data;
+			int index;
+
+			iterator &operator++() noexcept {
+				index++;
+				return *this;
+			}
+
+			std::pair<int, U &> operator*() noexcept {
+				return {index, data[index]};
+			}
+
+			bool operator!=(const iterator &other) const noexcept {
+				return index != other.index;
+			}
+		};
+
+		inline iterator begin() noexcept {
+			return {data, 0};
+		}
+
+		inline iterator end() noexcept {
+			return {data, length};
+		}
+	};
+
 protected:
 	/// The data in the array.
 	std::vector<T> array_data;
@@ -869,6 +902,42 @@ public:
 	}
 
 	/**
+	 * @brief Enumerate the array as {index, value} pairs.
+	 *
+	 * This function should be used when iterating over the array
+	 * using range-based for loop syntax. E.g.
+	 * ```cpp
+	 * array<zstring> arr = {"a", "b", "c"};
+	 * for (auto [index, value] = arr.enumerate()) {
+	 * 	...
+	 * }
+	 * ```
+	 *
+	 * @return An enumeration object for iterating over this array.
+	 */
+	inline enumeration<T> enumerate() noexcept {
+		return enumeration<T>{array_data.data(), length()};
+	}
+
+	/**
+	 * @brief Enumerate the array as {index, value} pairs.
+	 *
+	 * This function should be used when iterating over the array
+	 * using range-based for loop syntax. E.g.
+	 * ```cpp
+	 * array<zstring> arr = {"a", "b", "c"};
+	 * for (auto [index, value] = arr.enumerate()) {
+	 * 	...
+	 * }
+	 * ```
+	 *
+	 * @return An enumeration object for iterating over this array.
+	 */
+	inline enumeration<const T> enumerate() const noexcept {
+		return enumeration<const T>{array_data.data(), length()};
+	}
+
+	/**
 	 * @brief Get pointer to the beginning of the array.
 	 *
 	 * This member function should not be used directly.
@@ -876,7 +945,7 @@ public:
 	 *
 	 * @return A pointer to the first element in the array. 0 if no elements.
 	 */
-	T *begin() const noexcept override {
+	inline T *begin() const noexcept override {
 		return array_data.empty() ? NULL : (T *)&array_data.front();
 	}
 
@@ -888,7 +957,7 @@ public:
 	 *
 	 * @return A pointer to right after the last element in the array. 0 if no elements.
 	 */
-	T *end() const noexcept override {
+	inline T *end() const noexcept override {
 		return begin() + array_data.size();
 	}
 
