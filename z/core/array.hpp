@@ -38,33 +38,63 @@ namespace core {
 template <typename T>
 class array : public sizable, public arrayLike<const T &, T *> {
 private:
+	/**
+	 * @brief A struct for listing {index, value} pairs in an array.
+	 * @tparam U The type of the data.
+	 */
 	template <typename U>
 	struct enumeration {
+		/// @brief A pointer to the start of the raw array data.
 		U *data;
+		/// @brief The array length.
 		int length;
 
+		/// @brief A sub-struct for iterating over the enumeration.
 		struct iterator {
+			/// @brief A pointer to the start of the raw array data.
 			U *data;
+			/// @brief The current index in the array.
 			int index;
 
+			/**
+			 * @brief Increment operator.
+			 * @returns This iterator after incrementing;
+			 */
 			iterator &operator++() noexcept {
 				index++;
 				return *this;
 			}
 
+			/**
+			 * @brief Dereference operator.
+			 * @returns A pair of {index, value} from the array.
+			 */
 			std::pair<int, U &> operator*() noexcept {
 				return {index, data[index]};
 			}
 
+			/**
+			 * @brief Comparison operator.
+			 * @param other The iterator to compare against.
+			 * @returns True if they are the same, false if different.
+			 */
 			bool operator!=(const iterator &other) const noexcept {
 				return index != other.index;
 			}
 		};
 
+		/**
+		 * @brief Get an iterator pointing to the beginning of the array.
+		 * @returns The starting iterator.
+		 */
 		inline iterator begin() noexcept {
 			return {data, 0};
 		}
 
+		/**
+		 * @brief Get an iterator pointing after the end of the array.
+		 * @returns The ending iterator.
+		 */
 		inline iterator end() noexcept {
 			return {data, length};
 		}
@@ -218,6 +248,7 @@ public:
 	/// Destructor
 	virtual ~array() {}
 
+	/// Clear the data in the array.
 	inline void clear();
 
 	/**
@@ -369,7 +400,33 @@ public:
 		return element;
 	}
 
-	array &insert(const T &, int);
+	/**
+	 * @brief Insert an object into the array.
+	 *
+	 * Inserts an object into the given index in the array, if possible.
+	 * If the index is negative, insert starting at the end of the array.
+	 * (e.g. -1 inserts at the end, -2 inserts *before* the last element, etc.)
+	 *
+	 * @param object the data to add to the array.
+	 * @param index the index in the array to insert the object.
+	 *
+	 * @return A reference to this array after modification.
+	 */
+	array &insert(const T &object, int index);
+
+	/**
+	 * @brief Insert another array into this array.
+	 *
+	 * Inserts all elements into the given index in the array, if possible.
+	 * If the index is negative, insert starting at the end of the array.
+	 * (e.g. -1 inserts at the end, -2 inserts *before* the last element, etc.)
+	 *
+	 * @param other The data to add to the array.
+	 * @param index the index in the array to insert the object.
+	 *
+	 * @return A reference to this array after modification.
+	 */
+	array &insert(const array &other, int index);
 
 	void append(const T &);
 
@@ -1228,24 +1285,11 @@ inline bool array<T>::operator<=(const array<T> &other) const {
 	return !operator>(other);
 }
 
-/// Clear the data in the array.
 template <typename T>
 inline void array<T>::clear() {
 	array_data.clear();
 }
 
-/**
- * @brief Insert an object into the array.
- *
- * Inserts an object into the given index in the array, if possible.
- * If the index is negative, insert starting at the end of the array.
- * (e.g. -1 inserts at the end, -2 inserts *before* the last element, etc.)
- *
- * @param object the data to add to the array.
- * @param index the index in the array to insert the object.
- *
- * @return A reference to this array after modification.
- */
 template <typename T>
 array<T> &array<T>::insert(const T &object, int index) {
 	// if index is negative, insert from end of the array.
@@ -1262,6 +1306,28 @@ array<T> &array<T>::insert(const T &object, int index) {
 	}
 
 	array_data.insert(array_data.begin() + index, object);
+
+	return *this;
+}
+
+template <typename T>
+array<T> &array<T>::insert(const array &other, int index) {
+	// if index is negative, insert from end of the array.
+	if (index < 0) {
+		index += array_data.size() + 1;
+	}
+
+	// keep within bounds of array.
+	if (index > (int)array_data.size()) {
+		index = array_data.size();
+	}
+	if (index < 0) {
+		index = 0;
+	}
+
+	for (const auto &item : other.array_data) {
+		array_data.insert(array_data.begin() + index++, item);
+	}
 
 	return *this;
 }
