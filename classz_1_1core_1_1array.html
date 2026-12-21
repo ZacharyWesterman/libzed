@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.25</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.26</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -167,8 +167,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memdesc:a224ba0248b2a49405082073f42e36b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array. <br /></td></tr>
 <tr class="memitem:a815fae76f40de73ee68430b405a1d6db" id="r_a815fae76f40de73ee68430b405a1d6db"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a815fae76f40de73ee68430b405a1d6db">pop_or</a> (const T &amp;value)</td></tr>
 <tr class="memdesc:a815fae76f40de73ee68430b405a1d6db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the last element from this array, returning it, or a default value if empty.  <br /></td></tr>
-<tr class="memitem:a6c4816347d389719d52a78d4d233510d" id="r_a6c4816347d389719d52a78d4d233510d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c4816347d389719d52a78d4d233510d">insert</a> (const T &amp;, int)</td></tr>
-<tr class="memdesc:a6c4816347d389719d52a78d4d233510d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert an object into the array.  <br /></td></tr>
+<tr class="memitem:aafdbdf5663d117714a9a850196842998" id="r_aafdbdf5663d117714a9a850196842998"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafdbdf5663d117714a9a850196842998">insert</a> (const T &amp;object, int index)</td></tr>
+<tr class="memdesc:aafdbdf5663d117714a9a850196842998"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert an object into the array.  <br /></td></tr>
+<tr class="memitem:a1f0a1da5279dce97167d7dcefb775fcc" id="r_a1f0a1da5279dce97167d7dcefb775fcc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f0a1da5279dce97167d7dcefb775fcc">insert</a> (const <a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;other, int index)</td></tr>
+<tr class="memdesc:a1f0a1da5279dce97167d7dcefb775fcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert another array into this array.  <br /></td></tr>
 <tr class="memitem:a9e4325166734d7d716dbdec5f60cc5f1" id="r_a9e4325166734d7d716dbdec5f60cc5f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e4325166734d7d716dbdec5f60cc5f1">append</a> (const T &amp;)</td></tr>
 <tr class="memdesc:a9e4325166734d7d716dbdec5f60cc5f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append an object to the end of the array.  <br /></td></tr>
 <tr class="memitem:aa0c5687a4cced6de20ed24e410f02833" id="r_aa0c5687a4cced6de20ed24e410f02833"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0c5687a4cced6de20ed24e410f02833">remove</a> (int)</td></tr>
@@ -931,8 +933,8 @@ template&lt;typename T&gt; </div>
 <div class="line"><span class="keywordflow">for</span> (<span class="keyword">auto</span> [index, value] = arr.<a class="code hl_function" href="#ab725ee8ea2ae7b5879586c4d0cb13e16">enumerate</a>()) {</div>
 <div class="line"> ...</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassz_1_1core_1_1array_html_a6074006593c1f776b9bc4cbedcb88dd9"><div class="ttname"><a href="#a6074006593c1f776b9bc4cbedcb88dd9">z::core::array::array</a></div><div class="ttdeci">array()</div><div class="ttdoc">Default constructor.</div><div class="ttdef"><b>Definition</b> array.hpp:188</div></div>
-<div class="ttc" id="aclassz_1_1core_1_1array_html_ab725ee8ea2ae7b5879586c4d0cb13e16"><div class="ttname"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">z::core::array::enumerate</a></div><div class="ttdeci">enumeration&lt; T &gt; enumerate() noexcept</div><div class="ttdoc">Enumerate the array as {index, value} pairs.</div><div class="ttdef"><b>Definition</b> array.hpp:918</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1array_html_a6074006593c1f776b9bc4cbedcb88dd9"><div class="ttname"><a href="#a6074006593c1f776b9bc4cbedcb88dd9">z::core::array::array</a></div><div class="ttdeci">array()</div><div class="ttdoc">Default constructor.</div><div class="ttdef"><b>Definition</b> array.hpp:218</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1array_html_ab725ee8ea2ae7b5879586c4d0cb13e16"><div class="ttname"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">z::core::array::enumerate</a></div><div class="ttdeci">enumeration&lt; T &gt; enumerate() noexcept</div><div class="ttdoc">Enumerate the array as {index, value} pairs.</div><div class="ttdef"><b>Definition</b> array.hpp:975</div></div>
 </div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd>An enumeration object for iterating over this array. </dd></dl>
 
 </div>
@@ -1568,8 +1570,42 @@ template&lt;typename... Args&gt; </div>
 
 </div>
 </div>
-<a id="a6c4816347d389719d52a78d4d233510d" name="a6c4816347d389719d52a78d4d233510d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6c4816347d389719d52a78d4d233510d">&#9670;&#160;</a></span>insert()</h2>
+<a id="a1f0a1da5279dce97167d7dcefb775fcc" name="a1f0a1da5279dce97167d7dcefb775fcc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f0a1da5279dce97167d7dcefb775fcc">&#9670;&#160;</a></span>insert() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&lt; T &gt; &amp; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::insert </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insert another array into this array. </p>
+<p>Inserts all elements into the given index in the array, if possible. If the index is negative, insert starting at the end of the array. (e.g. -1 inserts at the end, -2 inserts <em>before</em> the last element, etc.)</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>The data to add to the array. </td></tr>
+    <tr><td class="paramname">index</td><td>the index in the array to insert the object.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A reference to this array after modification. </dd></dl>
+
+</div>
+</div>
+<a id="aafdbdf5663d117714a9a850196842998" name="aafdbdf5663d117714a9a850196842998"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafdbdf5663d117714a9a850196842998">&#9670;&#160;</a></span>insert() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

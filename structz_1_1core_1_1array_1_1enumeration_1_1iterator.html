@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.25</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.26</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -99,23 +99,137 @@ $(function(){initNavTree('structz_1_1core_1_1array_1_1enumeration_1_1iterator.ht
   <div class="headertitle"><div class="title">z::core::array&lt; T &gt;::enumeration&lt; U &gt;::iterator Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>A sub-struct for iterating over the enumeration.  
+ <a href="#details">More...</a></p>
+
+<p><code>#include &lt;<a class="el" href="array_8hpp_source.html">array.hpp</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:af8944d43fff48c188c1b7824b0d542c5" id="r_af8944d43fff48c188c1b7824b0d542c5"><td class="memItemLeft" align="right" valign="top"><a id="af8944d43fff48c188c1b7824b0d542c5" name="af8944d43fff48c188c1b7824b0d542c5"></a>
-<a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator++</b> () noexcept</td></tr>
-<tr class="memitem:a5e389965c6cc93aac60e0a41bca04e46" id="r_a5e389965c6cc93aac60e0a41bca04e46"><td class="memItemLeft" align="right" valign="top"><a id="a5e389965c6cc93aac60e0a41bca04e46" name="a5e389965c6cc93aac60e0a41bca04e46"></a>
-std::pair&lt; int, U &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>operator*</b> () noexcept</td></tr>
-<tr class="memitem:a18ad5bea53d12f70dc45200804718e95" id="r_a18ad5bea53d12f70dc45200804718e95"><td class="memItemLeft" align="right" valign="top"><a id="a18ad5bea53d12f70dc45200804718e95" name="a18ad5bea53d12f70dc45200804718e95"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!=</b> (const <a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp;other) const noexcept</td></tr>
+<tr class="memitem:af8944d43fff48c188c1b7824b0d542c5" id="r_af8944d43fff48c188c1b7824b0d542c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8944d43fff48c188c1b7824b0d542c5">operator++</a> () noexcept</td></tr>
+<tr class="memdesc:af8944d43fff48c188c1b7824b0d542c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increment operator.  <br /></td></tr>
+<tr class="memitem:a5e389965c6cc93aac60e0a41bca04e46" id="r_a5e389965c6cc93aac60e0a41bca04e46"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int, U &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e389965c6cc93aac60e0a41bca04e46">operator*</a> () noexcept</td></tr>
+<tr class="memdesc:a5e389965c6cc93aac60e0a41bca04e46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dereference operator.  <br /></td></tr>
+<tr class="memitem:a18ad5bea53d12f70dc45200804718e95" id="r_a18ad5bea53d12f70dc45200804718e95"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18ad5bea53d12f70dc45200804718e95">operator!=</a> (const <a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp;other) const noexcept</td></tr>
+<tr class="memdesc:a18ad5bea53d12f70dc45200804718e95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Comparison operator.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a5698e42748864387f68b42fe1a610dd5" id="r_a5698e42748864387f68b42fe1a610dd5"><td class="memItemLeft" align="right" valign="top"><a id="a5698e42748864387f68b42fe1a610dd5" name="a5698e42748864387f68b42fe1a610dd5"></a>
 U *&#160;</td><td class="memItemRight" valign="bottom"><b>data</b></td></tr>
+<tr class="memdesc:a5698e42748864387f68b42fe1a610dd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">A pointer to the start of the raw array data. <br /></td></tr>
 <tr class="memitem:aba4249502a7d09fb50d9ed7b5c4cfd7d" id="r_aba4249502a7d09fb50d9ed7b5c4cfd7d"><td class="memItemLeft" align="right" valign="top"><a id="aba4249502a7d09fb50d9ed7b5c4cfd7d" name="aba4249502a7d09fb50d9ed7b5c4cfd7d"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>index</b></td></tr>
+<tr class="memdesc:aba4249502a7d09fb50d9ed7b5c4cfd7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current index in the array. <br /></td></tr>
 </table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
+template&lt;typename U&gt;<br />
+struct z::core::array&lt; T &gt;::enumeration&lt; U &gt;::iterator</div><p>A sub-struct for iterating over the enumeration. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a18ad5bea53d12f70dc45200804718e95" name="a18ad5bea53d12f70dc45200804718e95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18ad5bea53d12f70dc45200804718e95">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::enumeration&lt; U &gt;::iterator::operator!= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Comparison operator. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>The iterator to compare against. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if they are the same, false if different. </dd></dl>
+
+</div>
+</div>
+<a id="a5e389965c6cc93aac60e0a41bca04e46" name="a5e389965c6cc93aac60e0a41bca04e46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e389965c6cc93aac60e0a41bca04e46">&#9670;&#160;</a></span>operator*()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; int, U &amp; &gt; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::enumeration&lt; U &gt;::iterator::operator* </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dereference operator. </p>
+<dl class="section return"><dt>Returns</dt><dd>A pair of {index, value} from the array. </dd></dl>
+
+</div>
+</div>
+<a id="af8944d43fff48c188c1b7824b0d542c5" name="af8944d43fff48c188c1b7824b0d542c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8944d43fff48c188c1b7824b0d542c5">&#9670;&#160;</a></span>operator++()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structz_1_1core_1_1array_1_1enumeration_1_1iterator.html">iterator</a> &amp; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::enumeration&lt; U &gt;::iterator::operator++ </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Increment operator. </p>
+<dl class="section return"><dt>Returns</dt><dd>This iterator after incrementing; </dd></dl>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li>z/core/<a class="el" href="array_8hpp_source.html">array.hpp</a></li>
 </ul>
