@@ -21,6 +21,8 @@ var classz_1_1core_1_1array =
     [ "contains", "classz_1_1core_1_1array.html#a9b3f85208265752de00e1edf9785a5ec", null ],
     [ "contains", "classz_1_1core_1_1array.html#acd9e53b90ccd325919534f310ea73dbd", null ],
     [ "end", "classz_1_1core_1_1array.html#af1f9e1261e762890f03307911b90bc14", null ],
+    [ "enumerate", "classz_1_1core_1_1array.html#ace9b4b92ba78c0ce0abd8f50e4d890b1", null ],
+    [ "enumerate", "classz_1_1core_1_1array.html#ab725ee8ea2ae7b5879586c4d0cb13e16", null ],
     [ "eq", "classz_1_1core_1_1array.html#a05eecf0dc1fb018480e2f5d5b9ae3faa", null ],
     [ "filter", "classz_1_1core_1_1array.html#a1b1418510943837a800e71d7025265c6", null ],
     [ "find", "classz_1_1core_1_1array.html#ae51a765fcea608c8a657224cc666d8aa", null ],

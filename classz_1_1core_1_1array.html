@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.24</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.25</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -272,6 +272,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memdesc:a8ccc4fac147ca1708f622f908eda9451"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a random element from the array.  <br /></td></tr>
 <tr class="memitem:a73b1bbf83b7dc3dac46f60479912be1b" id="r_a73b1bbf83b7dc3dac46f60479912be1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73b1bbf83b7dc3dac46f60479912be1b">randomElements</a> (int count) const noexcept</td></tr>
 <tr class="memdesc:a73b1bbf83b7dc3dac46f60479912be1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get N random elements from the array.  <br /></td></tr>
+<tr class="memitem:ab725ee8ea2ae7b5879586c4d0cb13e16" id="r_ab725ee8ea2ae7b5879586c4d0cb13e16"><td class="memItemLeft" align="right" valign="top">enumeration&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab725ee8ea2ae7b5879586c4d0cb13e16">enumerate</a> () noexcept</td></tr>
+<tr class="memdesc:ab725ee8ea2ae7b5879586c4d0cb13e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate the array as {index, value} pairs.  <br /></td></tr>
+<tr class="memitem:ace9b4b92ba78c0ce0abd8f50e4d890b1" id="r_ace9b4b92ba78c0ce0abd8f50e4d890b1"><td class="memItemLeft" align="right" valign="top">enumeration&lt; const T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace9b4b92ba78c0ce0abd8f50e4d890b1">enumerate</a> () const noexcept</td></tr>
+<tr class="memdesc:ace9b4b92ba78c0ce0abd8f50e4d890b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate the array as {index, value} pairs.  <br /></td></tr>
 <tr class="memitem:aec20e6f5c22919d76570faf7b60b54e9" id="r_aec20e6f5c22919d76570faf7b60b54e9"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec20e6f5c22919d76570faf7b60b54e9">begin</a> () const noexcept override</td></tr>
 <tr class="memdesc:aec20e6f5c22919d76570faf7b60b54e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get pointer to the beginning of the array.  <br /></td></tr>
 <tr class="memitem:af1f9e1261e762890f03307911b90bc14" id="r_af1f9e1261e762890f03307911b90bc14"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1f9e1261e762890f03307911b90bc14">end</a> () const noexcept override</td></tr>
@@ -894,6 +898,76 @@ template&lt;typename T&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>A pointer to right after the last element in the array. 0 if no elements. </dd></dl>
 
 <p>Implements <a class="el" href="classz_1_1core_1_1iterable.html#aab9329d902ed1c89c1bd484b7535da2a">z::core::iterable&lt; T * &gt;</a>.</p>
+
+</div>
+</div>
+<a id="ace9b4b92ba78c0ce0abd8f50e4d890b1" name="ace9b4b92ba78c0ce0abd8f50e4d890b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace9b4b92ba78c0ce0abd8f50e4d890b1">&#9670;&#160;</a></span>enumerate() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enumeration&lt; const T &gt; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::enumerate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Enumerate the array as {index, value} pairs. </p>
+<p>This function should be used when iterating over the array using range-based for loop syntax. E.g. </p><div class="fragment"><div class="line"><a class="code hl_function" href="#a6074006593c1f776b9bc4cbedcb88dd9">array&lt;zstring&gt;</a> arr = {<span class="stringliteral">&quot;a&quot;</span>, <span class="stringliteral">&quot;b&quot;</span>, <span class="stringliteral">&quot;c&quot;</span>};</div>
+<div class="line"><span class="keywordflow">for</span> (<span class="keyword">auto</span> [index, value] = arr.<a class="code hl_function" href="#ab725ee8ea2ae7b5879586c4d0cb13e16">enumerate</a>()) {</div>
+<div class="line"> ...</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassz_1_1core_1_1array_html_a6074006593c1f776b9bc4cbedcb88dd9"><div class="ttname"><a href="#a6074006593c1f776b9bc4cbedcb88dd9">z::core::array::array</a></div><div class="ttdeci">array()</div><div class="ttdoc">Default constructor.</div><div class="ttdef"><b>Definition</b> array.hpp:188</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1array_html_ab725ee8ea2ae7b5879586c4d0cb13e16"><div class="ttname"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">z::core::array::enumerate</a></div><div class="ttdeci">enumeration&lt; T &gt; enumerate() noexcept</div><div class="ttdoc">Enumerate the array as {index, value} pairs.</div><div class="ttdef"><b>Definition</b> array.hpp:918</div></div>
+</div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd>An enumeration object for iterating over this array. </dd></dl>
+
+</div>
+</div>
+<a id="ab725ee8ea2ae7b5879586c4d0cb13e16" name="ab725ee8ea2ae7b5879586c4d0cb13e16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">&#9670;&#160;</a></span>enumerate() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enumeration&lt; T &gt; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::enumerate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Enumerate the array as {index, value} pairs. </p>
+<p>This function should be used when iterating over the array using range-based for loop syntax. E.g. </p><div class="fragment"><div class="line"><a class="code hl_function" href="#a6074006593c1f776b9bc4cbedcb88dd9">array&lt;zstring&gt;</a> arr = {<span class="stringliteral">&quot;a&quot;</span>, <span class="stringliteral">&quot;b&quot;</span>, <span class="stringliteral">&quot;c&quot;</span>};</div>
+<div class="line"><span class="keywordflow">for</span> (<span class="keyword">auto</span> [index, value] = arr.<a class="code hl_function" href="#ab725ee8ea2ae7b5879586c4d0cb13e16">enumerate</a>()) {</div>
+<div class="line"> ...</div>
+<div class="line">}</div>
+</div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd>An enumeration object for iterating over this array. </dd></dl>
 
 </div>
 </div>

@@ -35,5 +35,6 @@ var searchData=
   ['iterable_3c_20stringiterator_3c_20utf8_20_3e_20_3e_32',['iterable&lt; stringIterator&lt; utf8 &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20t_20_2a_20_3e_33',['iterable&lt; T * &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20zstring_20_2a_2a_20_3e_34',['iterable&lt; zstring ** &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterator_5fvalue_35',['iterator_value',['../namespacez_1_1core.html#af5ef5dfe830a9916bbeec9bb49ab7908',1,'z::core']]]
+  ['iterator_35',['iterator',['../structz_1_1core_1_1array_1_1enumeration_1_1iterator.html',1,'z::core::array::enumeration']]],
+  ['iterator_5fvalue_36',['iterator_value',['../namespacez_1_1core.html#af5ef5dfe830a9916bbeec9bb49ab7908',1,'z::core']]]
 ];

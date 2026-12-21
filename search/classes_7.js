@@ -11,5 +11,6 @@ var searchData=
   ['iterable_3c_20ringiterator_3c_20t_2c_20len_20_3e_20_3e_8',['iterable&lt; ringIterator&lt; T, LEN &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20stringiterator_3c_20utf8_20_3e_20_3e_9',['iterable&lt; stringIterator&lt; utf8 &gt; &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
   ['iterable_3c_20t_20_2a_20_3e_10',['iterable&lt; T * &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
-  ['iterable_3c_20zstring_20_2a_2a_20_3e_11',['iterable&lt; zstring ** &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]]
+  ['iterable_3c_20zstring_20_2a_2a_20_3e_11',['iterable&lt; zstring ** &gt;',['../classz_1_1core_1_1iterable.html',1,'z::core']]],
+  ['iterator_12',['iterator',['../structz_1_1core_1_1array_1_1enumeration_1_1iterator.html',1,'z::core::array::enumeration']]]
 ];

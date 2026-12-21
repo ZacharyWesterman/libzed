@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.24</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.25</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -106,7 +106,7 @@ $(function(){initNavTree('array_8cpp-example.html','',''); });
 <div class="line"><span class="keyword">using </span><a id="_a1" name="_a1"></a><a class="code hl_function" href="namespacez_1_1core.html#adb51f3e5b49bdc9253c9c63df511aec3">z::core::join</a>;</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main() {</div>
-<div class="line">    array&lt;zstring&gt; strings = {<span class="stringliteral">&quot;123&quot;</span>, <span class="stringliteral">&quot;abc&quot;</span>, <span class="stringliteral">&quot;11&quot;</span>, <span class="stringliteral">&quot;-400&quot;</span>};</div>
+<div class="line">    <span class="keyword">const</span> array&lt;zstring&gt; strings = {<span class="stringliteral">&quot;123&quot;</span>, <span class="stringliteral">&quot;abc&quot;</span>, <span class="stringliteral">&quot;11&quot;</span>, <span class="stringliteral">&quot;-400&quot;</span>};</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Convert all the string values to integers.</span></div>
 <div class="line">    <span class="comment">// Note that non-numeric strings all go to zero.</span></div>
@@ -122,6 +122,10 @@ $(function(){initNavTree('array_8cpp-example.html','',''); });
 <div class="line">    (<span class="stringliteral">&quot;Number list = [&quot;</span>_zs + join(numbers, <span class="stringliteral">&quot;, &quot;</span>) + <span class="stringliteral">&quot;]&quot;</span>).writeln(std::cout);</div>
 <div class="line">    (<span class="stringliteral">&quot;Sum of all numbers = &quot;</span>_zs + total_sum).writeln(std::cout);</div>
 <div class="line">    (<span class="stringliteral">&quot;Sum of non-negative numbers = &quot;</span>_zs + nonneg_sum).writeln(std::cout);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">for</span> (<span class="keyword">auto</span> [index, value] : strings.enumerate()) {</div>
+<div class="line">        std::cout &lt;&lt; index &lt;&lt; <span class="stringliteral">&quot;: &quot;</span> &lt;&lt; value &lt;&lt; std::endl;</div>
+<div class="line">    }</div>
 <div class="line">}</div>
 <div class="ttc" id="aclassz_1_1core_1_1array_html"><div class="ttname"><a href="classz_1_1core_1_1array.html">z::core::array</a></div><div class="ttdoc">A wrapper for std::vector.</div><div class="ttdef"><b>Definition</b> array.hpp:39</div></div>
 <div class="ttc" id="acore_8hpp_html"><div class="ttname"><a href="core_8hpp.html">core.hpp</a></div></div>
