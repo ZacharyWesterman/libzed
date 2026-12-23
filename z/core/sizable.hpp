@@ -1,4 +1,5 @@
 #pragma once
+/// @file sizable.hpp
 
 #include <cstddef>
 #include <type_traits>
@@ -24,6 +25,7 @@ public:
  *
  * Calls the object's size() method.
  *
+ * @param object The object to get the size of.
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
@@ -34,6 +36,9 @@ inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value, size
 /**
  * @brief Get the size of a non-sizable object or datatype.
  *
+ * Calls `sizeof()` on the object.
+ *
+ * @param object The object to get the size of.
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
