@@ -441,3 +441,13 @@ TEST_CASE("Array searching", "[array]") {
 	REQUIRE(arr.find(1, 1) == 1);
 	REQUIRE(arr.find(1, 2) == 3);
 }
+
+TEST_CASE("Array zipping", "[array]") {
+	array<int> arr1 = {1, 2, 3};
+	array<int> arr2 = {4, 5, 6};
+	auto zipped = arr1.zip(arr2);
+
+	REQUIRE(zipped.length() == 6);
+	REQUIRE(zipped.length() == arr1.length() + arr2.length());
+	REQUIRE(zipped == array<int>{1, 4, 2, 5, 3, 6});
+}

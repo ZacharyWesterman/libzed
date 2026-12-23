@@ -1,11 +1,10 @@
 #pragma once
 
 #include <cstddef>
-#include <cstdint>
 #include <type_traits>
 
-namespace z {
-namespace core {
+namespace z::core {
+
 /**
  * @interface sizable
  * @brief An interface for getting an object's size.
@@ -28,8 +27,8 @@ public:
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
-inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value>::type size(const T &object, size_t &bytes) noexcept {
-	bytes = object.size();
+inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value, size_t>::type size(const T &object) noexcept {
+	return object.size();
 }
 
 /**
@@ -38,8 +37,8 @@ inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value>::typ
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
-inline typename std::enable_if<!std::is_base_of<z::core::sizable, T>::value>::type size(const T &object, size_t &bytes) noexcept {
-	bytes = sizeof(object);
+inline typename std::enable_if<!std::is_base_of<z::core::sizable, T>::value, size_t>::type size(const T &object) noexcept {
+	return sizeof(object);
 }
-} // namespace core
-} // namespace z
+
+} // namespace z::core

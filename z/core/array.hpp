@@ -959,6 +959,17 @@ public:
 	}
 
 	/**
+	 * @brief Zip this array with another array.
+	 *
+	 * This function combines two arrays into a single array containing items from each in an alternating pattern.
+	 * If one array has fewer items, then the remaining items from the other array are appended to the end.
+	 *
+	 * @param other The other array to zip with.
+	 * @return A new array containing items from both.
+	 */
+	array zip(const array &other) const noexcept;
+
+	/**
 	 * @brief Enumerate the array as {index, value} pairs.
 	 *
 	 * This function should be used when iterating over the array
@@ -1415,11 +1426,9 @@ array<T> &array<T>::remove(int index, int count) {
 
 template <typename T>
 size_t array<T>::size() const noexcept {
-	size_t bytes = 0;
+	size_t bytes = sizeof(*this);
 	for (auto &item : array_data) {
-		size_t objBytes;
-		z::core::size(item, objBytes);
-		bytes += objBytes;
+		bytes += z::core::size(item);
 	}
 	return bytes;
 }
@@ -1655,6 +1664,29 @@ T array<T>::reduce(std::function<T(const T &, const T &)> lambda, const T &defau
 	auto result = array_data[0];
 	for (int i = 1; i < len; ++i) {
 		result = lambda(result, array_data[i]);
+	}
+
+	return result;
+}
+
+template <typename T>
+array<T> array<T>::zip(const array<T> &other) const noexcept {
+	array<T> result;
+	result.increase(length() + other.length());
+
+	int len = length() < other.length() ? length() : other.length();
+	for (int i = 0; i < len; i++) {
+		result.push(array_data[i]);
+		result.push(other.array_data[i]);
+	}
+	if (length() < other.length()) {
+		for (int i = len; i < length(); i++) {
+			result.push(array_data[i]);
+		}
+	} else {
+		for (int i = len; i < other.length(); i++) {
+			result.push(other.array_data[i]);
+		}
 	}
 
 	return result;
