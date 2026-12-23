@@ -82,5 +82,6 @@ var classz_1_1core_1_1array =
     [ "subset", "classz_1_1core_1_1array.html#ad36d40b612d36b011cb8d5bec6b166c0", null ],
     [ "swap", "classz_1_1core_1_1array.html#af55a33c67b23883ffeb8d35cb5e9ad6a", null ],
     [ "try_pop", "classz_1_1core_1_1array.html#a224ba0248b2a49405082073f42e36b82", null ],
+    [ "zip", "classz_1_1core_1_1array.html#a0edbec6d0d4648cd4a592b008a377c06", null ],
     [ "array_data", "classz_1_1core_1_1array.html#a48670e71295cab3fd47f40c1c84ec357", null ]
 ];

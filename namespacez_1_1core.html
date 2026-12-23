@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.26</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.27</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -213,7 +213,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a2084c20a5e4bd45372699b7788352e70" id="r_a2084c20a5e4bd45372699b7788352e70"><td class="memTemplParams" colspan="2">template&lt;typename K, typename V&gt; </td></tr>
 <tr class="memitem:a2084c20a5e4bd45372699b7788352e70 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">generator</a>&lt; std::pair&lt; K, V &gt;, std::pair&lt; typename std::map&lt; K, V &gt;::const_iterator, std::map&lt; K, V &gt; &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2084c20a5e4bd45372699b7788352e70">generatorFrom</a> (std::map&lt; K, V &gt; &amp;&amp;map)</td></tr>
 <tr class="memdesc:a2084c20a5e4bd45372699b7788352e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a generator from a temporary map.  <br /></td></tr>
-<tr class="memitem:a86f77db6ea69e8b33b5261e0c74b1043" id="r_a86f77db6ea69e8b33b5261e0c74b1043"><td class="memItemLeft" align="right" valign="top">hash32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86f77db6ea69e8b33b5261e0c74b1043">crc32</a> (const char *str, int <a class="el" href="#ae24d2d7940342449f4248b0df4dcb245">size</a>) noexcept</td></tr>
+<tr class="memitem:a86f77db6ea69e8b33b5261e0c74b1043" id="r_a86f77db6ea69e8b33b5261e0c74b1043"><td class="memItemLeft" align="right" valign="top">hash32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86f77db6ea69e8b33b5261e0c74b1043">crc32</a> (const char *str, int <a class="el" href="#adffab732da51323f859aac524690fa00">size</a>) noexcept</td></tr>
 <tr class="memdesc:a86f77db6ea69e8b33b5261e0c74b1043"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the CRC32 hash of a string at runtime.  <br /></td></tr>
 <tr class="memitem:adb51f3e5b49bdc9253c9c63df511aec3" id="r_adb51f3e5b49bdc9253c9c63df511aec3"><td class="memTemplParams" colspan="2">template&lt;typename T, <a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </td></tr>
 <tr class="memitem:adb51f3e5b49bdc9253c9c63df511aec3 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb51f3e5b49bdc9253c9c63df511aec3">join</a> (const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; T &gt; &amp;list, const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;delim) noexcept</td></tr>
@@ -232,12 +232,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a7f8a7226d8d06b1b9c01ddd80a166a33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate a sequence of integers from 0 until the specified end point.  <br /></td></tr>
 <tr class="memitem:a50fc4432e07ed8cdae6a2ceee4d72839" id="r_a50fc4432e07ed8cdae6a2ceee4d72839"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1generator.html">generator</a>&lt; long, long &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50fc4432e07ed8cdae6a2ceee4d72839">range</a> (long begin, const <a class="el" href="classz_1_1core_1_1sentinel.html">sentinel</a> &amp;check, long step=1) noexcept</td></tr>
 <tr class="memdesc:a50fc4432e07ed8cdae6a2ceee4d72839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate a sequence of integers in a specified range.  <br /></td></tr>
-<tr class="memitem:ae24d2d7940342449f4248b0df4dcb245" id="r_ae24d2d7940342449f4248b0df4dcb245"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:ae24d2d7940342449f4248b0df4dcb245 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae24d2d7940342449f4248b0df4dcb245">size</a> (const T &amp;object, size_t &amp;bytes) noexcept</td></tr>
-<tr class="memdesc:ae24d2d7940342449f4248b0df4dcb245"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a sizable object.  <br /></td></tr>
-<tr class="memitem:a2615fcf6fb9628fd19513b4868817302" id="r_a2615fcf6fb9628fd19513b4868817302"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a2615fcf6fb9628fd19513b4868817302 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2615fcf6fb9628fd19513b4868817302">size</a> (const T &amp;object, size_t &amp;bytes) noexcept</td></tr>
-<tr class="memdesc:a2615fcf6fb9628fd19513b4868817302"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a non-sizable object or datatype.  <br /></td></tr>
+<tr class="memitem:adffab732da51323f859aac524690fa00" id="r_adffab732da51323f859aac524690fa00"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:adffab732da51323f859aac524690fa00 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adffab732da51323f859aac524690fa00">size</a> (const T &amp;object) noexcept</td></tr>
+<tr class="memdesc:adffab732da51323f859aac524690fa00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a sizable object.  <br /></td></tr>
+<tr class="memitem:aa94a4d34949818a80448c31c586de9d7" id="r_aa94a4d34949818a80448c31c586de9d7"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aa94a4d34949818a80448c31c586de9d7 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa94a4d34949818a80448c31c586de9d7">size</a> (const T &amp;object) noexcept</td></tr>
+<tr class="memdesc:aa94a4d34949818a80448c31c586de9d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a non-sizable object or datatype.  <br /></td></tr>
 <tr class="memitem:ae6cdd37aef07fdd2c22a569638b4ddc9" id="r_ae6cdd37aef07fdd2c22a569638b4ddc9"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </td></tr>
 <tr class="memitem:ae6cdd37aef07fdd2c22a569638b4ddc9 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1array.html">array</a>&lt; <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6cdd37aef07fdd2c22a569638b4ddc9">split</a> (const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;input, const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;delim=&quot;&quot;) noexcept</td></tr>
 <tr class="memdesc:ae6cdd37aef07fdd2c22a569638b4ddc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into an array of strings according to a specified delimiter.  <br /></td></tr>
@@ -1330,8 +1330,8 @@ template&lt;typename T, <a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c6
 
 </div>
 </div>
-<a id="a2615fcf6fb9628fd19513b4868817302" name="a2615fcf6fb9628fd19513b4868817302"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2615fcf6fb9628fd19513b4868817302">&#9670;&#160;</a></span>size() <span class="overload">[1/2]</span></h2>
+<a id="aa94a4d34949818a80448c31c586de9d7" name="aa94a4d34949818a80448c31c586de9d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa94a4d34949818a80448c31c586de9d7">&#9670;&#160;</a></span>size() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1342,14 +1342,10 @@ template&lt;typename T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value &gt;::type z::core::size </td>
+          <td class="memname">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type z::core::size </td>
           <td>(</td>
-          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">size_t &amp;</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -1364,8 +1360,8 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ae24d2d7940342449f4248b0df4dcb245" name="ae24d2d7940342449f4248b0df4dcb245"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae24d2d7940342449f4248b0df4dcb245">&#9670;&#160;</a></span>size() <span class="overload">[2/2]</span></h2>
+<a id="adffab732da51323f859aac524690fa00" name="adffab732da51323f859aac524690fa00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adffab732da51323f859aac524690fa00">&#9670;&#160;</a></span>size() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1376,14 +1372,10 @@ template&lt;typename T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value &gt;::type z::core::size </td>
+          <td class="memname">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type z::core::size </td>
           <td>(</td>
-          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">size_t &amp;</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -1394,7 +1386,7 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>Get the size of a sizable object. </p>
-<p>Calls the object's <a class="el" href="#ae24d2d7940342449f4248b0df4dcb245" title="Get the size of a sizable object.">size()</a> method.</p>
+<p>Calls the object's <a class="el" href="#adffab732da51323f859aac524690fa00" title="Get the size of a sizable object.">size()</a> method.</p>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this object currently consumes. </dd></dl>
 
 </div>

@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.26</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.27</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -274,6 +274,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>try_pop</b> ()</td></
 <tr class="memdesc:a8ccc4fac147ca1708f622f908eda9451"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a random element from the array.  <br /></td></tr>
 <tr class="memitem:a73b1bbf83b7dc3dac46f60479912be1b" id="r_a73b1bbf83b7dc3dac46f60479912be1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73b1bbf83b7dc3dac46f60479912be1b">randomElements</a> (int count) const noexcept</td></tr>
 <tr class="memdesc:a73b1bbf83b7dc3dac46f60479912be1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get N random elements from the array.  <br /></td></tr>
+<tr class="memitem:a0edbec6d0d4648cd4a592b008a377c06" id="r_a0edbec6d0d4648cd4a592b008a377c06"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0edbec6d0d4648cd4a592b008a377c06">zip</a> (const <a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a> &amp;other) const noexcept</td></tr>
+<tr class="memdesc:a0edbec6d0d4648cd4a592b008a377c06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zip this array with another array.  <br /></td></tr>
 <tr class="memitem:ab725ee8ea2ae7b5879586c4d0cb13e16" id="r_ab725ee8ea2ae7b5879586c4d0cb13e16"><td class="memItemLeft" align="right" valign="top">enumeration&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab725ee8ea2ae7b5879586c4d0cb13e16">enumerate</a> () noexcept</td></tr>
 <tr class="memdesc:ab725ee8ea2ae7b5879586c4d0cb13e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate the array as {index, value} pairs.  <br /></td></tr>
 <tr class="memitem:ace9b4b92ba78c0ce0abd8f50e4d890b1" id="r_ace9b4b92ba78c0ce0abd8f50e4d890b1"><td class="memItemLeft" align="right" valign="top">enumeration&lt; const T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace9b4b92ba78c0ce0abd8f50e4d890b1">enumerate</a> () const noexcept</td></tr>
@@ -934,7 +936,7 @@ template&lt;typename T&gt; </div>
 <div class="line"> ...</div>
 <div class="line">}</div>
 <div class="ttc" id="aclassz_1_1core_1_1array_html_a6074006593c1f776b9bc4cbedcb88dd9"><div class="ttname"><a href="#a6074006593c1f776b9bc4cbedcb88dd9">z::core::array::array</a></div><div class="ttdeci">array()</div><div class="ttdoc">Default constructor.</div><div class="ttdef"><b>Definition</b> array.hpp:218</div></div>
-<div class="ttc" id="aclassz_1_1core_1_1array_html_ab725ee8ea2ae7b5879586c4d0cb13e16"><div class="ttname"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">z::core::array::enumerate</a></div><div class="ttdeci">enumeration&lt; T &gt; enumerate() noexcept</div><div class="ttdoc">Enumerate the array as {index, value} pairs.</div><div class="ttdef"><b>Definition</b> array.hpp:975</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1array_html_ab725ee8ea2ae7b5879586c4d0cb13e16"><div class="ttname"><a href="#ab725ee8ea2ae7b5879586c4d0cb13e16">z::core::array::enumerate</a></div><div class="ttdeci">enumeration&lt; T &gt; enumerate() noexcept</div><div class="ttdoc">Enumerate the array as {index, value} pairs.</div><div class="ttdef"><b>Definition</b> array.hpp:986</div></div>
 </div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd>An enumeration object for iterating over this array. </dd></dl>
 
 </div>
@@ -3161,6 +3163,43 @@ template&lt;typename T&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a0edbec6d0d4648cd4a592b008a377c06" name="a0edbec6d0d4648cd4a592b008a377c06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0edbec6d0d4648cd4a592b008a377c06">&#9670;&#160;</a></span>zip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&lt; T &gt; <a class="el" href="classz_1_1core_1_1array.html">z::core::array</a>&lt; T &gt;::zip </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6074006593c1f776b9bc4cbedcb88dd9">array</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Zip this array with another array. </p>
+<p>This function combines two arrays into a single array containing items from each in an alternating pattern. If one array has fewer items, then the remaining items from the other array are appended to the end.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>The other array to zip with. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A new array containing items from both. </dd></dl>
 
 </div>
 </div>
