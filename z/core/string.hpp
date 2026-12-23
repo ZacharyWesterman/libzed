@@ -1651,6 +1651,14 @@ public:
 	 */
 	hash32 hash() const noexcept;
 };
+
+/**
+ * @brief Read a single unicode character from a stream.
+ * @param stream The stream to read from.
+ * @return The generated character.
+ */
+uint32_t readchar(std::istream &stream) noexcept;
+
 } // namespace core
 } // namespace z
 

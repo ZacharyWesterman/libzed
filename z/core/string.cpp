@@ -151,6 +151,27 @@ void trimFloatBuf(int base, bool force, uint8_t *fbuf, int *fbufsiz, uint8_t *ib
 #include "string/shared.hpp"
 #undef ENCODING
 
+namespace z::core {
+
+uint32_t readchar(std::istream &stream) noexcept {
+	if (stream.fail() || stream.eof()) {
+		return 0;
+	}
+
+	uint8_t c[4];
+	c[0] = stream.get();
+	if (auto len = lenFromUTF8(c)) {
+		for (int i = 1; i < len; i++) {
+			c[i] = stream.get();
+		}
+		return fromUTF8(c);
+	}
+
+	return 0;
+}
+
+} // namespace z::core
+
 std::ostream &operator<<(std::ostream &stream, const z::core::string<z::utf8> &object) {
 	return stream << object.cstring();
 }
