@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.27</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.28</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -153,7 +153,7 @@ $(function(){initNavTree('hash32_8hpp_source.html','',''); });
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="preprocessor">#define HASH32(x) (z::core::hash32gen&lt;sizeof(x) - 1&gt;::crc32(x))</span></div>
 <div class="ttc" id="anamespacez_1_1core_html"><div class="ttname"><a href="namespacez_1_1core.html">z::core</a></div><div class="ttdoc">Section containing core functions and classes.</div></div>
 <div class="ttc" id="anamespacez_1_1core_html_a86f77db6ea69e8b33b5261e0c74b1043"><div class="ttname"><a href="namespacez_1_1core.html#a86f77db6ea69e8b33b5261e0c74b1043">z::core::crc32</a></div><div class="ttdeci">hash32 crc32(const char *str, int size) noexcept</div><div class="ttdoc">Computes the CRC32 hash of a string at runtime.</div></div>
-<div class="ttc" id="anamespacez_1_1core_html_adffab732da51323f859aac524690fa00"><div class="ttname"><a href="namespacez_1_1core.html#adffab732da51323f859aac524690fa00">z::core::size</a></div><div class="ttdeci">std::enable_if&lt; std::is_base_of&lt; z::core::sizable, T &gt;::value, size_t &gt;::type size(const T &amp;object) noexcept</div><div class="ttdoc">Get the size of a sizable object.</div><div class="ttdef"><b>Definition</b> sizable.hpp:30</div></div>
+<div class="ttc" id="anamespacez_1_1core_html_adffab732da51323f859aac524690fa00"><div class="ttname"><a href="namespacez_1_1core.html#adffab732da51323f859aac524690fa00">z::core::size</a></div><div class="ttdeci">std::enable_if&lt; std::is_base_of&lt; z::core::sizable, T &gt;::value, size_t &gt;::type size(const T &amp;object) noexcept</div><div class="ttdoc">Get the size of a sizable object.</div><div class="ttdef"><b>Definition</b> sizable.hpp:32</div></div>
 <div class="ttc" id="astructz_1_1core_1_1hash32gen_3_01size_00_01size_00_01dummy_01_4_html_a6b9e03630c8c648e843e5e924570d6c4"><div class="ttname"><a href="structz_1_1core_1_1hash32gen_3_01size_00_01size_00_01dummy_01_4.html#a6b9e03630c8c648e843e5e924570d6c4">z::core::hash32gen&lt; size, size, dummy &gt;::crc32</a></div><div class="ttdeci">static constexpr hash32 crc32(const chartype *str, hash32 prev_crc=0xFFFFFFFF)</div><div class="ttdoc">Returns the final CRC32 hash value.</div><div class="ttdef"><b>Definition</b> hash32.hpp:57</div></div>
 <div class="ttc" id="astructz_1_1core_1_1hash32gen_html"><div class="ttname"><a href="structz_1_1core_1_1hash32gen.html">z::core::hash32gen</a></div><div class="ttdoc">A compile-time CRC32 hash function.</div><div class="ttdef"><b>Definition</b> hash32.hpp:30</div></div>
 <div class="ttc" id="astructz_1_1core_1_1hash32gen_html_a2e2ce4af9a71c80ca3a5ef3be344373a"><div class="ttname"><a href="structz_1_1core_1_1hash32gen.html#a2e2ce4af9a71c80ca3a5ef3be344373a">z::core::hash32gen::crc32</a></div><div class="ttdeci">static constexpr hash32 crc32(const chartype *str, hash32 prev_crc=0xFFFFFFFF)</div><div class="ttdoc">Computes the CRC32 hash of a string at compile time.</div><div class="ttdef"><b>Definition</b> hash32.hpp:39</div></div>

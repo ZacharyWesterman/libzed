@@ -59,6 +59,7 @@ var NAVTREEINDEX4 =
 "rot13_8cpp-example.html":[5,20],
 "sentinel_8hpp_source.html":[4,0,0,0,13],
 "shorten_8hpp_source.html":[4,0,0,1,18],
+"sizable_8hpp.html":[4,0,0,0,14],
 "sizable_8hpp_source.html":[4,0,0,0,14],
 "size_8hpp_source.html":[4,0,0,1,19],
 "sleep_8hpp_source.html":[4,0,0,3,2],

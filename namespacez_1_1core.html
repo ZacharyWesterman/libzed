@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.27</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.28</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -1356,6 +1356,13 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>Get the size of a non-sizable object or datatype. </p>
+<p>Calls <span class="tt">sizeof()</span> on the object.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>The object to get the size of. </td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this object currently consumes. </dd></dl>
 
 </div>
@@ -1387,6 +1394,12 @@ template&lt;typename T&gt; </div>
 
 <p>Get the size of a sizable object. </p>
 <p>Calls the object's <a class="el" href="#adffab732da51323f859aac524690fa00" title="Get the size of a sizable object.">size()</a> method.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>The object to get the size of. </td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this object currently consumes. </dd></dl>
 
 </div>

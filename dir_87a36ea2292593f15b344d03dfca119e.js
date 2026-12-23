@@ -14,7 +14,7 @@ var dir_87a36ea2292593f15b344d03dfca119e =
     [ "refArray.hpp", "refArray_8hpp_source.html", null ],
     [ "ringBuffer.hpp", "ringBuffer_8hpp_source.html", null ],
     [ "sentinel.hpp", "sentinel_8hpp_source.html", null ],
-    [ "sizable.hpp", "sizable_8hpp_source.html", null ],
+    [ "sizable.hpp", "sizable_8hpp.html", "sizable_8hpp" ],
     [ "sortedArray.hpp", "sortedArray_8hpp_source.html", null ],
     [ "sortedRefArray.hpp", "sortedRefArray_8hpp_source.html", null ],
     [ "split.hpp", "split_8hpp_source.html", null ],
