@@ -70,7 +70,7 @@ var NAVTREEINDEX =
 "classz_1_1core_1_1generator.html#aee90399341388cad36384e46704667d0",
 "classz_1_1core_1_1string.html#a611329e7f77ed342914ca4d2e4787c70",
 "classz_1_1util_1_1generic.html#a03d4a36ed285ff910f4fa7573959dd35",
-"namespacez_1_1core.html#addca9f54924ac118f2d95943e465522a"
+"namespacez_1_1core.html#adc4a1f3409405255f808fa875bfa619f"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

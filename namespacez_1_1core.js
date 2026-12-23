@@ -52,6 +52,7 @@ var namespacez_1_1core =
     [ "range", "namespacez_1_1core.html#a50fc4432e07ed8cdae6a2ceee4d72839", null ],
     [ "range", "namespacez_1_1core.html#ab8a6fe8f97fb004fce9c15934b3e6e1b", null ],
     [ "range", "namespacez_1_1core.html#a7f8a7226d8d06b1b9c01ddd80a166a33", null ],
+    [ "readchar", "namespacez_1_1core.html#a60f7f2c7efecdec334cc064b88793345", null ],
     [ "size", "namespacez_1_1core.html#aa94a4d34949818a80448c31c586de9d7", null ],
     [ "size", "namespacez_1_1core.html#adffab732da51323f859aac524690fa00", null ],
     [ "split", "namespacez_1_1core.html#ae6cdd37aef07fdd2c22a569638b4ddc9", null ],

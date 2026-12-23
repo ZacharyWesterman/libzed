@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.28</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -244,6 +244,8 @@ Functions</h2></td></tr>
 <tr class="memitem:af4f6d6de23dc804b0ddf905db52fb0a6" id="r_af4f6d6de23dc804b0ddf905db52fb0a6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E&gt; </td></tr>
 <tr class="memitem:af4f6d6de23dc804b0ddf905db52fb0a6 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1array.html">array</a>&lt; <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4f6d6de23dc804b0ddf905db52fb0a6">split</a> (const <a class="el" href="classz_1_1core_1_1string.html">string</a>&lt; E &gt; &amp;input, unsigned int count) noexcept</td></tr>
 <tr class="memdesc:af4f6d6de23dc804b0ddf905db52fb0a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into an array of strings according to a specified character count.  <br /></td></tr>
+<tr class="memitem:a60f7f2c7efecdec334cc064b88793345" id="r_a60f7f2c7efecdec334cc064b88793345"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60f7f2c7efecdec334cc064b88793345">readchar</a> (std::istream &amp;stream) noexcept</td></tr>
+<tr class="memdesc:a60f7f2c7efecdec334cc064b88793345"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a single unicode character from a stream.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -1327,6 +1329,40 @@ template&lt;typename T, <a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c6
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A generator that outputs a regular sequence of integers in the range. </dd></dl>
+
+</div>
+</div>
+<a id="a60f7f2c7efecdec334cc064b88793345" name="a60f7f2c7efecdec334cc064b88793345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60f7f2c7efecdec334cc064b88793345">&#9670;&#160;</a></span>readchar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t z::core::readchar </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read a single unicode character from a stream. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">stream</td><td>The stream to read from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The generated character. </dd></dl>
 
 </div>
 </div>
