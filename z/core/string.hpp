@@ -365,6 +365,25 @@ public:
 	uint32_t at(int index) const noexcept;
 
 	/**
+	 * @brief Get the character at the given index.
+	 *
+	 * @param index The index of the character to get.
+	 *
+	 * @return The character at the given index, in UTF32 format.
+	 *
+	 * If the index is greater than the character count, the
+	 * null character is returned.
+	 * For UTF-8 strings, if the chracter at the given index is
+	 * part of a multibyte sequence, that sequence is converted to
+	 * UTF32 and returned.
+	 *
+	 * @see at()
+	 */
+	inline uint32_t operator[](int index) const noexcept {
+		return at(index);
+	}
+
+	/**
 	 * @brief Get the size of the string in memory
 	 *
 	 * @return The number of bytes in memory this string currently consumes.

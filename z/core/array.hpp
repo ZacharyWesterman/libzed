@@ -467,6 +467,8 @@ public:
 
 	T &at(int);
 	const T &at(int) const;
+	const T &operator[](int) const;
+	T &operator[](int);
 
 	/**
 	 * @brief Get the object at the given index, or a default value if the index is out of range.
@@ -1438,6 +1440,32 @@ T &array<T>::at(int index) {
 template <typename T>
 const T &array<T>::at(int index) const {
 	return array_data.at(index);
+}
+
+/**
+ * @brief Function to get the object at the given index.
+ *
+ * Identical behavior to at(int), but allows indexing
+ * with square brackets.
+ *
+ * @param index the index of the desired object.
+ * @return The object at the given index.
+ * @see at(int)
+ */
+template <typename T>
+const T &array<T>::operator[](int index) const {
+	return at(index);
+}
+
+/**
+ * @brief Function to get the object at the given index.
+ * @param index the index of the desired object.
+ * @return The object at the given index.
+ * @see at(int)
+ */
+template <typename T>
+T &array<T>::operator[](int index) {
+	return at(index);
 }
 
 /**
