@@ -3,7 +3,7 @@ var dir_87a36ea2292593f15b344d03dfca119e =
     [ "array.hpp", "array_8hpp_source.html", null ],
     [ "arrayLike.hpp", "arrayLike_8hpp_source.html", null ],
     [ "charFunctions.hpp", "charFunctions_8hpp_source.html", null ],
-    [ "compare.hpp", "compare_8hpp_source.html", null ],
+    [ "compare.hpp", "compare_8hpp.html", null ],
     [ "countable.hpp", "countable_8hpp.html", "countable_8hpp" ],
     [ "generator.hpp", "generator_8hpp_source.html", null ],
     [ "hash32.hpp", "hash32_8hpp_source.html", null ],
