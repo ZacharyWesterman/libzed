@@ -6,6 +6,7 @@
 
 #include "../../z/all.hpp"
 #include "catch/catch_amalgamated.hpp"
+#include <iostream>
 
 using z::core::array;
 using z::core::generatorFrom;
@@ -356,11 +357,14 @@ TEST_CASE("Generator filter with complex predicate", "[generator]") {
 
 TEST_CASE("Generator chained operations", "[generator]") {
 	auto result = range(1, 21)
-									.filter([](int i) { return i % 2 == 0; }) // even numbers
-									.map<int>([](int i) { return i * 2; })		// double them
-									.skip(2)																	// skip first 2
-									.limit(3)																	// take next 3
+									.filter([](long i) { return i % 2 == 0; }) // even numbers
+									.map<long>([](long i) { return i * 2; })	 // double them
+									.skip(2)																	 // skip first 2
+									.limit(3)																	 // take next 3
 									.collect();
+
+	std::cout << z::core::join(result, ", "_zs) << std::endl;
+
 	REQUIRE(result.length() == 3);
 	REQUIRE(result[0] == 12); // 6*2 = 12 (skipped 4*2=8, 6*2=12)
 	REQUIRE(result[1] == 16); // 8*2 = 16
