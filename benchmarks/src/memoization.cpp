@@ -1,4 +1,5 @@
 #include "../../z/core/memoize.hpp"
+#include "../../z/math/constants.hpp"
 #include "../../z/system/sleep.hpp"
 #include "catch/catch_amalgamated.hpp"
 
@@ -38,10 +39,7 @@ TEST_CASE("Benchmark memoization of Fibonacci vs naive implementation", "[memoiz
 	};
 
 	BENCHMARK("Binet's formula for Fibonacci") {
-		auto fib_binet = [](long n) -> long {
-			const double phi = (1 + std::sqrt(5)) / 2;
-			return (std::pow(phi, n) - std::pow(-phi, -n)) / std::sqrt(5);
-		};
+		auto fib_binet = [](long n) -> long { return (std::pow(z::math::phi, n) - std::pow(-z::math::phi, -n)) / z::math::sqrt5; };
 		return fib_binet(fib_n);
 	};
 
