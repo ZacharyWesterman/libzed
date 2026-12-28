@@ -3,9 +3,9 @@
 
 using z::core::sizable;
 
-class test_class : public sizable {
+class test_class : public sizable<test_class> {
 public:
-	size_t size() const noexcept override {
+	size_t size() const noexcept {
 		return 123;
 	}
 };

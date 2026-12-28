@@ -36,7 +36,7 @@ namespace core {
  * @see sortedRefArray
  */
 template <typename T>
-class array : public sizable, public arrayLike<const T &, T *> {
+class array : public sizable<array<T>>, public arrayLike<array<T>, T &, T *> {
 private:
 	/**
 	 * @brief A struct for listing {index, value} pairs in an array.
@@ -456,17 +456,17 @@ public:
 	 *
 	 * @return The (approximate) number of bytes the array consumes.
 	 */
-	size_t size() const noexcept override;
+	size_t size() const noexcept;
 
 	/**
 	 * @brief Get the length of the array.
 	 *
 	 * @return The number of objects in the array.
 	 */
-	int length() const noexcept override;
+	int length() const noexcept;
 
 	T &at(int);
-	const T &at(int) const override;
+	const T &at(int) const;
 
 	/**
 	 * @brief Get the object at the given index, or a default value if the index is out of range.
@@ -476,38 +476,6 @@ public:
 	 */
 	inline T at_or(int index, const T &value) const {
 		return length() > index ? at(index) : value;
-	}
-
-	/**
-	 * @brief Function to get the object at the given index.
-	 *
-	 * Identical behavior to at(int), but allows indexing
-	 * with square brackets.
-	 *
-	 * @note This function is used when mutation of an object is not needed.
-	 *
-	 * @param index the index of the desired object.
-	 * @return A const reference to the object at the given index.
-	 * @see at(int)
-	 */
-	inline const T &operator[](int index) const override {
-		return at(index);
-	}
-
-	/**
-	 * @brief Function to get the object at the given index.
-	 *
-	 * Identical behavior to at(int), but allows indexing
-	 * with square brackets.
-	 *
-	 * @note This function is used when mutation of an object is needed.
-	 *
-	 * @param index the index of the desired object.
-	 * @return A reference to the object at the given index.
-	 * @see at(int)
-	 */
-	inline T &operator[](int index) {
-		return at(index);
 	}
 
 	/**
@@ -1013,7 +981,7 @@ public:
 	 *
 	 * @return A pointer to the first element in the array. 0 if no elements.
 	 */
-	inline T *begin() const noexcept override {
+	inline T *begin() const noexcept {
 		return array_data.empty() ? NULL : (T *)&array_data.front();
 	}
 
@@ -1025,7 +993,7 @@ public:
 	 *
 	 * @return A pointer to right after the last element in the array. 0 if no elements.
 	 */
-	inline T *end() const noexcept override {
+	inline T *end() const noexcept {
 		return begin() + array_data.size();
 	}
 

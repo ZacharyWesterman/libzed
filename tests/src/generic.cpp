@@ -101,10 +101,10 @@ TEST_CASE("Validate array type casting", "[generic]") {
 	REQUIRE(c.array().length() == 3);
 	REQUIRE(d.array().length() == 3);
 
-	REQUIRE(a.array()[0] == 1);
-	REQUIRE(b.array()[0] == 1.0);
-	REQUIRE(c.array()[0] == "1");
-	REQUIRE(d.array()[0] == z::cplx(1.0, 0.0));
+	REQUIRE(a.array().at(0) == 1);
+	REQUIRE(b.array().at(0) == 1.0);
+	REQUIRE(c.array().at(0) == "1");
+	REQUIRE(d.array().at(0) == z::cplx(1.0, 0.0));
 }
 
 TEST_CASE("Validate arrayOr method", "[generic]") {
@@ -112,14 +112,14 @@ TEST_CASE("Validate arrayOr method", "[generic]") {
 	z::util::generic b = 5; // This will get coerced to an array when passed to arrayOr.
 
 	REQUIRE(a.arrayOr(b).length() == 3);
-	REQUIRE(a.arrayOr(b)[0] == 1);
-	REQUIRE(a.arrayOr(b)[1] == 2);
-	REQUIRE(a.arrayOr(b)[2] == 3);
+	REQUIRE(a.arrayOr(b).at(0) == 1);
+	REQUIRE(a.arrayOr(b).at(1) == 2);
+	REQUIRE(a.arrayOr(b).at(2) == 3);
 
 	REQUIRE(b.arrayOr(a).length() == 3);
-	REQUIRE(b.arrayOr(a)[0] == 1);
-	REQUIRE(b.arrayOr(a)[1] == 2);
-	REQUIRE(b.arrayOr(a)[2] == 3);
+	REQUIRE(b.arrayOr(a).at(0) == 1);
+	REQUIRE(b.arrayOr(a).at(1) == 2);
+	REQUIRE(b.arrayOr(a).at(2) == 3);
 }
 
 TEST_CASE("Validate numeric type detection", "[generic]") {
@@ -468,7 +468,7 @@ TEST_CASE("Validate string and array access", "[generic]") {
 
 	REQUIRE(str.string() == "hello");
 	REQUIRE(arr.array().length() == 3);
-	REQUIRE(arr.array()[0] == 1);
+	REQUIRE(arr.array().at(0) == 1);
 
 	REQUIRE_THROWS_AS(num.string(), std::exception);
 	REQUIRE_THROWS_AS(num.array(), std::exception);
@@ -541,10 +541,10 @@ TEST_CASE("Validate arrayOr method with non-arrays", "[generic]") {
 	z::util::generic def = {4, 5, 6};
 
 	REQUIRE(arr.arrayOr(def).length() == 3);
-	REQUIRE(arr.arrayOr(def)[0] == 1);
+	REQUIRE(arr.arrayOr(def).at(0) == 1);
 
 	REQUIRE(num.arrayOr(def).length() == 3);
-	REQUIRE(num.arrayOr(def)[0] == 4);
+	REQUIRE(num.arrayOr(def).at(0) == 4);
 }
 
 #endif

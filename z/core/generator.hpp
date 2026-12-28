@@ -68,7 +68,7 @@ public:
  * @tparam S The state data for the generator.
  */
 template <typename T, typename S>
-class generator : public iterable<generatorIter<T, S>> {
+class generator : public iterable<generator<T, S>, generatorIter<T, S>> {
 protected:
 	/// The state data of this generator.
 	S state;
@@ -96,7 +96,7 @@ public:
 	 * @brief Begin iterator (start of the range)
 	 * @return An iterator that will give the first value in the generator.
 	 */
-	generatorIter<T, S> begin() const noexcept override {
+	generatorIter<T, S> begin() const noexcept {
 		return generatorIter<T, S>(lambda, state);
 	}
 
@@ -104,7 +104,7 @@ public:
 	 * @brief End iterator (end of the range)
 	 * @return A dummy iterator indicating the end of the range.
 	 */
-	generatorIter<T, S> end() const noexcept override {
+	generatorIter<T, S> end() const noexcept {
 		return generatorIter<T, S>(lambda, state, true);
 	}
 

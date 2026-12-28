@@ -3,9 +3,9 @@
 
 using z::core::indexable;
 
-class test_indexable : public indexable<int> {
+class test_indexable : public indexable<test_indexable, int> {
 public:
-	int at(int index) const override {
+	int at(int index) const noexcept {
 		return index * 2;
 	}
 };

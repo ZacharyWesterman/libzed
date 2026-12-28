@@ -23,7 +23,7 @@ namespace file {
  * retrieval of the most common file information
  * (e.g. file size, modification date, etc).
  */
-class info : core::sizable {
+class info : core::sizable<info> {
 private:
 	struct _stat fileStat;
 	bool does_exist;
@@ -77,7 +77,7 @@ public:
 	 * @return The size of the file (in Bytes), if it exists.
 	 * @b 0 otherwise.
 	 */
-	size_t size() const noexcept override;
+	size_t size() const noexcept;
 
 	/**
 	 * @brief Get the number of the device where the file is stored.

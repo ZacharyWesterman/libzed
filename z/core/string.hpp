@@ -25,8 +25,7 @@
 #endif
 #endif
 
-namespace z {
-namespace core {
+namespace z::core {
 /**
  * @brief A template class for character strings.
  *
@@ -54,7 +53,7 @@ namespace core {
  * @see zstr.h
  */
 template <encoding E = utf8>
-class string final : public sizable, public arrayLike<uint32_t, stringIterator<E>> {
+class string final : public sizable<string<E>>, public arrayLike<string<E>, uint32_t, stringIterator<E>> {
 	friend string<ascii>;
 	friend string<utf8>;
 	friend string<utf16>;
@@ -363,14 +362,14 @@ public:
 	 *
 	 * @see operator[]()
 	 */
-	uint32_t at(int index) const noexcept override;
+	uint32_t at(int index) const noexcept;
 
 	/**
 	 * @brief Get the size of the string in memory
 	 *
 	 * @return The number of bytes in memory this string currently consumes.
 	 */
-	size_t size() const noexcept override;
+	size_t size() const noexcept;
 
 	/**
 	 * @brief Get the character count of the string.
@@ -382,7 +381,7 @@ public:
 	 *
 	 * @see chars()
 	 */
-	int length() const noexcept override;
+	int length() const noexcept;
 
 	/**
 	 * @brief Get the individual character count of the string.
@@ -1557,7 +1556,7 @@ public:
 	 *
 	 * @return An iterator on the first character in the string.
 	 */
-	stringIterator<E> begin() const noexcept override {
+	stringIterator<E> begin() const noexcept {
 		return stringIterator<E>(data, 0, character_ct * charSize());
 	}
 
@@ -1569,7 +1568,7 @@ public:
 	 *
 	 * @return An iterator after the last character in the string.
 	 */
-	stringIterator<E> end() const noexcept override {
+	stringIterator<E> end() const noexcept {
 		return stringIterator<E>(data, character_ct * charSize(), character_ct * charSize());
 	}
 
@@ -1659,8 +1658,7 @@ public:
  */
 uint32_t readchar(std::istream &stream) noexcept;
 
-} // namespace core
-} // namespace z
+} // namespace z::core
 
 typedef z::core::string<> zstring;
 typedef z::core::string<z::utf8> zpath;

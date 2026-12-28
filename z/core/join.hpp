@@ -16,8 +16,8 @@ namespace core {
  *
  * @threadsafe_function_yes
  */
-template <typename T, encoding E>
-string<E> join(const iterable<T> &list, const string<E> &delim) noexcept {
+template <typename T, typename ITER_T, encoding E>
+string<E> join(const iterable<T, ITER_T> &list, const string<E> &delim) noexcept {
 	string<E> result;
 
 	for (auto &item : list) {
@@ -40,8 +40,8 @@ string<E> join(const iterable<T> &list, const string<E> &delim) noexcept {
  *
  * @threadsafe_function_yes
  */
-template <typename T>
-zstring join(const iterable<T> &list, const zstring &delim) noexcept {
+template <typename T, typename ITER_T>
+zstring join(const iterable<T, ITER_T> &list, const zstring &delim) noexcept {
 	zstring result;
 
 	for (auto &item : list) {
@@ -78,9 +78,9 @@ zstring join(const std::vector<std::string> &list, const zstring &delim) noexcep
  *
  * @threadsafe_function_yes
  */
-template <typename T, encoding E>
-string<E> joinDeref(const iterable<T> &list, const string<E> &delim) noexcept {
-	static_assert(std::is_pointer<T>::value, "Array template must be of pointer type.");
+template <typename T, typename ITER_T, encoding E>
+string<E> joinDeref(const iterable<T, ITER_T> &list, const string<E> &delim) noexcept {
+	static_assert(std::is_pointer<ITER_T>::value, "Array template must be of pointer type.");
 
 	string<E> result;
 

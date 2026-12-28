@@ -66,7 +66,7 @@ zstring generic::toString(bool printArrays) const noexcept {
 			if (i) {
 				res.append(',');
 			}
-			res.append(arr[i].toString(true));
+			res.append(arr.at(i).toString(true));
 		}
 		res.append(']');
 		return res;
@@ -96,8 +96,8 @@ const generic::list &generic::arrayOr(const generic::list &def) const noexcept {
 		return std::get<generic::ARRAY>(value);
 	}
 
-	if (def.length() == 1 && def[0].is(generic::ARRAY)) {
-		return def[0].array();
+	if (def.length() == 1 && def.at(0).is(generic::ARRAY)) {
+		return def.at(0).array();
 	}
 
 	return def;
