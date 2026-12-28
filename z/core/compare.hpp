@@ -1,10 +1,11 @@
 #pragma once
+///@file compare.hpp
 
 #include "typeChecks.hpp"
 #include <cstring>
 
-namespace z {
-namespace core {
+namespace z::core {
+
 template <typename T>
 static typename std::enable_if<types::equalExists<T>::value, bool>::type equals(const T &arg1, const T &arg2) noexcept {
 	return arg1 == arg2;
@@ -34,5 +35,5 @@ template <typename T>
 static typename std::enable_if<!types::lesserExists<T>::value, bool>::type lesser(const T &arg1, const T &arg2) noexcept {
 	return std::memcmp(&arg1, &arg2, sizeof(T)) < 0;
 }
-} // namespace core
-} // namespace z
+
+} // namespace z::core
