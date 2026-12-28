@@ -505,7 +505,7 @@ public:
 				auto &val = chunkData.value();
 				// Make sure we didn't just get an empty iterator.
 				if (val.begin() == val.end()) {
-					return {};
+					return {}; // GCOVR_EXCL_LINE
 				}
 
 				state.data = chunkData;

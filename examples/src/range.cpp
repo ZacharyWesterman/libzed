@@ -34,9 +34,10 @@ int main() {
 	}
 
 	// Skipping elements
-	// Notice how the range is still instant, even though we're skipping 500,000 elements.
+	// Notice how range skipping is not instant; the generator has to consume the data since
+	// it can't take short-cuts based on how the data is generated.
 	"\nskipping some elements and limiting to 5 total:"_zs.writeln(std::cout);
-	for (auto i : (range(1'000'000).forEach([](long) { sleep(100); })).skip(500'000).limit(5)) {
+	for (auto i : (range(1'000'000).forEach([](long) { sleep(100); })).skip(500).limit(5)) {
 		(">"_zs + i).writeln(std::cout);
 	}
 
