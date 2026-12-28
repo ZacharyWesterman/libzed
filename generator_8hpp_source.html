@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.33</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.34</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -642,64 +642,76 @@ $(function(){initNavTree('generator_8hpp_source.html','',''); });
 <div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span></div>
 <div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
 <div class="foldopen" id="foldopen00763" data-start="{" data-end="}">
-<div class="line"><a id="l00763" name="l00763"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a73061e6487be2958a271fc2f13de722a">  763</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;dereference&lt;T&gt;</a>, std::pair&lt;T, iterator_value&lt;T&gt;&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(<span class="keyword">const</span> T &amp;&amp;list) {</div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;dereference&lt;T&gt;</a>, std::pair&lt;T, iterator_value&lt;T&gt;&gt;&gt;({list, list.begin()}, [](std::pair&lt;T, iterator_value&lt;T&gt;&gt; &amp;state) -&gt; std::optional&lt;dereference&lt;T&gt;&gt; {</div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>        <span class="keywordflow">if</span> (state.second != state.first.end()) {</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>            <span class="keyword">auto</span> ret = *state.second;</div>
-<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>            ++state.second; <span class="comment">// Move to the next item</span></div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>            <span class="keywordflow">return</span> ret;</div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>        }</div>
+<div class="line"><a id="l00763" name="l00763"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a68a16160cd05e0aa7b10b274cc1a49de">  763</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;dereference&lt;T&gt;</a>, std::pair&lt;T, std::optional&lt;iterator_value&lt;T&gt;&gt;&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(<span class="keyword">const</span> T &amp;&amp;list) {</div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;dereference&lt;T&gt;</a>, std::pair&lt;T, std::optional&lt;iterator_value&lt;T&gt;&gt;&gt;&gt;({list, {}}, [](std::pair&lt;T, std::optional&lt;iterator_value&lt;T&gt;&gt;&gt; &amp;state) -&gt; std::optional&lt;dereference&lt;T&gt;&gt; {</div>
+<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>        <span class="keywordflow">if</span> (!state.second) {</div>
+<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>            state.second = state.first.begin();</div>
+<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>        }</div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span> </div>
+<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>        <span class="keyword">auto</span> &amp;iter = state.second.value();</div>
 <div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span> </div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>        <span class="keywordflow">return</span> {};</div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>    });</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>}</div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>        <span class="keywordflow">if</span> (iter != state.first.end()) {</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>            <span class="keyword">auto</span> ret = *iter;</div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>            ++iter; <span class="comment">// Move to the next item</span></div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>            <span class="keywordflow">return</span> ret;</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>        }</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span> </div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    });</div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>}</div>
 </div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span></div>
-<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="foldopen" id="foldopen00782" data-start="{" data-end="}">
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#ae24a96ef3b3eb94ad9586ab5380d93d2">  782</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;T, std::pair&lt;array&lt;T&gt;</a>, <span class="keywordtype">long</span>&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(std::initializer_list&lt;T&gt; list) {</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;T, std::pair&lt;array&lt;T&gt;</a>, <span class="keywordtype">long</span>&gt;&gt;({list, 0}, [](std::pair&lt;array&lt;T&gt;, <span class="keywordtype">long</span>&gt; &amp;state) -&gt; std::optional&lt;T&gt; {</div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>        <span class="keywordflow">if</span> (state.second &lt; state.first.length()) {</div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>            <span class="keywordflow">return</span> state.first[state.second++];</div>
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>        }</div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span> </div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>        <span class="keywordflow">return</span> {};</div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>    });</div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>}</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span></div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00788" data-start="{" data-end="}">
+<div class="line"><a id="l00788" name="l00788"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#ae24a96ef3b3eb94ad9586ab5380d93d2">  788</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;T, std::pair&lt;array&lt;T&gt;</a>, <span class="keywordtype">long</span>&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(std::initializer_list&lt;T&gt; list) {</div>
+<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;T, std::pair&lt;array&lt;T&gt;</a>, <span class="keywordtype">long</span>&gt;&gt;({list, 0}, [](std::pair&lt;array&lt;T&gt;, <span class="keywordtype">long</span>&gt; &amp;state) -&gt; std::optional&lt;T&gt; {</div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>        <span class="keywordflow">if</span> (state.second &lt; state.first.length()) {</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>            <span class="keywordflow">return</span> state.first[state.second++];</div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>        }</div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span> </div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>    });</div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>}</div>
 </div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span></div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> K, <span class="keyword">typename</span> V&gt;</div>
-<div class="foldopen" id="foldopen00800" data-start="{" data-end="}">
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a8d9af9847f6622c27d056babb94a3b57">  800</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, <span class="keyword">typename</span> std::map&lt;K, V&gt;::const_iterator&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(<span class="keyword">const</span> std::map&lt;K, V&gt; &amp;map) {</div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, <span class="keyword">typename</span> std::map&lt;K, V&gt;::const_iterator&gt;(map.begin(), [&amp;map](<span class="keyword">auto</span> &amp;iter) -&gt; std::optional&lt;std::pair&lt;K, V&gt;&gt; {</div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>        <span class="keywordflow">if</span> (iter != map.end()) {</div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>            <span class="keyword">auto</span> ret = *iter;</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>            ++iter; <span class="comment">// Move to the next item</span></div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>            <span class="keywordflow">return</span> ret;</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>        }</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span> </div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>        <span class="keywordflow">return</span> {};</div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    });</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>}</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span></div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> K, <span class="keyword">typename</span> V&gt;</div>
+<div class="foldopen" id="foldopen00806" data-start="{" data-end="}">
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a8d9af9847f6622c27d056babb94a3b57">  806</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, <span class="keyword">typename</span> std::map&lt;K, V&gt;::const_iterator&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(<span class="keyword">const</span> std::map&lt;K, V&gt; &amp;map) {</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, <span class="keyword">typename</span> std::map&lt;K, V&gt;::const_iterator&gt;(map.begin(), [&amp;map](<span class="keyword">auto</span> &amp;iter) -&gt; std::optional&lt;std::pair&lt;K, V&gt;&gt; {</div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>        <span class="keywordflow">if</span> (iter != map.end()) {</div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>            <span class="keyword">auto</span> ret = *iter;</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>            ++iter; <span class="comment">// Move to the next item</span></div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>            <span class="keywordflow">return</span> ret;</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>        }</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span> </div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    });</div>
+<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>}</div>
 </div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span></div>
-<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> K, <span class="keyword">typename</span> V&gt;</div>
-<div class="foldopen" id="foldopen00820" data-start="{" data-end="}">
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a2084c20a5e4bd45372699b7788352e70">  820</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, std::pair&lt;typename std::map&lt;K, V&gt;::const_iterator, std::map&lt;K, V&gt;&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(std::map&lt;K, V&gt; &amp;&amp;map) {</div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, std::pair&lt;typename std::map&lt;K, V&gt;::const_iterator, std::map&lt;K, V&gt;&gt;&gt;({map.begin(), map}, [](<span class="keyword">auto</span> &amp;state) -&gt; std::optional&lt;std::pair&lt;K, V&gt;&gt; {</div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>        <span class="keywordflow">if</span> (state.first != state.second.end()) {</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>            <span class="keyword">auto</span> ret = *state.first;</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>            ++state.first; <span class="comment">// Move to the next item</span></div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>            <span class="keywordflow">return</span> ret;</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>        }</div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span> </div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>        <span class="keywordflow">return</span> {};</div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>    });</div>
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>}</div>
-</div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span></div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> K, <span class="keyword">typename</span> V&gt;</div>
+<div class="foldopen" id="foldopen00826" data-start="{" data-end="}">
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno"><a class="line" href="namespacez_1_1core.html#a5fa0ffd856b918f5b6012fc201e4433c">  826</a></span><a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, std::pair&lt;std::map&lt;K, V&gt;, std::optional&lt;typename std::map&lt;K, V&gt;::const_iterator&gt;&gt;&gt; <a class="code hl_function" href="namespacez_1_1core.html#a59fd9b125b48c8157cfd9b52d2be9b63">generatorFrom</a>(std::map&lt;K, V&gt; &amp;&amp;map) {</div>
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classz_1_1core_1_1generator.html">generator&lt;std::pair&lt;K, V&gt;</a>, std::pair&lt;std::map&lt;K, V&gt;, std::optional&lt;typename std::map&lt;K, V&gt;::const_iterator&gt;&gt;&gt;({map, {}}, [](<span class="keyword">auto</span> &amp;state) -&gt; std::optional&lt;std::pair&lt;K, V&gt;&gt; {</div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>        <span class="keywordflow">if</span> (!state.second) {</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>            state.second = state.first.begin();</div>
+<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>        }</div>
 <div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span> </div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>} <span class="comment">// namespace core</span></div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>} <span class="comment">// namespace z</span></div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>        <span class="keyword">auto</span> &amp;iter = state.second.value();</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span> </div>
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>        <span class="keywordflow">if</span> (iter != state.first.end()) {</div>
+<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>            <span class="keyword">auto</span> ret = *iter;</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>            ++iter; <span class="comment">// Move to the next item</span></div>
+<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span>            <span class="keywordflow">return</span> ret;</div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>        }</div>
+<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span> </div>
+<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>    });</div>
+<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>}</div>
+</div>
+<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span> </div>
+<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>} <span class="comment">// namespace core</span></div>
+<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>} <span class="comment">// namespace z</span></div>
 <div class="ttc" id="aclassz_1_1core_1_1array_html"><div class="ttname"><a href="classz_1_1core_1_1array.html">z::core::array</a></div><div class="ttdoc">A wrapper for std::vector.</div><div class="ttdef"><b>Definition</b> array.hpp:39</div></div>
 <div class="ttc" id="aclassz_1_1core_1_1array_html_a04b6d23e5d9586b798df18aac714aa4d"><div class="ttname"><a href="classz_1_1core_1_1array.html#a04b6d23e5d9586b798df18aac714aa4d">z::core::array::increase</a></div><div class="ttdeci">void increase(int newSize) noexcept</div><div class="ttdoc">Increase the space allocated for this array.</div><div class="ttdef"><b>Definition</b> array.hpp:295</div></div>
 <div class="ttc" id="aclassz_1_1core_1_1array_html_a0563b29018ef6aeff5e0abbf33bd87d9"><div class="ttname"><a href="classz_1_1core_1_1array.html#a0563b29018ef6aeff5e0abbf33bd87d9">z::core::array::push</a></div><div class="ttdeci">int push(const T &amp;object) noexcept</div><div class="ttdoc">Add an object to the array.</div><div class="ttdef"><b>Definition</b> array.hpp:345</div></div>
