@@ -1,6 +1,9 @@
+#include "../../z/all.hpp"
 #include "catch/catch_amalgamated.hpp"
 
-#include "../../z/all.hpp"
+using z::core::equals;
+using z::core::greater;
+using z::core::lesser;
 
 struct OrderedValue {
 	int value;
@@ -28,17 +31,17 @@ TEST_CASE("Compare values with native operators", "[compare]") {
 	OrderedValue b{2};
 	OrderedValue c{1};
 
-	REQUIRE(z::core::equals(a, a) == true);
-	REQUIRE(z::core::equals(a, b) == false);
-	REQUIRE(z::core::equals(a, c) == true);
+	REQUIRE(equals(a, a) == true);
+	REQUIRE(equals(a, b) == false);
+	REQUIRE(equals(a, c) == true);
 
-	REQUIRE(z::core::greater(b, a) == true);
-	REQUIRE(z::core::greater(a, b) == false);
-	REQUIRE(z::core::greater(a, c) == false);
+	REQUIRE(greater(b, a) == true);
+	REQUIRE(greater(a, b) == false);
+	REQUIRE(greater(a, c) == false);
 
-	REQUIRE(z::core::lesser(a, b) == true);
-	REQUIRE(z::core::lesser(b, a) == false);
-	REQUIRE(z::core::lesser(a, c) == false);
+	REQUIRE(lesser(a, b) == true);
+	REQUIRE(lesser(b, a) == false);
+	REQUIRE(lesser(a, c) == false);
 }
 
 TEST_CASE("Compare raw POD values via memcmp fallback", "[compare]") {
@@ -46,15 +49,22 @@ TEST_CASE("Compare raw POD values via memcmp fallback", "[compare]") {
 	RawValue b{2, 0};
 	RawValue c{1, 0};
 
-	REQUIRE(z::core::equals(a, a) == true);
-	REQUIRE(z::core::equals(a, b) == false);
-	REQUIRE(z::core::equals(a, c) == true);
+	REQUIRE(equals(a, a) == true);
+	REQUIRE(equals(a, b) == false);
+	REQUIRE(equals(a, c) == true);
 
-	REQUIRE(z::core::greater(b, a) == true);
-	REQUIRE(z::core::greater(a, b) == false);
-	REQUIRE(z::core::greater(a, c) == false);
+	REQUIRE(greater(b, a) == true);
+	REQUIRE(greater(a, b) == false);
+	REQUIRE(greater(a, c) == false);
 
-	REQUIRE(z::core::lesser(a, b) == true);
-	REQUIRE(z::core::lesser(b, a) == false);
-	REQUIRE(z::core::lesser(a, c) == false);
+	REQUIRE(lesser(a, b) == true);
+	REQUIRE(lesser(b, a) == false);
+	REQUIRE(lesser(a, c) == false);
+}
+
+TEST_CASE("Compare various class instances", "[compare]") {
+	zstring str = "abc";
+	REQUIRE(equals(str, "abc"_zs));
+	REQUIRE(greater(str, "abb"_zs));
+	REQUIRE(lesser(str, "abd"_zs));
 }

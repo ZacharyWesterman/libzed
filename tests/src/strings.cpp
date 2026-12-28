@@ -23,6 +23,10 @@
 		a; \
 	}
 
+using z::core::equals;
+using z::core::greater;
+using z::core::lesser;
+
 TEST_CASE("Constructing strings from various constants", "[string]") {
 	STRTEST(
 		THEN("Constructing from a wide string") {
@@ -214,6 +218,18 @@ TEST_CASE("String comparison", "[string]") {
 		REQUIRE(string > "Test strinf");
 		REQUIRE(string >= "Test strinf.");
 		REQUIRE(string >= "Test strinf");
+	);
+}
+
+TEST_CASE("String comparison with equality functions", "[string]") {
+	STRTEST(
+		string = "Test string";
+		REQUIRE(equals(string, z::core::string<enc>("Test string")));
+		REQUIRE(!equals(string, z::core::string<enc>("Test string.")));
+		REQUIRE(greater(string, z::core::string<enc>("Sest string")));
+		REQUIRE(!greater(string, z::core::string<enc>("Uest string")));
+		REQUIRE(lesser(string, z::core::string<enc>("Uest string")));
+		REQUIRE(!lesser(string, z::core::string<enc>("Sest string")));
 	);
 }
 

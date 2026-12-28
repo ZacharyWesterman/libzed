@@ -158,7 +158,7 @@ TEST_CASE("Generator next", "[generator]") {
 		REQUIRE(!gen.next().has_value()); \
 	}
 
-	// Test the various instances of generators.
+	// Test various instances of generators.
 
 	NEXTTEST2(range(1, 3), 1, 2);
 	{
@@ -170,9 +170,12 @@ TEST_CASE("Generator next", "[generator]") {
 		REQUIRE(!gen.next().has_value());
 	}
 	NEXTTEST2(generatorFrom({1, 2}), 1, 2);
+	NEXTTEST2(range(3).skip(1), 1, 2);
+	NEXTTEST2(range(4).skip(1).limit(2), 1, 2);
 	NEXTTEST2(generatorFrom({"one", "two"}), "one", "two");
 	NEXTTEST2(generatorFrom(array<int>{1, 2}), 1, 2);
 	NEXTTEST2(range(1, 3).map<std::string>([](auto i) { return std::to_string(i); }), "1", "2");
+	NEXTTEST2(generatorFrom(std::vector<int>{1, 2}), 1, 2);
 }
 
 TEST_CASE("Generator collect", "[generator]") {
@@ -356,11 +359,12 @@ TEST_CASE("Generator filter with complex predicate", "[generator]") {
 
 TEST_CASE("Generator chained operations", "[generator]") {
 	auto result = range(1, 21)
-									.filter([](int i) { return i % 2 == 0; }) // even numbers
-									.map<int>([](int i) { return i * 2; })		// double them
-									.skip(2)																	// skip first 2
-									.limit(3)																	// take next 3
+									.filter([](long i) { return i % 2 == 0; }) // even numbers
+									.map<long>([](long i) { return i * 2; })	 // double them
+									.skip(2)																	 // skip first 2
+									.limit(3)																	 // take next 3
 									.collect();
+
 	REQUIRE(result.length() == 3);
 	REQUIRE(result[0] == 12); // 6*2 = 12 (skipped 4*2=8, 6*2=12)
 	REQUIRE(result[1] == 16); // 8*2 = 16
@@ -463,15 +467,40 @@ TEST_CASE("Generator from temporary vector", "[generator]") {
 }
 
 TEST_CASE("Generator pair with different lengths", "[generator]") {
-	auto gen1 = range(1, 4);	 // 1, 2, 3
-	auto gen2 = range(10, 15); // 10, 11, 12, 13, 14
-	auto paired = gen1.pair(gen2);
-	auto result = paired.collect();
-	REQUIRE(result.length() == 3); // stops at shorter generator
-	REQUIRE(result[0].first == 1);
-	REQUIRE(result[0].second == 10);
-	REQUIRE(result[2].first == 3);
-	REQUIRE(result[2].second == 12);
+	// Check actual values
+	{
+		auto gen1 = range(1, 4);	 // 1, 2, 3
+		auto gen2 = range(10, 15); // 10, 11, 12, 13, 14
+		auto paired = gen1.pair(gen2);
+		auto result = paired.collect();
+		REQUIRE(result.length() == 3); // stops at shorter generator
+		REQUIRE(result[0].first == 1);
+		REQUIRE(result[0].second == 10);
+		REQUIRE(result[2].first == 3);
+		REQUIRE(result[2].second == 12);
+	}
+
+	// Check RHS longer LHS
+	{
+		auto gen1 = range(1, 4);	 // 1, 2, 3
+		auto gen2 = range(10, 15); // 10, 11, 12, 13, 14
+		auto paired = gen1.pair(gen2);
+		REQUIRE(paired.next().has_value());
+		REQUIRE(paired.next().has_value());
+		REQUIRE(paired.next().has_value());
+		REQUIRE(!paired.next().has_value());
+	}
+
+	// Check LHS longer RHS
+	{
+		auto gen1 = range(1, 4);	 // 1, 2, 3
+		auto gen2 = range(10, 15); // 10, 11, 12, 13, 14
+		auto paired = gen2.pair(gen1);
+		REQUIRE(paired.next().has_value());
+		REQUIRE(paired.next().has_value());
+		REQUIRE(paired.next().has_value());
+		REQUIRE(!paired.next().has_value());
+	}
 }
 
 TEST_CASE("Generator until", "[generator]") {
