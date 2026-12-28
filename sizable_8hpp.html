@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -106,7 +106,7 @@ $(function(){initNavTree('sizable_8hpp.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:z_3A_3Acore_3A_3Asizable" id="r_z_3A_3Acore_3A_3Asizable"><td class="memItemLeft" align="right" valign="top">interface &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a></td></tr>
+<tr class="memitem:z_3A_3Acore_3A_3Asizable_3C_20T_20_3E" id="r_z_3A_3Acore_3A_3Asizable_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">interface &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An interface for getting an object's size.  <a href="classz_1_1core_1_1sizable.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -116,12 +116,12 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:adffab732da51323f859aac524690fa00" id="r_adffab732da51323f859aac524690fa00"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:adffab732da51323f859aac524690fa00 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacez_1_1core.html#adffab732da51323f859aac524690fa00">z::core::size</a> (const T &amp;object) noexcept</td></tr>
-<tr class="memdesc:adffab732da51323f859aac524690fa00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a sizable object.  <br /></td></tr>
-<tr class="memitem:aa94a4d34949818a80448c31c586de9d7" id="r_aa94a4d34949818a80448c31c586de9d7"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:aa94a4d34949818a80448c31c586de9d7 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacez_1_1core.html#aa94a4d34949818a80448c31c586de9d7">z::core::size</a> (const T &amp;object) noexcept</td></tr>
-<tr class="memdesc:aa94a4d34949818a80448c31c586de9d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a non-sizable object or datatype.  <br /></td></tr>
+<tr class="memitem:a2cdf401899ea8cd260468f29caaf7a95" id="r_a2cdf401899ea8cd260468f29caaf7a95"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a2cdf401899ea8cd260468f29caaf7a95 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>&lt; T &gt;, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacez_1_1core.html#a2cdf401899ea8cd260468f29caaf7a95">z::core::size</a> (const T &amp;object) noexcept</td></tr>
+<tr class="memdesc:a2cdf401899ea8cd260468f29caaf7a95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a sizable object.  <br /></td></tr>
+<tr class="memitem:aced6dac7ada2a5272c74a03fbc070187" id="r_aced6dac7ada2a5272c74a03fbc070187"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aced6dac7ada2a5272c74a03fbc070187 template"><td class="memItemLeft" align="right" valign="top">std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>&lt; T &gt;, T &gt;::value, size_t &gt;::type&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacez_1_1core.html#aced6dac7ada2a5272c74a03fbc070187">z::core::size</a> (const T &amp;object) noexcept</td></tr>
+<tr class="memdesc:aced6dac7ada2a5272c74a03fbc070187"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of a non-sizable object or datatype.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

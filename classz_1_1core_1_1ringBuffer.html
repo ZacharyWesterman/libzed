@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -110,10 +110,11 @@ Inheritance diagram for z::core::ringBuffer&lt; T, LEN &gt;:</div>
  <div class="center">
   <img src="classz_1_1core_1_1ringBuffer.png" usemap="#z_3A_3Acore_3A_3AringBuffer_3C_20T_2C_20LEN_20_3E_map" alt=""/>
   <map id="z_3A_3Acore_3A_3AringBuffer_3C_20T_2C_20LEN_20_3E_map" name="z_3A_3Acore_3A_3AringBuffer_3C_20T_2C_20LEN_20_3E_map">
-<area href="classz_1_1core_1_1sizable.html" title="An interface for getting an object&#39;s size." alt="z::core::sizable" shape="rect" coords="0,56,325,80"/>
-<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; const T &amp;, ringIterator&lt; T, LEN &gt; &gt;" shape="rect" coords="335,56,660,80"/>
-<area href="classz_1_1core_1_1indexable.html" title="A base interface for all objects whose elements can be directly indexed." alt="z::core::indexable&lt; T &gt;" shape="rect" coords="167,0,492,24"/>
-<area href="classz_1_1core_1_1iterable.html" alt="z::core::iterable&lt; ringIterator&lt; T, LEN &gt; &gt;" shape="rect" coords="502,0,827,24"/>
+<area href="classz_1_1core_1_1sizable.html" alt="z::core::sizable&lt; ringBuffer&lt; T, LEN &gt; &gt;" shape="rect" coords="0,56,455,80"/>
+<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; ringBuffer&lt; T, LEN &gt;, const T &amp;, ringIterator&lt; T, LEN &gt; &gt;" shape="rect" coords="465,56,920,80"/>
+<area href="classz_1_1core_1_1countable.html" title="An interface for all objects for which a number of elements can be tallied without mutating the objec..." alt="z::core::countable&lt; T &gt;" shape="rect" coords="0,0,455,24"/>
+<area href="classz_1_1core_1_1indexable.html" alt="z::core::indexable&lt; T, const T &amp; &gt;" shape="rect" coords="465,0,920,24"/>
+<area href="classz_1_1core_1_1iterable.html" alt="z::core::iterable&lt; T, ringIterator&lt; T, LEN &gt; &gt;" shape="rect" coords="930,0,1385,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -125,15 +126,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa3f845d3aaea4ec09cacacbbf9280079" id="r_aa3f845d3aaea4ec09cacacbbf9280079"><td class="memTemplParams" colspan="2">template&lt;typename... ARGS&gt; </td></tr>
 <tr class="memitem:aa3f845d3aaea4ec09cacacbbf9280079 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3f845d3aaea4ec09cacacbbf9280079">ringBuffer</a> (const ARGS &amp;...args) noexcept</td></tr>
 <tr class="memdesc:aa3f845d3aaea4ec09cacacbbf9280079"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the buffer with the contents of an buffer.  <br /></td></tr>
-<tr class="memitem:a5b6bfa086b5b1c7d450b3350bab175fb" id="r_a5b6bfa086b5b1c7d450b3350bab175fb"><td class="memTemplParams" colspan="2">template&lt;typename ITER&gt; </td></tr>
-<tr class="memitem:a5b6bfa086b5b1c7d450b3350bab175fb template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b6bfa086b5b1c7d450b3350bab175fb">ringBuffer</a> (const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ITER &gt; &amp;iter) noexcept</td></tr>
-<tr class="memdesc:a5b6bfa086b5b1c7d450b3350bab175fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the buffer with the contents of an arbitrary iterable.  <br /></td></tr>
-<tr class="memitem:aef6d3c64c46ed4a10ee94644626d4baf" id="r_aef6d3c64c46ed4a10ee94644626d4baf"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef6d3c64c46ed4a10ee94644626d4baf">size</a> () const noexcept override</td></tr>
-<tr class="memdesc:aef6d3c64c46ed4a10ee94644626d4baf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
-<tr class="memitem:a39a04c77df9c9a6ad09e6610c7548b93" id="r_a39a04c77df9c9a6ad09e6610c7548b93"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39a04c77df9c9a6ad09e6610c7548b93">length</a> () const noexcept override</td></tr>
-<tr class="memdesc:a39a04c77df9c9a6ad09e6610c7548b93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the total number of items in the buffer.  <br /></td></tr>
-<tr class="memitem:a256d291c1c148662a6f6c988a33a8e8b" id="r_a256d291c1c148662a6f6c988a33a8e8b"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a256d291c1c148662a6f6c988a33a8e8b">at</a> (int index) const noexcept override</td></tr>
-<tr class="memdesc:a256d291c1c148662a6f6c988a33a8e8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an element from the buffer.  <br /></td></tr>
+<tr class="memitem:a8b1cdc937df712cbea28dc35024df59c" id="r_a8b1cdc937df712cbea28dc35024df59c"><td class="memTemplParams" colspan="2">template&lt;typename ITER&gt; </td></tr>
+<tr class="memitem:a8b1cdc937df712cbea28dc35024df59c template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b1cdc937df712cbea28dc35024df59c">ringBuffer</a> (const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ringBuffer&lt; T, LEN &gt;, ITER &gt; &amp;iter) noexcept</td></tr>
+<tr class="memdesc:a8b1cdc937df712cbea28dc35024df59c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the buffer with the contents of an arbitrary iterable.  <br /></td></tr>
+<tr class="memitem:adbabeeea8a1065f1ae7d7c4526ba188c" id="r_adbabeeea8a1065f1ae7d7c4526ba188c"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adbabeeea8a1065f1ae7d7c4526ba188c">size</a> () const noexcept</td></tr>
+<tr class="memdesc:adbabeeea8a1065f1ae7d7c4526ba188c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
+<tr class="memitem:ad9be04e2f6de983aa6bf7f69079b17c6" id="r_ad9be04e2f6de983aa6bf7f69079b17c6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9be04e2f6de983aa6bf7f69079b17c6">length</a> () const noexcept</td></tr>
+<tr class="memdesc:ad9be04e2f6de983aa6bf7f69079b17c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the total number of items in the buffer.  <br /></td></tr>
+<tr class="memitem:a955e27c408d4c9e7b118ca22826c6ea4" id="r_a955e27c408d4c9e7b118ca22826c6ea4"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a955e27c408d4c9e7b118ca22826c6ea4">at</a> (int index) const noexcept</td></tr>
+<tr class="memdesc:a955e27c408d4c9e7b118ca22826c6ea4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an element from the buffer.  <br /></td></tr>
 <tr class="memitem:a772588af027e598355e146a009d9d6f8" id="r_a772588af027e598355e146a009d9d6f8"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a772588af027e598355e146a009d9d6f8">at</a> (int index) noexcept</td></tr>
 <tr class="memdesc:a772588af027e598355e146a009d9d6f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a modifiable element from the buffer.  <br /></td></tr>
 <tr class="memitem:ade71d07fdda3abb336f12da0f154dd36" id="r_ade71d07fdda3abb336f12da0f154dd36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade71d07fdda3abb336f12da0f154dd36">push</a> (const T &amp;value) noexcept</td></tr>
@@ -141,19 +142,19 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aabca4cefbad541ecba1d5fc049bd98b7" id="r_aabca4cefbad541ecba1d5fc049bd98b7"><td class="memTemplParams" colspan="2">template&lt;typename... ARGS&gt; </td></tr>
 <tr class="memitem:aabca4cefbad541ecba1d5fc049bd98b7 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabca4cefbad541ecba1d5fc049bd98b7">push</a> (const T &amp;first, const ARGS &amp;...args) noexcept</td></tr>
 <tr class="memdesc:aabca4cefbad541ecba1d5fc049bd98b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append an arbitrary number of elements to the buffer.  <br /></td></tr>
-<tr class="memitem:a394e0f0f9616651279786c95e7b20e81" id="r_a394e0f0f9616651279786c95e7b20e81"><td class="memTemplParams" colspan="2">template&lt;typename ITER&gt; </td></tr>
-<tr class="memitem:a394e0f0f9616651279786c95e7b20e81 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a394e0f0f9616651279786c95e7b20e81">push</a> (const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ITER &gt; &amp;iter)</td></tr>
-<tr class="memdesc:a394e0f0f9616651279786c95e7b20e81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append data from an arbitrary iterable to the buffer.  <br /></td></tr>
+<tr class="memitem:adc5a8f769d53f7c05c1fbfbdadcba332" id="r_adc5a8f769d53f7c05c1fbfbdadcba332"><td class="memTemplParams" colspan="2">template&lt;typename ITER&gt; </td></tr>
+<tr class="memitem:adc5a8f769d53f7c05c1fbfbdadcba332 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc5a8f769d53f7c05c1fbfbdadcba332">push</a> (const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; <a class="el" href="#a502452cb1e15cf34990b24a30900d913">ringBuffer</a>&lt; T, LEN &gt;, ITER &gt; &amp;iter)</td></tr>
+<tr class="memdesc:adc5a8f769d53f7c05c1fbfbdadcba332"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append data from an arbitrary iterable to the buffer.  <br /></td></tr>
 <tr class="memitem:a2ebc737a0ecac68a6822db6a13d16e78" id="r_a2ebc737a0ecac68a6822db6a13d16e78"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ebc737a0ecac68a6822db6a13d16e78">back</a> () noexcept</td></tr>
 <tr class="memdesc:a2ebc737a0ecac68a6822db6a13d16e78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a reference to the last item in the buffer.  <br /></td></tr>
 <tr class="memitem:aa2dc20f2c47abbab880c504bfa09c915" id="r_aa2dc20f2c47abbab880c504bfa09c915"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2dc20f2c47abbab880c504bfa09c915">back</a> () const noexcept</td></tr>
 <tr class="memdesc:aa2dc20f2c47abbab880c504bfa09c915"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a const reference to the last item in the buffer.  <br /></td></tr>
 <tr class="memitem:a2db1f83cfdef4bdb175b1678162a72dc" id="r_a2db1f83cfdef4bdb175b1678162a72dc"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2db1f83cfdef4bdb175b1678162a72dc">back_or</a> (const T &amp;value) const noexcept</td></tr>
 <tr class="memdesc:a2db1f83cfdef4bdb175b1678162a72dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last element in the buffer, or a default value if the buffer is empty.  <br /></td></tr>
-<tr class="memitem:aaeb822c68b6b302d7416f8a9642f23ec" id="r_aaeb822c68b6b302d7416f8a9642f23ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaeb822c68b6b302d7416f8a9642f23ec">begin</a> () const noexcept override</td></tr>
-<tr class="memdesc:aaeb822c68b6b302d7416f8a9642f23ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the first element in this object.  <br /></td></tr>
-<tr class="memitem:a0c4d422624d5303ffb16fab3464a7ff4" id="r_a0c4d422624d5303ffb16fab3464a7ff4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c4d422624d5303ffb16fab3464a7ff4">end</a> () const noexcept override</td></tr>
-<tr class="memdesc:a0c4d422624d5303ffb16fab3464a7ff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator after the last element of this object.  <br /></td></tr>
+<tr class="memitem:af6f963165410f0e10f4bb17118d33a7e" id="r_af6f963165410f0e10f4bb17118d33a7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6f963165410f0e10f4bb17118d33a7e">begin</a> () const noexcept</td></tr>
+<tr class="memdesc:af6f963165410f0e10f4bb17118d33a7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the first element in this object.  <br /></td></tr>
+<tr class="memitem:ab5b0b1a08ea72d6eaf07c2490ad8f4cd" id="r_ab5b0b1a08ea72d6eaf07c2490ad8f4cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5b0b1a08ea72d6eaf07c2490ad8f4cd">end</a> () const noexcept</td></tr>
+<tr class="memdesc:ab5b0b1a08ea72d6eaf07c2490ad8f4cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator after the last element of this object.  <br /></td></tr>
 <tr class="memitem:a044ecf60d2029ea4322b71d5e57a0d4b" id="r_a044ecf60d2029ea4322b71d5e57a0d4b"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
 <tr class="memitem:a044ecf60d2029ea4322b71d5e57a0d4b template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a502452cb1e15cf34990b24a30900d913">ringBuffer</a>&lt; U, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a044ecf60d2029ea4322b71d5e57a0d4b">map</a> (std::function&lt; U(const T &amp;)&gt; lambda) const</td></tr>
 <tr class="memdesc:a044ecf60d2029ea4322b71d5e57a0d4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies a transformation function to each element of the buffer and returns a new buffer with the results.  <br /></td></tr>
@@ -161,9 +162,19 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a655e7f0b2809782a28b1d8f045d4cf7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filters the buffer based on a predicate and returns a new buffer containing the elements that satisfy the predicate.  <br /></td></tr>
 <tr class="memitem:adfcb1ca6a96a7453a89696b4fbac3b75" id="r_adfcb1ca6a96a7453a89696b4fbac3b75"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfcb1ca6a96a7453a89696b4fbac3b75">reduce</a> (std::function&lt; T(const T &amp;, const T &amp;)&gt; lambda, const T &amp;defaultValue={}) const</td></tr>
 <tr class="memdesc:adfcb1ca6a96a7453a89696b4fbac3b75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reduces the buffer to a single value by applying a binary operation cumulatively to the elements.  <br /></td></tr>
-<tr class="inherit_header pub_methods_classz_1_1core_1_1indexable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1indexable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable&lt; T &gt;</a></td></tr>
-<tr class="memitem:a2e791ea6904cbd35b79e4ad87cff4a3a inherit pub_methods_classz_1_1core_1_1indexable" id="r_a2e791ea6904cbd35b79e4ad87cff4a3a"><td class="memItemLeft" align="right" valign="top">virtual T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#a2e791ea6904cbd35b79e4ad87cff4a3a">operator[]</a> (int index) const</td></tr>
-<tr class="memdesc:a2e791ea6904cbd35b79e4ad87cff4a3a inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1sizable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1sizable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable&lt; ringBuffer&lt; T, LEN &gt; &gt;</a></td></tr>
+<tr class="memitem:a236232f302bfea62492b1cd23a71cd1f inherit pub_methods_classz_1_1core_1_1sizable" id="r_a236232f302bfea62492b1cd23a71cd1f"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1sizable.html#a236232f302bfea62492b1cd23a71cd1f">size</a> () const noexcept</td></tr>
+<tr class="memdesc:a236232f302bfea62492b1cd23a71cd1f inherit pub_methods_classz_1_1core_1_1sizable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1indexable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1indexable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable&lt; T, const T &amp; &gt;</a></td></tr>
+<tr class="memitem:acc02705e35c878d28311b2bd4643f4f1 inherit pub_methods_classz_1_1core_1_1indexable" id="r_acc02705e35c878d28311b2bd4643f4f1"><td class="memItemLeft" align="right" valign="top">const const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#acc02705e35c878d28311b2bd4643f4f1">at</a> (int index) const</td></tr>
+<tr class="memdesc:acc02705e35c878d28311b2bd4643f4f1 inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="memitem:abc2cc6c91b2dd1a81b6544005e8a0713 inherit pub_methods_classz_1_1core_1_1indexable" id="r_abc2cc6c91b2dd1a81b6544005e8a0713"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#abc2cc6c91b2dd1a81b6544005e8a0713">operator[]</a> (int index)</td></tr>
+<tr class="memdesc:abc2cc6c91b2dd1a81b6544005e8a0713 inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1iterable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1iterable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1iterable.html">z::core::iterable&lt; T, ringIterator&lt; T, LEN &gt; &gt;</a></td></tr>
+<tr class="memitem:a569af2e1054848d60248747b60d4a9b2 inherit pub_methods_classz_1_1core_1_1iterable" id="r_a569af2e1054848d60248747b60d4a9b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1iterable.html#a569af2e1054848d60248747b60d4a9b2">begin</a> () const noexcept</td></tr>
+<tr class="memdesc:a569af2e1054848d60248747b60d4a9b2 inherit pub_methods_classz_1_1core_1_1iterable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the first element in this object.  <br /></td></tr>
+<tr class="memitem:a21cca87a1343e078e3ba2a1bc17b9538 inherit pub_methods_classz_1_1core_1_1iterable" id="r_a21cca87a1343e078e3ba2a1bc17b9538"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1ringIterator.html">ringIterator</a>&lt; T, LEN &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1iterable.html#a21cca87a1343e078e3ba2a1bc17b9538">end</a> () const noexcept</td></tr>
+<tr class="memdesc:a21cca87a1343e078e3ba2a1bc17b9538 inherit pub_methods_classz_1_1core_1_1iterable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator after the last element of this object.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename T, size_t LEN&gt;<br />
@@ -207,8 +218,8 @@ template&lt;typename... ARGS&gt; </div>
 
 </div>
 </div>
-<a id="a5b6bfa086b5b1c7d450b3350bab175fb" name="a5b6bfa086b5b1c7d450b3350bab175fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5b6bfa086b5b1c7d450b3350bab175fb">&#9670;&#160;</a></span>ringBuffer() <span class="overload">[2/2]</span></h2>
+<a id="a8b1cdc937df712cbea28dc35024df59c" name="a8b1cdc937df712cbea28dc35024df59c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b1cdc937df712cbea28dc35024df59c">&#9670;&#160;</a></span>ringBuffer() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223,7 +234,7 @@ template&lt;typename ITER&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classz_1_1core_1_1ringBuffer.html">z::core::ringBuffer</a>&lt; T, LEN &gt;::ringBuffer </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ITER &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ringBuffer&lt; T, LEN &gt;, ITER &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -246,8 +257,8 @@ template&lt;typename ITER&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a256d291c1c148662a6f6c988a33a8e8b" name="a256d291c1c148662a6f6c988a33a8e8b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a256d291c1c148662a6f6c988a33a8e8b">&#9670;&#160;</a></span>at() <span class="overload">[1/2]</span></h2>
+<a id="a955e27c408d4c9e7b118ca22826c6ea4" name="a955e27c408d4c9e7b118ca22826c6ea4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a955e27c408d4c9e7b118ca22826c6ea4">&#9670;&#160;</a></span>at() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -266,7 +277,7 @@ template&lt;typename T, size_t LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -279,8 +290,6 @@ template&lt;typename T, size_t LEN&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The value at that index. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1indexable.html#a64c0a7369dd895c00f79538ec85eb859">z::core::indexable&lt; T &gt;</a>.</p>
 
 </div>
 </div>
@@ -417,8 +426,8 @@ template&lt;typename T, size_t LEN&gt; </div>
 
 </div>
 </div>
-<a id="aaeb822c68b6b302d7416f8a9642f23ec" name="aaeb822c68b6b302d7416f8a9642f23ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaeb822c68b6b302d7416f8a9642f23ec">&#9670;&#160;</a></span>begin()</h2>
+<a id="af6f963165410f0e10f4bb17118d33a7e" name="af6f963165410f0e10f4bb17118d33a7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6f963165410f0e10f4bb17118d33a7e">&#9670;&#160;</a></span>begin()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -437,7 +446,7 @@ template&lt;typename T, size_t LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -446,12 +455,10 @@ template&lt;typename T, size_t LEN&gt; </div>
 <p>This member function should not be used directly. It is meant for C++11's range-based for loop syntax.</p>
 <dl class="section return"><dt>Returns</dt><dd>An iterator on the first element. </dd></dl>
 
-<p>Implements <a class="el" href="classz_1_1core_1_1iterable.html#a915ccd164445b40cb2097fe3a8d0d3a3">z::core::iterable&lt; ringIterator&lt; T, LEN &gt; &gt;</a>.</p>
-
 </div>
 </div>
-<a id="a0c4d422624d5303ffb16fab3464a7ff4" name="a0c4d422624d5303ffb16fab3464a7ff4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c4d422624d5303ffb16fab3464a7ff4">&#9670;&#160;</a></span>end()</h2>
+<a id="ab5b0b1a08ea72d6eaf07c2490ad8f4cd" name="ab5b0b1a08ea72d6eaf07c2490ad8f4cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5b0b1a08ea72d6eaf07c2490ad8f4cd">&#9670;&#160;</a></span>end()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -470,7 +477,7 @@ template&lt;typename T, size_t LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -478,8 +485,6 @@ template&lt;typename T, size_t LEN&gt; </div>
 <p>Get an iterator after the last element of this object. </p>
 <p>This member function should not be used directly. It is meant for C++11's range-based for loop syntax.</p>
 <dl class="section return"><dt>Returns</dt><dd>An iterator after the last element. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1iterable.html#aab9329d902ed1c89c1bd484b7535da2a">z::core::iterable&lt; ringIterator&lt; T, LEN &gt; &gt;</a>.</p>
 
 </div>
 </div>
@@ -520,8 +525,8 @@ template&lt;typename T, size_t LEN&gt; </div>
 
 </div>
 </div>
-<a id="a39a04c77df9c9a6ad09e6610c7548b93" name="a39a04c77df9c9a6ad09e6610c7548b93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39a04c77df9c9a6ad09e6610c7548b93">&#9670;&#160;</a></span>length()</h2>
+<a id="ad9be04e2f6de983aa6bf7f69079b17c6" name="ad9be04e2f6de983aa6bf7f69079b17c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9be04e2f6de983aa6bf7f69079b17c6">&#9670;&#160;</a></span>length()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -540,7 +545,7 @@ template&lt;typename T, size_t LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -549,7 +554,7 @@ template&lt;typename T, size_t LEN&gt; </div>
 <p>This will return at most the maximum buffer size.</p>
 <dl class="section return"><dt>Returns</dt><dd>The number of items in the buffer. </dd></dl>
 
-<p>Implements <a class="el" href="classz_1_1core_1_1arrayLike.html#a30c8a17bf72dfc917e57b2a7b0960cd5">z::core::arrayLike&lt; const T &amp;, ringIterator&lt; T, LEN &gt; &gt;</a>.</p>
+<p>Implements <a class="el" href="classz_1_1core_1_1countable.html">z::core::countable&lt; T &gt;</a>.</p>
 
 </div>
 </div>
@@ -598,8 +603,8 @@ template&lt;typename U&gt; </div>
 
 </div>
 </div>
-<a id="a394e0f0f9616651279786c95e7b20e81" name="a394e0f0f9616651279786c95e7b20e81"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a394e0f0f9616651279786c95e7b20e81">&#9670;&#160;</a></span>push() <span class="overload">[1/3]</span></h2>
+<a id="adc5a8f769d53f7c05c1fbfbdadcba332" name="adc5a8f769d53f7c05c1fbfbdadcba332"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc5a8f769d53f7c05c1fbfbdadcba332">&#9670;&#160;</a></span>push() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -614,7 +619,7 @@ template&lt;typename ITER&gt; </div>
         <tr>
           <td class="memname">void <a class="el" href="classz_1_1core_1_1ringBuffer.html">z::core::ringBuffer</a>&lt; T, LEN &gt;::push </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; ITER &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classz_1_1core_1_1iterable.html">iterable</a>&lt; <a class="el" href="#a502452cb1e15cf34990b24a30900d913">ringBuffer</a>&lt; T, LEN &gt;, ITER &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -754,8 +759,8 @@ template&lt;typename T, size_t LEN&gt; </div>
 
 </div>
 </div>
-<a id="aef6d3c64c46ed4a10ee94644626d4baf" name="aef6d3c64c46ed4a10ee94644626d4baf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aef6d3c64c46ed4a10ee94644626d4baf">&#9670;&#160;</a></span>size()</h2>
+<a id="adbabeeea8a1065f1ae7d7c4526ba188c" name="adbabeeea8a1065f1ae7d7c4526ba188c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbabeeea8a1065f1ae7d7c4526ba188c">&#9670;&#160;</a></span>size()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -774,15 +779,13 @@ template&lt;typename T, size_t LEN&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get the size of the object in memory. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this object currently consumes. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1sizable.html#ad97c4d0fa6e63e9934c0a76e816ec7d7">z::core::sizable</a>.</p>
 
 </div>
 </div>

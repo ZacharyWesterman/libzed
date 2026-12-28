@@ -20,9 +20,13 @@ var searchData=
   ['copy_17',['copy',['../namespacez_1_1file.html#ac3be5b01b3fdf5508f4da3acf4403ca9',1,'z::file']]],
   ['core_2ehpp_18',['core.hpp',['../core_8hpp.html',1,'']]],
   ['count_19',['count',['../structz_1_1core_1_1generator_1_1countedState.html#a21db4a951d16e662ed2a07760a6ad667',1,'z::core::generator::countedState::count'],['../classz_1_1core_1_1generator.html#a6f4a3757e660f83967637fc404d00257',1,'z::core::generator::count()'],['../classz_1_1core_1_1string.html#a12b0f9f2dc434e125a09f9d0b41b4d06',1,'z::core::string::count()']]],
-  ['countedstate_20',['countedState',['../structz_1_1core_1_1generator_1_1countedState.html',1,'z::core::generator']]],
-  ['crc32_21',['crc32',['../structz_1_1core_1_1hash32gen.html#a2e2ce4af9a71c80ca3a5ef3be344373a',1,'z::core::hash32gen::crc32()'],['../structz_1_1core_1_1hash32gen_3_01size_00_01size_00_01dummy_01_4.html#a6b9e03630c8c648e843e5e924570d6c4',1,'z::core::hash32gen&lt; size, size, dummy &gt;::crc32()'],['../namespacez_1_1core.html#a86f77db6ea69e8b33b5261e0c74b1043',1,'z::core::crc32()']]],
-  ['cstring_22',['cstring',['../classz_1_1core_1_1string.html#a5cc03bcfc11b629f98d62c8aba2d5d96',1,'z::core::string']]],
-  ['cutduplicates_23',['cutDuplicates',['../classz_1_1core_1_1string.html#a145eb2d04dac518776b95cf50e2ce0e9',1,'z::core::string']]],
-  ['cxx_5fversion_24',['CXX_VERSION',['../version_8hpp.html#a78752c3e486e9842c68ebe82912c6600',1,'z']]]
+  ['countable_20',['countable',['../classz_1_1core_1_1countable.html',1,'z::core']]],
+  ['countable_2ehpp_21',['countable.hpp',['../countable_8hpp.html',1,'']]],
+  ['countable_3c_20array_3c_20zstring_20_2a_20_3e_20_3e_22',['countable&lt; array&lt; zstring * &gt; &gt;',['../classz_1_1core_1_1countable.html',1,'z::core']]],
+  ['countable_3c_20string_3c_20utf8_20_3e_20_3e_23',['countable&lt; string&lt; utf8 &gt; &gt;',['../classz_1_1core_1_1countable.html',1,'z::core']]],
+  ['countedstate_24',['countedState',['../structz_1_1core_1_1generator_1_1countedState.html',1,'z::core::generator']]],
+  ['crc32_25',['crc32',['../structz_1_1core_1_1hash32gen.html#a2e2ce4af9a71c80ca3a5ef3be344373a',1,'z::core::hash32gen::crc32()'],['../structz_1_1core_1_1hash32gen_3_01size_00_01size_00_01dummy_01_4.html#a6b9e03630c8c648e843e5e924570d6c4',1,'z::core::hash32gen&lt; size, size, dummy &gt;::crc32()'],['../namespacez_1_1core.html#a86f77db6ea69e8b33b5261e0c74b1043',1,'z::core::crc32()']]],
+  ['cstring_26',['cstring',['../classz_1_1core_1_1string.html#a5cc03bcfc11b629f98d62c8aba2d5d96',1,'z::core::string']]],
+  ['cutduplicates_27',['cutDuplicates',['../classz_1_1core_1_1string.html#a145eb2d04dac518776b95cf50e2ce0e9',1,'z::core::string']]],
+  ['cxx_5fversion_28',['CXX_VERSION',['../version_8hpp.html#a78752c3e486e9842c68ebe82912c6600',1,'z']]]
 ];

@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -114,14 +114,14 @@ Examples</h2>
 <div class="line">    <span class="keyword">auto</span> string1 = <span class="stringliteral">&quot;Hello World!&quot;</span>_u32; <span class="comment">//A UTF-32 encoded string.</span></div>
 <div class="line">    <a class="code hl_class" href="classz_1_1core_1_1string.html">z::core::string&lt;z::ascii&gt;</a> string2 = string1; <span class="comment">//The same string, but in ASCII.</span></div>
 <div class="line"> </div>
-<div class="line">    std::cout &lt;&lt; string1 &lt;&lt; <span class="stringliteral">&quot; : string1 is &quot;</span> &lt;&lt; string1.<a class="code hl_function" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">size</a>() &lt;&lt; <span class="stringliteral">&quot; bytes.&quot;</span> &lt;&lt; std::endl;</div>
-<div class="line">    std::cout &lt;&lt; string2 &lt;&lt; <span class="stringliteral">&quot; : string2 is &quot;</span> &lt;&lt; string2.<a class="code hl_function" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">size</a>() &lt;&lt; <span class="stringliteral">&quot; bytes.&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; string1 &lt;&lt; <span class="stringliteral">&quot; : string1 is &quot;</span> &lt;&lt; string1.<a class="code hl_function" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">size</a>() &lt;&lt; <span class="stringliteral">&quot; bytes.&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; string2 &lt;&lt; <span class="stringliteral">&quot; : string2 is &quot;</span> &lt;&lt; string2.<a class="code hl_function" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">size</a>() &lt;&lt; <span class="stringliteral">&quot; bytes.&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keyword">auto</span> string3 = <span class="stringliteral">&quot;test1&quot;</span>_zs; <span class="comment">//The default string encoding (UTF-8)</span></div>
 <div class="line">    zstring string4 = <span class="stringliteral">&quot;test2&quot;</span>; <span class="comment">//Ditto.</span></div>
 <div class="line">}</div>
-<div class="ttc" id="aclassz_1_1core_1_1string_html"><div class="ttname"><a href="classz_1_1core_1_1string.html">z::core::string</a></div><div class="ttdoc">A template class for character strings.</div><div class="ttdef"><b>Definition</b> string.hpp:57</div></div>
-<div class="ttc" id="aclassz_1_1core_1_1string_html_a19ac810f3cdd61cbcf4bd1e2e7a31eb8"><div class="ttname"><a href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string::size</a></div><div class="ttdeci">size_t size() const noexcept override</div><div class="ttdoc">Get the size of the string in memory.</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1string_html"><div class="ttname"><a href="classz_1_1core_1_1string.html">z::core::string</a></div><div class="ttdoc">A template class for character strings.</div><div class="ttdef"><b>Definition</b> string.hpp:56</div></div>
+<div class="ttc" id="aclassz_1_1core_1_1string_html_a961659a5ec0b38a0c48ff2ed6f0c2f56"><div class="ttname"><a href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">z::core::string::size</a></div><div class="ttdeci">size_t size() const noexcept</div><div class="ttdoc">Get the size of the string in memory.</div></div>
 </div><!-- fragment --><p> Strings also have a <a href="https://zacharywesterman.github.io/libzed/classz_1_1core_1_1string.html">full suite of operations</a> that can be done on them, and can be cast to and from many types, including std::complex and floats in scientific notation.</p>
 <hr  />
 <p>When dealing with data that may have an unknown type at compile-time, a <a href="https://zacharywesterman.github.io/libzed/classz_1_1util_1_1generic.html">generic datatype</a> may come in handy. </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;z/util/generic.hpp&gt;</span></div>

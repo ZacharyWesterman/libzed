@@ -9,7 +9,8 @@ var annotated_dup =
           [ "equalExists", "structz_1_1core_1_1types_1_1equalExists.html", null ]
         ] ],
         [ "array", "classz_1_1core_1_1array.html", "classz_1_1core_1_1array" ],
-        [ "arrayLike", "classz_1_1core_1_1arrayLike.html", "classz_1_1core_1_1arrayLike" ],
+        [ "arrayLike", "classz_1_1core_1_1arrayLike.html", null ],
+        [ "countable", "classz_1_1core_1_1countable.html", null ],
         [ "generatorIter", "classz_1_1core_1_1generatorIter.html", "classz_1_1core_1_1generatorIter" ],
         [ "generator", "classz_1_1core_1_1generator.html", "classz_1_1core_1_1generator" ],
         [ "hash32gen", "structz_1_1core_1_1hash32gen.html", null ],

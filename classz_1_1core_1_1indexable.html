@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libzed: z::core::indexable&lt; T &gt; Interface Template Reference</title>
+<title>libzed: z::core::indexable&lt; T, ELEM_T &gt; Interface Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -96,7 +96,7 @@ $(function(){initNavTree('classz_1_1core_1_1indexable.html','','classz_1_1core_1
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">z::core::indexable&lt; T &gt; Interface Template Reference<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+  <div class="headertitle"><div class="title">z::core::indexable&lt; T, ELEM_T &gt; Interface Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -105,49 +105,48 @@ $(function(){initNavTree('classz_1_1core_1_1indexable.html','','classz_1_1core_1
 
 <p><code>#include &lt;<a class="el" href="indexable_8hpp_source.html">indexable.hpp</a>&gt;</code></p>
 <div class="dynheader">
-Inheritance diagram for z::core::indexable&lt; T &gt;:</div>
+Inheritance diagram for z::core::indexable&lt; T, ELEM_T &gt;:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classz_1_1core_1_1indexable.png" usemap="#z_3A_3Acore_3A_3Aindexable_3C_20T_20_3E_map" alt=""/>
-  <map id="z_3A_3Acore_3A_3Aindexable_3C_20T_20_3E_map" name="z_3A_3Acore_3A_3Aindexable_3C_20T_20_3E_map">
-<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; const T &amp;, T * &gt;" shape="rect" coords="0,56,325,80"/>
-<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; const T &amp;, ringIterator&lt; T, LEN &gt; &gt;" shape="rect" coords="335,56,660,80"/>
-<area href="classz_1_1core_1_1arrayLike.html" title="An interface for all objects that can be both iterated over and directly indexed." alt="z::core::arrayLike&lt; T, ITER &gt;" shape="rect" coords="670,56,995,80"/>
-<area href="classz_1_1core_1_1array.html" title="A wrapper for std::vector." alt="z::core::array&lt; T &gt;" shape="rect" coords="0,112,325,136"/>
-<area href="classz_1_1core_1_1ringBuffer.html" title="A ring buffer of fixed size. Appending can be done indefinitely, as the index will just loop back aro..." alt="z::core::ringBuffer&lt; T, LEN &gt;" shape="rect" coords="335,112,660,136"/>
-<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; generic &gt;" shape="rect" coords="1005,112,1330,136"/>
-<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; zstring * &gt;" shape="rect" coords="1005,168,1330,192"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf8 &gt;" shape="rect" coords="1005,224,1330,248"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::ascii &gt;" shape="rect" coords="1005,280,1330,304"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf16 &gt;" shape="rect" coords="1005,336,1330,360"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf32 &gt;" shape="rect" coords="1005,392,1330,416"/>
+  <img src="classz_1_1core_1_1indexable.png" usemap="#z_3A_3Acore_3A_3Aindexable_3C_20T_2C_20ELEM_5FT_20_3E_map" alt=""/>
+  <map id="z_3A_3Acore_3A_3Aindexable_3C_20T_2C_20ELEM_5FT_20_3E_map" name="z_3A_3Acore_3A_3Aindexable_3C_20T_2C_20ELEM_5FT_20_3E_map">
+<area href="classz_1_1core_1_1arrayLike.html" title="An interface for all objects that can be both iterated over and directly indexed." alt="z::core::arrayLike&lt; T, ELEM_T, ITER_T &gt;" shape="rect" coords="642,56,889,80"/>
+<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; generic &gt;" shape="rect" coords="0,112,247,136"/>
+<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; zstring * &gt;" shape="rect" coords="257,112,504,136"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf8 &gt;" shape="rect" coords="514,112,761,136"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::ascii &gt;" shape="rect" coords="771,112,1018,136"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf16 &gt;" shape="rect" coords="1028,112,1275,136"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf32 &gt;" shape="rect" coords="1285,112,1532,136"/>
+<area href="classz_1_1core_1_1sortedArray.html" alt="z::core::sortedArray&lt; zstring * &gt;" shape="rect" coords="257,168,504,192"/>
+<area href="classz_1_1core_1_1sortedRefArray.html" alt="z::core::sortedRefArray&lt; zstring * &gt;" shape="rect" coords="257,224,504,248"/>
+<area href="classz_1_1util_1_1dictionary.html" title="A class for performing searches on a dictionary of words." alt="z::util::dictionary" shape="rect" coords="257,280,504,304"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a64c0a7369dd895c00f79538ec85eb859" id="r_a64c0a7369dd895c00f79538ec85eb859"><td class="memItemLeft" align="right" valign="top">virtual T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64c0a7369dd895c00f79538ec85eb859">at</a> (int index) const =0</td></tr>
-<tr class="memdesc:a64c0a7369dd895c00f79538ec85eb859"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
-<tr class="memitem:a2e791ea6904cbd35b79e4ad87cff4a3a" id="r_a2e791ea6904cbd35b79e4ad87cff4a3a"><td class="memItemLeft" align="right" valign="top">virtual T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e791ea6904cbd35b79e4ad87cff4a3a">operator[]</a> (int index) const</td></tr>
-<tr class="memdesc:a2e791ea6904cbd35b79e4ad87cff4a3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="memitem:acc02705e35c878d28311b2bd4643f4f1" id="r_acc02705e35c878d28311b2bd4643f4f1"><td class="memItemLeft" align="right" valign="top">const ELEM_T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc02705e35c878d28311b2bd4643f4f1">at</a> (int index) const</td></tr>
+<tr class="memdesc:acc02705e35c878d28311b2bd4643f4f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="memitem:abc2cc6c91b2dd1a81b6544005e8a0713" id="r_abc2cc6c91b2dd1a81b6544005e8a0713"><td class="memItemLeft" align="right" valign="top">ELEM_T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc2cc6c91b2dd1a81b6544005e8a0713">operator[]</a> (int index)</td></tr>
+<tr class="memdesc:abc2cc6c91b2dd1a81b6544005e8a0713"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
-interface z::core::indexable&lt; T &gt;</div><p>A base interface for all objects whose elements can be directly indexed. </p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T, typename ELEM_T&gt;<br />
+interface z::core::indexable&lt; T, ELEM_T &gt;</div><p>A base interface for all objects whose elements can be directly indexed. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a64c0a7369dd895c00f79538ec85eb859" name="a64c0a7369dd895c00f79538ec85eb859"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64c0a7369dd895c00f79538ec85eb859">&#9670;&#160;</a></span>at()</h2>
+<a id="acc02705e35c878d28311b2bd4643f4f1" name="acc02705e35c878d28311b2bd4643f4f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc02705e35c878d28311b2bd4643f4f1">&#9670;&#160;</a></span>at()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T&gt; </div>
+template&lt;typename T, typename ELEM_T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual T <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable</a>&lt; T &gt;::at </td>
+          <td class="memname">const ELEM_T <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable</a>&lt; T, ELEM_T &gt;::at </td>
           <td>(</td>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
           <td> const</td>
@@ -155,7 +154,7 @@ template&lt;typename T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -168,33 +167,33 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The object at the given index. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>operator[](int) </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#abc2cc6c91b2dd1a81b6544005e8a0713" title="Function to get the object at the given index.">operator[](int)</a> </dd></dl>
 
-<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#ade8f090b10cd949235cebabb58f5c045">z::core::array&lt; T &gt;</a>, <a class="el" href="classz_1_1core_1_1array.html#ade8f090b10cd949235cebabb58f5c045">z::core::array&lt; generic &gt;</a>, <a class="el" href="classz_1_1core_1_1ringBuffer.html#a256d291c1c148662a6f6c988a33a8e8b">z::core::ringBuffer&lt; T, LEN &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a4c6dcadcd303920268c85374e69d6787">z::core::string&lt; E &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a4c6dcadcd303920268c85374e69d6787">z::core::string&lt; z::ascii &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a4c6dcadcd303920268c85374e69d6787">z::core::string&lt; z::utf16 &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a4c6dcadcd303920268c85374e69d6787">z::core::string&lt; z::utf32 &gt;</a>, and <a class="el" href="classz_1_1core_1_1string.html#a4c6dcadcd303920268c85374e69d6787">z::core::string&lt; z::utf8 &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#a119ae44dfe2702e030e7f02e2c7a6dad">z::core::array&lt; generic &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a037e988d7f9349740b59d0d74ff22aeb">z::core::string&lt; z::ascii &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a037e988d7f9349740b59d0d74ff22aeb">z::core::string&lt; z::utf16 &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a037e988d7f9349740b59d0d74ff22aeb">z::core::string&lt; z::utf32 &gt;</a>, and <a class="el" href="classz_1_1core_1_1string.html#a037e988d7f9349740b59d0d74ff22aeb">z::core::string&lt; z::utf8 &gt;</a>.</p>
 
 </div>
 </div>
-<a id="a2e791ea6904cbd35b79e4ad87cff4a3a" name="a2e791ea6904cbd35b79e4ad87cff4a3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2e791ea6904cbd35b79e4ad87cff4a3a">&#9670;&#160;</a></span>operator[]()</h2>
+<a id="abc2cc6c91b2dd1a81b6544005e8a0713" name="abc2cc6c91b2dd1a81b6544005e8a0713"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc2cc6c91b2dd1a81b6544005e8a0713">&#9670;&#160;</a></span>operator[]()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T&gt; </div>
+template&lt;typename T, typename ELEM_T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual T <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable</a>&lt; T &gt;::operator[] </td>
+          <td class="memname">ELEM_T <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable</a>&lt; T, ELEM_T &gt;::operator[] </td>
           <td>(</td>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
-          <td> const</td>
+          <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -210,7 +209,7 @@ template&lt;typename T&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>The object at the given index. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>at(int) </dd></dl>
 
-<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#a53898d4cdcd8deca56222d91fbac56ea">z::core::array&lt; T &gt;</a>, <a class="el" href="classz_1_1core_1_1array.html#a53898d4cdcd8deca56222d91fbac56ea">z::core::array&lt; generic &gt;</a>, and <a class="el" href="classz_1_1core_1_1array.html#a53898d4cdcd8deca56222d91fbac56ea">z::core::array&lt; zstring * &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#a8060cf44a0f5225717563bc15c711f3c">z::core::array&lt; generic &gt;</a>.</p>
 
 </div>
 </div>

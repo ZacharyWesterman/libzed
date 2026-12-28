@@ -2,7 +2,7 @@ var classz_1_1core_1_1generator =
 [
     [ "countedState", "structz_1_1core_1_1generator_1_1countedState.html", "structz_1_1core_1_1generator_1_1countedState" ],
     [ "generator", "classz_1_1core_1_1generator.html#a2f3a8e8bf60179f7ffc94b16ba5e367a", null ],
-    [ "begin", "classz_1_1core_1_1generator.html#ac87da2070de352b4daed8e2d03ee75db", null ],
+    [ "begin", "classz_1_1core_1_1generator.html#a48b5b52e8ae19f49fd84f35d3d187e97", null ],
     [ "chain", "classz_1_1core_1_1generator.html#a6c1b36fc37f0f5313a05a723fcd7d1b8", null ],
     [ "chain", "classz_1_1core_1_1generator.html#a268c2b7054c7d5612e872a91816e8bf2", null ],
     [ "chunk", "classz_1_1core_1_1generator.html#a1ed08d1e5efb53ee56d0c6a11cefd6cd", null ],
@@ -10,7 +10,7 @@ var classz_1_1core_1_1generator =
     [ "consume", "classz_1_1core_1_1generator.html#a8de49515c34b28f026e1a2f631263ed3", null ],
     [ "count", "classz_1_1core_1_1generator.html#a6f4a3757e660f83967637fc404d00257", null ],
     [ "diff", "classz_1_1core_1_1generator.html#a336234278a2ae684af1d98f7add0e806", null ],
-    [ "end", "classz_1_1core_1_1generator.html#ab12096aae4067dea270547cd343c1671", null ],
+    [ "end", "classz_1_1core_1_1generator.html#ac92cba26fc516ebf6523584e0ca23e43", null ],
     [ "enumerate", "classz_1_1core_1_1generator.html#aeb2c3c3969709b1846e3d80ea68d4682", null ],
     [ "filter", "classz_1_1core_1_1generator.html#a5c0b97814672f2232763f5975820dee1", null ],
     [ "flatten", "classz_1_1core_1_1generator.html#ab145f434041830c7422fb9c4e7bd41cc", null ],

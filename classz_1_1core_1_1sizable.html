@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>libzed: z::core::sizable Interface Reference</title>
+<title>libzed: z::core::sizable&lt; T &gt; Interface Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -96,7 +96,7 @@ $(function(){initNavTree('classz_1_1core_1_1sizable.html','','classz_1_1core_1_1
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">z::core::sizable Interface Reference<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+  <div class="headertitle"><div class="title">z::core::sizable&lt; T &gt; Interface Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -105,43 +105,41 @@ $(function(){initNavTree('classz_1_1core_1_1sizable.html','','classz_1_1core_1_1
 
 <p><code>#include &lt;<a class="el" href="sizable_8hpp_source.html">sizable.hpp</a>&gt;</code></p>
 <div class="dynheader">
-Inheritance diagram for z::core::sizable:</div>
+Inheritance diagram for z::core::sizable&lt; T &gt;:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classz_1_1core_1_1sizable.png" usemap="#z_3A_3Acore_3A_3Asizable_map" alt=""/>
-  <map id="z_3A_3Acore_3A_3Asizable_map" name="z_3A_3Acore_3A_3Asizable_map">
-<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; generic &gt;" shape="rect" coords="187,56,364,80"/>
-<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; zstring * &gt;" shape="rect" coords="187,112,364,136"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf8 &gt;" shape="rect" coords="187,168,364,192"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::ascii &gt;" shape="rect" coords="187,224,364,248"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf16 &gt;" shape="rect" coords="187,280,364,304"/>
-<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf32 &gt;" shape="rect" coords="187,336,364,360"/>
-<area href="classz_1_1core_1_1array.html" title="A wrapper for std::vector." alt="z::core::array&lt; T &gt;" shape="rect" coords="187,392,364,416"/>
-<area href="classz_1_1core_1_1ringBuffer.html" title="A ring buffer of fixed size. Appending can be done indefinitely, as the index will just loop back aro..." alt="z::core::ringBuffer&lt; T, LEN &gt;" shape="rect" coords="187,448,364,472"/>
-<area href="classz_1_1core_1_1string.html" title="A template class for character strings." alt="z::core::string&lt; E &gt;" shape="rect" coords="187,504,364,528"/>
-<area href="classz_1_1file_1_1info.html" title="A class to allow a platform-independent way to get information on a file." alt="z::file::info" shape="rect" coords="187,560,364,584"/>
+  <img src="classz_1_1core_1_1sizable.png" usemap="#z_3A_3Acore_3A_3Asizable_3C_20T_20_3E_map" alt=""/>
+  <map id="z_3A_3Acore_3A_3Asizable_3C_20T_20_3E_map" name="z_3A_3Acore_3A_3Asizable_3C_20T_20_3E_map">
+<area href="classz_1_1core_1_1array.html" alt="z::core::array&lt; generic &gt;" shape="rect" coords="0,56,154,80"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf8 &gt;" shape="rect" coords="164,56,318,80"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::ascii &gt;" shape="rect" coords="328,56,482,80"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf16 &gt;" shape="rect" coords="492,56,646,80"/>
+<area href="classz_1_1core_1_1string.html" alt="z::core::string&lt; z::utf32 &gt;" shape="rect" coords="656,56,810,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad97c4d0fa6e63e9934c0a76e816ec7d7" id="r_ad97c4d0fa6e63e9934c0a76e816ec7d7"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad97c4d0fa6e63e9934c0a76e816ec7d7">size</a> () const noexcept=0</td></tr>
-<tr class="memdesc:ad97c4d0fa6e63e9934c0a76e816ec7d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
+<tr class="memitem:a236232f302bfea62492b1cd23a71cd1f" id="r_a236232f302bfea62492b1cd23a71cd1f"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a236232f302bfea62492b1cd23a71cd1f">size</a> () const noexcept</td></tr>
+<tr class="memdesc:a236232f302bfea62492b1cd23a71cd1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>An interface for getting an object's size. </p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
+interface z::core::sizable&lt; T &gt;</div><p>An interface for getting an object's size. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ad97c4d0fa6e63e9934c0a76e816ec7d7" name="ad97c4d0fa6e63e9934c0a76e816ec7d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad97c4d0fa6e63e9934c0a76e816ec7d7">&#9670;&#160;</a></span>size()</h2>
+<a id="a236232f302bfea62492b1cd23a71cd1f" name="a236232f302bfea62492b1cd23a71cd1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a236232f302bfea62492b1cd23a71cd1f">&#9670;&#160;</a></span>size()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual size_t z::core::sizable::size </td>
+          <td class="memname">size_t <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable</a>&lt; T &gt;::size </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -149,7 +147,7 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -157,7 +155,7 @@ Public Member Functions</h2></td></tr>
 <p>Get the size of the object in memory. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this object currently consumes. </dd></dl>
 
-<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#a5c28cb77f36ef85f4902c0f0ed5643c2">z::core::array&lt; T &gt;</a>, <a class="el" href="classz_1_1core_1_1array.html#a5c28cb77f36ef85f4902c0f0ed5643c2">z::core::array&lt; generic &gt;</a>, <a class="el" href="classz_1_1core_1_1array.html#a5c28cb77f36ef85f4902c0f0ed5643c2">z::core::array&lt; zstring * &gt;</a>, <a class="el" href="classz_1_1core_1_1ringBuffer.html#aef6d3c64c46ed4a10ee94644626d4baf">z::core::ringBuffer&lt; T, LEN &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string&lt; E &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string&lt; z::ascii &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string&lt; z::utf16 &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string&lt; z::utf32 &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">z::core::string&lt; z::utf8 &gt;</a>, and <a class="el" href="classz_1_1file_1_1info.html#a96dceb2f5673bbeab03165808bbaa1bb">z::file::info</a>.</p>
+<p>Implemented in <a class="el" href="classz_1_1core_1_1array.html#a393699d21808e0b38a3d106cb6c65274">z::core::array&lt; generic &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">z::core::string&lt; z::ascii &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">z::core::string&lt; z::utf16 &gt;</a>, <a class="el" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">z::core::string&lt; z::utf32 &gt;</a>, and <a class="el" href="classz_1_1core_1_1string.html#a961659a5ec0b38a0c48ff2ed6f0c2f56">z::core::string&lt; z::utf8 &gt;</a>.</p>
 
 </div>
 </div>

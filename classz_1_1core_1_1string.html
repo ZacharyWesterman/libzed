@@ -30,7 +30,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.29</span>
+   <div id="projectname">libzed<span id="projectnumber">&#160;1.13.32</span>
    </div>
    <div id="projectbrief">A general-purpose library for quick and simple data manipulation.</div>
   </td>
@@ -110,10 +110,11 @@ Inheritance diagram for z::core::string&lt; E &gt;:</div>
  <div class="center">
   <img src="classz_1_1core_1_1string.png" usemap="#z_3A_3Acore_3A_3Astring_3C_20E_20_3E_map" alt=""/>
   <map id="z_3A_3Acore_3A_3Astring_3C_20E_20_3E_map" name="z_3A_3Acore_3A_3Astring_3C_20E_20_3E_map">
-<area href="classz_1_1core_1_1sizable.html" title="An interface for getting an object&#39;s size." alt="z::core::sizable" shape="rect" coords="0,56,303,80"/>
-<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; uint32_t, stringIterator&lt; utf8 &gt; &gt;" shape="rect" coords="313,56,616,80"/>
-<area href="classz_1_1core_1_1indexable.html" alt="z::core::indexable&lt; uint32_t &gt;" shape="rect" coords="156,0,459,24"/>
-<area href="classz_1_1core_1_1iterable.html" alt="z::core::iterable&lt; stringIterator&lt; utf8 &gt; &gt;" shape="rect" coords="469,0,772,24"/>
+<area href="classz_1_1core_1_1sizable.html" alt="z::core::sizable&lt; string&lt; utf8 &gt; &gt;" shape="rect" coords="0,56,388,80"/>
+<area href="classz_1_1core_1_1arrayLike.html" alt="z::core::arrayLike&lt; string&lt; utf8 &gt;, uint32_t, stringIterator&lt; utf8 &gt; &gt;" shape="rect" coords="398,56,786,80"/>
+<area href="classz_1_1core_1_1countable.html" alt="z::core::countable&lt; string&lt; utf8 &gt; &gt;" shape="rect" coords="0,0,388,24"/>
+<area href="classz_1_1core_1_1indexable.html" alt="z::core::indexable&lt; string&lt; utf8 &gt;, uint32_t &gt;" shape="rect" coords="398,0,786,24"/>
+<area href="classz_1_1core_1_1iterable.html" alt="z::core::iterable&lt; string&lt; utf8 &gt;, stringIterator&lt; utf8 &gt; &gt;" shape="rect" coords="796,0,1184,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -167,12 +168,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a63330bb4cd06265520bd062cffba446b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
 <tr class="memitem:ac428c7c81a4b4b76cfa8b68eafa00076" id="r_ac428c7c81a4b4b76cfa8b68eafa00076"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac428c7c81a4b4b76cfa8b68eafa00076">increase</a> (int charCount) noexcept</td></tr>
 <tr class="memdesc:ac428c7c81a4b4b76cfa8b68eafa00076"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increase the space allocated for this string.  <br /></td></tr>
-<tr class="memitem:a4c6dcadcd303920268c85374e69d6787" id="r_a4c6dcadcd303920268c85374e69d6787"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c6dcadcd303920268c85374e69d6787">at</a> (int index) const noexcept override</td></tr>
-<tr class="memdesc:a4c6dcadcd303920268c85374e69d6787"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character at the given index.  <br /></td></tr>
-<tr class="memitem:a19ac810f3cdd61cbcf4bd1e2e7a31eb8" id="r_a19ac810f3cdd61cbcf4bd1e2e7a31eb8"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">size</a> () const noexcept override</td></tr>
-<tr class="memdesc:a19ac810f3cdd61cbcf4bd1e2e7a31eb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the string in memory.  <br /></td></tr>
-<tr class="memitem:a2ee096fbead55283d629f20b8cf648a9" id="r_a2ee096fbead55283d629f20b8cf648a9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ee096fbead55283d629f20b8cf648a9">length</a> () const noexcept override</td></tr>
-<tr class="memdesc:a2ee096fbead55283d629f20b8cf648a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character count of the string.  <br /></td></tr>
+<tr class="memitem:a037e988d7f9349740b59d0d74ff22aeb" id="r_a037e988d7f9349740b59d0d74ff22aeb"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a037e988d7f9349740b59d0d74ff22aeb">at</a> (int index) const noexcept</td></tr>
+<tr class="memdesc:a037e988d7f9349740b59d0d74ff22aeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character at the given index.  <br /></td></tr>
+<tr class="memitem:aee85973dffb32fc45cfb1080f0e7ecd6" id="r_aee85973dffb32fc45cfb1080f0e7ecd6"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee85973dffb32fc45cfb1080f0e7ecd6">operator[]</a> (int index) const noexcept</td></tr>
+<tr class="memdesc:aee85973dffb32fc45cfb1080f0e7ecd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character at the given index.  <br /></td></tr>
+<tr class="memitem:a961659a5ec0b38a0c48ff2ed6f0c2f56" id="r_a961659a5ec0b38a0c48ff2ed6f0c2f56"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a961659a5ec0b38a0c48ff2ed6f0c2f56">size</a> () const noexcept</td></tr>
+<tr class="memdesc:a961659a5ec0b38a0c48ff2ed6f0c2f56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the string in memory.  <br /></td></tr>
+<tr class="memitem:a09c25e8c1e48ddb23e1d67327811f645" id="r_a09c25e8c1e48ddb23e1d67327811f645"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09c25e8c1e48ddb23e1d67327811f645">length</a> () const noexcept</td></tr>
+<tr class="memdesc:a09c25e8c1e48ddb23e1d67327811f645"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character count of the string.  <br /></td></tr>
 <tr class="memitem:adb98c8ecf3aa9a78a59d88cf2a94c7bc" id="r_adb98c8ecf3aa9a78a59d88cf2a94c7bc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb98c8ecf3aa9a78a59d88cf2a94c7bc">chars</a> () const noexcept</td></tr>
 <tr class="memdesc:adb98c8ecf3aa9a78a59d88cf2a94c7bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the individual character count of the string.  <br /></td></tr>
 <tr class="memitem:a5cc03bcfc11b629f98d62c8aba2d5d96" id="r_a5cc03bcfc11b629f98d62c8aba2d5d96"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cc03bcfc11b629f98d62c8aba2d5d96">cstring</a> () const noexcept</td></tr>
@@ -331,10 +334,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> () noexcept
 <tr class="memdesc:a688c43a5c734afd91175627f9ed52172"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write string data to a stream in that stream's encoding.  <br /></td></tr>
 <tr class="memitem:af2a16811f381346862dad279bdb8cd09" id="r_af2a16811f381346862dad279bdb8cd09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2a16811f381346862dad279bdb8cd09">writeln</a> (std::ostream &amp;stream) const noexcept</td></tr>
 <tr class="memdesc:af2a16811f381346862dad279bdb8cd09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write string data to a stream in its format, appending a newline.  <br /></td></tr>
-<tr class="memitem:a9e7221c8193852126febe812132eaa86" id="r_a9e7221c8193852126febe812132eaa86"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e7221c8193852126febe812132eaa86">begin</a> () const noexcept override</td></tr>
-<tr class="memdesc:a9e7221c8193852126febe812132eaa86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the beginning of the string.  <br /></td></tr>
-<tr class="memitem:a4f4aebe7cc1f04c303fa6c402212f675" id="r_a4f4aebe7cc1f04c303fa6c402212f675"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f4aebe7cc1f04c303fa6c402212f675">end</a> () const noexcept override</td></tr>
-<tr class="memdesc:a4f4aebe7cc1f04c303fa6c402212f675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the end of the string.  <br /></td></tr>
+<tr class="memitem:a2da872ea80acf61889853c55d7cbfac5" id="r_a2da872ea80acf61889853c55d7cbfac5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2da872ea80acf61889853c55d7cbfac5">begin</a> () const noexcept</td></tr>
+<tr class="memdesc:a2da872ea80acf61889853c55d7cbfac5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the beginning of the string.  <br /></td></tr>
+<tr class="memitem:a338d2717b85a892e40b33b913fb8c844" id="r_a338d2717b85a892e40b33b913fb8c844"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a338d2717b85a892e40b33b913fb8c844">end</a> () const noexcept</td></tr>
+<tr class="memdesc:a338d2717b85a892e40b33b913fb8c844"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the end of the string.  <br /></td></tr>
 <tr class="memitem:a41fa82aa6d4a71a8888b78667b7d9d62" id="r_a41fa82aa6d4a71a8888b78667b7d9d62"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E_TO, typename = typename std::enable_if&lt;E_TO != E&gt;::type&gt; </td></tr>
 <tr class="memitem:a41fa82aa6d4a71a8888b78667b7d9d62 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a73b71c3ef2cf068929580628839d2903">string</a>&lt; E_TO &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41fa82aa6d4a71a8888b78667b7d9d62">to</a> () const noexcept</td></tr>
 <tr class="memdesc:a41fa82aa6d4a71a8888b78667b7d9d62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this string to a specific encoding.  <br /></td></tr>
@@ -342,9 +345,19 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> () noexcept
 <tr class="memdesc:a20b02bcd4f40fc6252a022e5eb3cbb42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert to a std::string.  <br /></td></tr>
 <tr class="memitem:af961e6ffe4c5ea1182a7b02f64513da6" id="r_af961e6ffe4c5ea1182a7b02f64513da6"><td class="memItemLeft" align="right" valign="top">hash32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af961e6ffe4c5ea1182a7b02f64513da6">hash</a> () const noexcept</td></tr>
 <tr class="memdesc:af961e6ffe4c5ea1182a7b02f64513da6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the CRC32 hash of this string.  <br /></td></tr>
-<tr class="inherit_header pub_methods_classz_1_1core_1_1indexable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1indexable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable&lt; uint32_t &gt;</a></td></tr>
-<tr class="memitem:a2e791ea6904cbd35b79e4ad87cff4a3a inherit pub_methods_classz_1_1core_1_1indexable" id="r_a2e791ea6904cbd35b79e4ad87cff4a3a"><td class="memItemLeft" align="right" valign="top">virtual uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#a2e791ea6904cbd35b79e4ad87cff4a3a">operator[]</a> (int index) const</td></tr>
-<tr class="memdesc:a2e791ea6904cbd35b79e4ad87cff4a3a inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1sizable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1sizable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1sizable.html">z::core::sizable&lt; string&lt; utf8 &gt; &gt;</a></td></tr>
+<tr class="memitem:a236232f302bfea62492b1cd23a71cd1f inherit pub_methods_classz_1_1core_1_1sizable" id="r_a236232f302bfea62492b1cd23a71cd1f"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1sizable.html#a236232f302bfea62492b1cd23a71cd1f">size</a> () const noexcept</td></tr>
+<tr class="memdesc:a236232f302bfea62492b1cd23a71cd1f inherit pub_methods_classz_1_1core_1_1sizable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object in memory.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1indexable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1indexable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1indexable.html">z::core::indexable&lt; string&lt; utf8 &gt;, uint32_t &gt;</a></td></tr>
+<tr class="memitem:acc02705e35c878d28311b2bd4643f4f1 inherit pub_methods_classz_1_1core_1_1indexable" id="r_acc02705e35c878d28311b2bd4643f4f1"><td class="memItemLeft" align="right" valign="top">const uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#acc02705e35c878d28311b2bd4643f4f1">at</a> (int index) const</td></tr>
+<tr class="memdesc:acc02705e35c878d28311b2bd4643f4f1 inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="memitem:abc2cc6c91b2dd1a81b6544005e8a0713 inherit pub_methods_classz_1_1core_1_1indexable" id="r_abc2cc6c91b2dd1a81b6544005e8a0713"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1indexable.html#abc2cc6c91b2dd1a81b6544005e8a0713">operator[]</a> (int index)</td></tr>
+<tr class="memdesc:abc2cc6c91b2dd1a81b6544005e8a0713 inherit pub_methods_classz_1_1core_1_1indexable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to get the object at the given index.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classz_1_1core_1_1iterable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classz_1_1core_1_1iterable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classz_1_1core_1_1iterable.html">z::core::iterable&lt; string&lt; utf8 &gt;, stringIterator&lt; utf8 &gt; &gt;</a></td></tr>
+<tr class="memitem:a569af2e1054848d60248747b60d4a9b2 inherit pub_methods_classz_1_1core_1_1iterable" id="r_a569af2e1054848d60248747b60d4a9b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; utf8 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1iterable.html#a569af2e1054848d60248747b60d4a9b2">begin</a> () const noexcept</td></tr>
+<tr class="memdesc:a569af2e1054848d60248747b60d4a9b2 inherit pub_methods_classz_1_1core_1_1iterable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator for the first element in this object.  <br /></td></tr>
+<tr class="memitem:a21cca87a1343e078e3ba2a1bc17b9538 inherit pub_methods_classz_1_1core_1_1iterable" id="r_a21cca87a1343e078e3ba2a1bc17b9538"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classz_1_1core_1_1stringIterator.html">stringIterator</a>&lt; utf8 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classz_1_1core_1_1iterable.html#a21cca87a1343e078e3ba2a1bc17b9538">end</a> () const noexcept</td></tr>
+<tr class="memdesc:a21cca87a1343e078e3ba2a1bc17b9538 inherit pub_methods_classz_1_1core_1_1iterable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an iterator after the last element of this object.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -1150,8 +1163,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="a4c6dcadcd303920268c85374e69d6787" name="a4c6dcadcd303920268c85374e69d6787"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c6dcadcd303920268c85374e69d6787">&#9670;&#160;</a></span>at()</h2>
+<a id="a037e988d7f9349740b59d0d74ff22aeb" name="a037e988d7f9349740b59d0d74ff22aeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a037e988d7f9349740b59d0d74ff22aeb">&#9670;&#160;</a></span>at()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1170,7 +1183,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1184,14 +1197,12 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The character at the given index, in UTF32 format.</dd></dl>
 <p>If the index is greater than the character count, the null character is returned. For UTF-8 strings, if the chracter at the given index is part of a multibyte sequence, that sequence is converted to UTF32 and returned.</p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="classz_1_1core_1_1indexable.html#a2e791ea6904cbd35b79e4ad87cff4a3a">operator[]()</a> </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1indexable.html#a64c0a7369dd895c00f79538ec85eb859">z::core::indexable&lt; uint32_t &gt;</a>.</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#aee85973dffb32fc45cfb1080f0e7ecd6" title="Get the character at the given index.">operator[]()</a> </dd></dl>
 
 </div>
 </div>
-<a id="a9e7221c8193852126febe812132eaa86" name="a9e7221c8193852126febe812132eaa86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e7221c8193852126febe812132eaa86">&#9670;&#160;</a></span>begin()</h2>
+<a id="a2da872ea80acf61889853c55d7cbfac5" name="a2da872ea80acf61889853c55d7cbfac5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2da872ea80acf61889853c55d7cbfac5">&#9670;&#160;</a></span>begin()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1210,7 +1221,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1218,8 +1229,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <p>Get an iterator for the beginning of the string. </p>
 <p>This member function should not be used directly. It is meant for C++11's range-based for loop syntax.</p>
 <dl class="section return"><dt>Returns</dt><dd>An iterator on the first character in the string. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1iterable.html#a915ccd164445b40cb2097fe3a8d0d3a3">z::core::iterable&lt; stringIterator&lt; utf8 &gt; &gt;</a>.</p>
 
 </div>
 </div>
@@ -1318,7 +1327,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <p>Get the individual character count of the string. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number of characters in the string.</dd></dl>
 <p>For UTF-8 strings, multibyte sequences are counted as a single character.</p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a2ee096fbead55283d629f20b8cf648a9" title="Get the character count of the string.">length()</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a09c25e8c1e48ddb23e1d67327811f645" title="Get the character count of the string.">length()</a> </dd></dl>
 
 </div>
 </div>
@@ -1761,8 +1770,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="a4f4aebe7cc1f04c303fa6c402212f675" name="a4f4aebe7cc1f04c303fa6c402212f675"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4f4aebe7cc1f04c303fa6c402212f675">&#9670;&#160;</a></span>end()</h2>
+<a id="a338d2717b85a892e40b33b913fb8c844" name="a338d2717b85a892e40b33b913fb8c844"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a338d2717b85a892e40b33b913fb8c844">&#9670;&#160;</a></span>end()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1781,7 +1790,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1789,8 +1798,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <p>Get an iterator for the end of the string. </p>
 <p>This member function should not be used directly. It is meant for C++11's range-based for loop syntax.</p>
 <dl class="section return"><dt>Returns</dt><dd>An iterator after the last character in the string. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1iterable.html#aab9329d902ed1c89c1bd484b7535da2a">z::core::iterable&lt; stringIterator&lt; utf8 &gt; &gt;</a>.</p>
 
 </div>
 </div>
@@ -2697,8 +2704,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="a2ee096fbead55283d629f20b8cf648a9" name="a2ee096fbead55283d629f20b8cf648a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2ee096fbead55283d629f20b8cf648a9">&#9670;&#160;</a></span>length()</h2>
+<a id="a09c25e8c1e48ddb23e1d67327811f645" name="a09c25e8c1e48ddb23e1d67327811f645"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09c25e8c1e48ddb23e1d67327811f645">&#9670;&#160;</a></span>length()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2717,7 +2724,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2726,8 +2733,6 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 <dl class="section return"><dt>Returns</dt><dd>The number of characters in the string.</dd></dl>
 <p>For UTF-8 strings, multibyte sequences are counted as multiple characters.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#adb98c8ecf3aa9a78a59d88cf2a94c7bc" title="Get the individual character count of the string.">chars()</a> </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1arrayLike.html#a30c8a17bf72dfc917e57b2a7b0960cd5">z::core::arrayLike&lt; uint32_t, stringIterator&lt; utf8 &gt; &gt;</a>.</p>
 
 </div>
 </div>
@@ -2880,7 +2885,7 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 </div><div class="memdoc">
 
 <p>Check if this string contains at least one character. </p>
-<dl class="section return"><dt>Returns</dt><dd>True if <span class="tt"><a class="el" href="#a2ee096fbead55283d629f20b8cf648a9" title="Get the character count of the string.">length()</a> &gt; 0</span>, false otherwise. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>True if <span class="tt"><a class="el" href="#a09c25e8c1e48ddb23e1d67327811f645" title="Get the character count of the string.">length()</a> &gt; 0</span>, false otherwise. </dd></dl>
 
 </div>
 </div>
@@ -3336,6 +3341,44 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if this string does not come before the given string alphabetically. False otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="aee85973dffb32fc45cfb1080f0e7ecd6" name="aee85973dffb32fc45cfb1080f0e7ecd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee85973dffb32fc45cfb1080f0e7ecd6">&#9670;&#160;</a></span>operator[]()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb64c17">encoding</a> E = utf8&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t <a class="el" href="classz_1_1core_1_1string.html">z::core::string</a>&lt; E &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the character at the given index. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">index</td><td>The index of the character to get.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The character at the given index, in UTF32 format.</dd></dl>
+<p>If the index is greater than the character count, the null character is returned. For UTF-8 strings, if the chracter at the given index is part of a multibyte sequence, that sequence is converted to UTF32 and returned.</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a037e988d7f9349740b59d0d74ff22aeb" title="Get the character at the given index.">at()</a> </dd></dl>
 
 </div>
 </div>
@@ -3925,8 +3968,8 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
 
 </div>
 </div>
-<a id="a19ac810f3cdd61cbcf4bd1e2e7a31eb8" name="a19ac810f3cdd61cbcf4bd1e2e7a31eb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a19ac810f3cdd61cbcf4bd1e2e7a31eb8">&#9670;&#160;</a></span>size()</h2>
+<a id="a961659a5ec0b38a0c48ff2ed6f0c2f56" name="a961659a5ec0b38a0c48ff2ed6f0c2f56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a961659a5ec0b38a0c48ff2ed6f0c2f56">&#9670;&#160;</a></span>size()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3945,15 +3988,13 @@ template&lt;<a class="el" href="encoding_8hpp.html#abb9b3bdd67c870c617a43438ebb6
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get the size of the string in memory. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number of bytes in memory this string currently consumes. </dd></dl>
-
-<p>Implements <a class="el" href="classz_1_1core_1_1sizable.html#ad97c4d0fa6e63e9934c0a76e816ec7d7">z::core::sizable</a>.</p>
 
 </div>
 </div>
