@@ -10,14 +10,16 @@ namespace z::core {
  * @interface sizable
  * @brief An interface for getting an object's size.
  */
+template <typename T>
 class sizable {
 public:
 	/**
-	 * @brief Get the size of the object in memory
-	 *
+	 * @brief Get the size of the object in memory.
 	 * @return The number of bytes in memory this object currently consumes.
 	 */
-	virtual size_t size() const noexcept = 0;
+	size_t size() const noexcept {
+		return static_cast<const T *>(this)->size();
+	}
 };
 
 /**
@@ -29,7 +31,7 @@ public:
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
-inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value, size_t>::type size(const T &object) noexcept {
+inline typename std::enable_if<std::is_base_of<z::core::sizable<T>, T>::value, size_t>::type size(const T &object) noexcept {
 	return object.size();
 }
 
@@ -42,7 +44,7 @@ inline typename std::enable_if<std::is_base_of<z::core::sizable, T>::value, size
  * @return The number of bytes in memory this object currently consumes.
  */
 template <typename T>
-inline typename std::enable_if<!std::is_base_of<z::core::sizable, T>::value, size_t>::type size(const T &object) noexcept {
+inline typename std::enable_if<!std::is_base_of<z::core::sizable<T>, T>::value, size_t>::type size(const T &object) noexcept {
 	return sizeof(object);
 }
 

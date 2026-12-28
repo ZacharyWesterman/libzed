@@ -5,16 +5,16 @@
 
 using z::core::iterable;
 
-class test_iterable : public iterable<const int *> {
+class test_iterable : public iterable<test_iterable, const int *> {
 private:
 	int values[3] = {1, 2, 3};
 
 public:
-	const int *begin() const noexcept override {
+	const int *begin() const noexcept {
 		return values;
 	}
 
-	const int *end() const noexcept override {
+	const int *end() const noexcept {
 		return values + 3;
 	}
 };
@@ -24,6 +24,10 @@ TEST_CASE("Iterable interface tests", "[iterable]") {
 
 	REQUIRE(*test.begin() == 1);
 	REQUIRE(test.end() - test.begin() == 3);
+
+	z::core::iterable<test_iterable, const int *> *iter = (z::core::iterable<test_iterable, const int *> *)&test;
+
+	REQUIRE(test.begin() == iter->begin());
 
 	int sum = 0;
 	for (int value : test) {

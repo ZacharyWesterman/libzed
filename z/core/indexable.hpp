@@ -6,7 +6,7 @@ namespace core {
  * @interface indexable
  * @brief A base interface for all objects whose elements can be directly indexed.
  */
-template <typename T>
+template <typename T, typename ELEM_T>
 class indexable {
 public:
 	/**
@@ -15,7 +15,9 @@ public:
 	 * @return The object at the given index.
 	 * @see operator[](int)
 	 */
-	virtual T at(int index) const = 0;
+	const ELEM_T at(int index) const {
+		return ((const T *)this)->at(index);
+	}
 
 	/**
 	 * @brief Function to get the object at the given index.
@@ -27,8 +29,32 @@ public:
 	 * @return The object at the given index.
 	 * @see at(int)
 	 */
-	virtual T operator[](int index) const {
-		return at(index);
+	const ELEM_T operator[](int index) const {
+		return ((const T *)this)->at(index);
+	}
+
+	/**
+	 * @brief Function to get the object at the given index.
+	 * @param index the index of the desired object.
+	 * @return The object at the given index.
+	 * @see operator[](int)
+	 */
+	ELEM_T at(int index) {
+		return ((T *)this)->at(index);
+	}
+
+	/**
+	 * @brief Function to get the object at the given index.
+	 *
+	 * Identical behavior to at(int), but allows indexing
+	 * with square brackets.
+	 *
+	 * @param index the index of the desired object.
+	 * @return The object at the given index.
+	 * @see at(int)
+	 */
+	ELEM_T operator[](int index) {
+		return ((T *)this)->at(index);
 	}
 };
 } // namespace core

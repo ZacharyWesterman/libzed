@@ -1,4 +1,5 @@
 #pragma once
+///@file ringBuffer.hpp
 
 #include "arrayLike.hpp"
 #include "sizable.hpp"
@@ -53,7 +54,7 @@ public:
  * Appending can be done indefinitely, as the index will just loop back around to the beginning.
  */
 template <typename T, size_t LEN>
-class ringBuffer : public sizable, public arrayLike<const T &, ringIterator<T, LEN>> {
+class ringBuffer : public sizable<ringBuffer<T, LEN>>, public arrayLike<ringBuffer<T, LEN>, const T &, ringIterator<T, LEN>> {
 	T data[LEN]; // The data to store
 	size_t begin_index;
 	size_t count;
@@ -88,13 +89,17 @@ public:
 	 * @param iter An iterable to append to the buffer.
 	 */
 	template <typename ITER>
-	ringBuffer(const iterable<ITER> &iter) noexcept {
+	ringBuffer(const iterable<ringBuffer<T, LEN>, ITER> &iter) noexcept {
 		begin_index = 0;
 		count = 0;
 		push(iter);
 	}
 
-	size_t size() const noexcept override {
+	/**
+	 * @brief Get the size of the object in memory.
+	 * @return The number of bytes in memory this object currently consumes.
+	 */
+	size_t size() const noexcept {
 		return sizeof(T) * LEN;
 	}
 
@@ -105,7 +110,7 @@ public:
 	 *
 	 * @return The number of items in the buffer.
 	 */
-	int length() const noexcept override {
+	int length() const noexcept {
 		return count;
 	}
 
@@ -116,7 +121,7 @@ public:
 	 * @param index The index of the value we want.
 	 * @return The value at that index.
 	 */
-	const T &at(int index) const noexcept override {
+	const T &at(int index) const noexcept {
 		return data[(index - begin_index) % LEN];
 	}
 
@@ -163,7 +168,7 @@ public:
 	 * @param iter The iterable data.
 	 */
 	template <typename ITER>
-	void push(const iterable<ITER> &iter) {
+	void push(const iterable<ringBuffer<T, LEN>, ITER> &iter) {
 		for (const auto &item : iter) {
 			push(item);
 		}
@@ -196,11 +201,27 @@ public:
 		return count ? back() : value;
 	}
 
-	ringIterator<T, LEN> begin() const noexcept override {
+	/**
+	 * @brief Get an iterator for the first element in this object.
+	 *
+	 * This member function should not be used directly.
+	 * It is meant for C++11's range-based for loop syntax.
+	 *
+	 * @return An iterator on the first element.
+	 */
+	ringIterator<T, LEN> begin() const noexcept {
 		return ringIterator<T, LEN>(data, begin_index);
 	}
 
-	ringIterator<T, LEN> end() const noexcept override {
+	/**
+	 * @brief Get an iterator after the last element of this object.
+	 *
+	 * This member function should not be used directly.
+	 * It is meant for C++11's range-based for loop syntax.
+	 *
+	 * @return An iterator after the last element.
+	 */
+	ringIterator<T, LEN> end() const noexcept {
 		return ringIterator<T, LEN>(data, begin_index + count);
 	}
 

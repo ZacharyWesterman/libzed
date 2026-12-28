@@ -1,12 +1,13 @@
 #pragma once
+///@file iterable.hpp
 
-namespace z {
-namespace core {
+namespace z::core {
+
 /**
  * @interface iterable
  * @brief A base interface for all objects that can be iterated over.
  */
-template <typename ITER>
+template <typename T, typename ITER_T>
 class iterable {
 public:
 	/**
@@ -17,7 +18,9 @@ public:
 	 *
 	 * @return An iterator on the first element.
 	 */
-	virtual ITER begin() const noexcept = 0;
+	ITER_T begin() const noexcept {
+		return static_cast<const T *>(this)->begin();
+	}
 
 	/**
 	 * @brief Get an iterator after the last element of this object.
@@ -27,7 +30,9 @@ public:
 	 *
 	 * @return An iterator after the last element.
 	 */
-	virtual ITER end() const noexcept = 0;
+	ITER_T end() const noexcept {
+		return static_cast<const T *>(this)->end();
+	}
 };
-} // namespace core
-} // namespace z
+
+} // namespace z::core
