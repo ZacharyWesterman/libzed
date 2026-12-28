@@ -27,7 +27,7 @@ TEST_CASE("Generator reduce", "[generator]") {
 }
 
 TEST_CASE("Generator map", "[generator]") {
-	auto numbers = range(1, 11).map<int>([](auto i) { return i * 2; });
+	auto numbers = range(1, 11).map<long>([](auto i) { return i * 2; });
 	auto numbers_array = numbers.collect();
 	REQUIRE(numbers_array.length() == 10);
 	REQUIRE(numbers_array[0] == 2);
@@ -146,18 +146,33 @@ TEST_CASE("Generator from std::map", "[generator]") {
 }
 
 TEST_CASE("Generator next", "[generator]") {
-	auto gen = range(1, 4);
-	auto y1 = gen.next();
-	REQUIRE(y1.has_value());
-	REQUIRE(y1.value() == 1);
-	auto y2 = gen.next();
-	REQUIRE(y2.has_value());
-	REQUIRE(y2.value() == 2);
-	auto y3 = gen.next();
-	REQUIRE(y3.has_value());
-	REQUIRE(y3.value() == 3);
-	auto y4 = gen.next();
-	REQUIRE(!y4.has_value());
+#define NEXTTEST2(GENERATOR, VAL1, VAL2) \
+	{ \
+		auto gen = GENERATOR; \
+		auto y1 = gen.next(); \
+		REQUIRE(y1.has_value()); \
+		REQUIRE(y1.value() == VAL1); \
+		auto y2 = gen.next(); \
+		REQUIRE(y2.has_value()); \
+		REQUIRE(y2.value() == VAL2); \
+		REQUIRE(!gen.next().has_value()); \
+	}
+
+	// Test the various instances of generators.
+
+	NEXTTEST2(range(1, 3), 1, 2);
+	{
+		auto gen = generatorFrom(std::map<int, std::string>{{4, "four"}});
+		auto y1 = gen.next();
+		REQUIRE(y1.has_value());
+		REQUIRE(y1.value().first == 4);
+		REQUIRE(y1.value().second == "four");
+		REQUIRE(!gen.next().has_value());
+	}
+	NEXTTEST2(generatorFrom({1, 2}), 1, 2);
+	NEXTTEST2(generatorFrom({"one", "two"}), "one", "two");
+	NEXTTEST2(generatorFrom(array<int>{1, 2}), 1, 2);
+	NEXTTEST2(range(1, 3).map<std::string>([](auto i) { return std::to_string(i); }), "1", "2");
 }
 
 TEST_CASE("Generator collect", "[generator]") {

@@ -760,11 +760,17 @@ generator<dereference<T>, const_iterator_value<T>> generatorFrom(const T &list) 
  * @return A generator that will yield the items from the iterable.
  */
 template <typename T>
-generator<dereference<T>, std::pair<T, iterator_value<T>>> generatorFrom(const T &&list) {
-	return generator<dereference<T>, std::pair<T, iterator_value<T>>>({list, list.begin()}, [](std::pair<T, iterator_value<T>> &state) -> std::optional<dereference<T>> {
-		if (state.second != state.first.end()) {
-			auto ret = *state.second;
-			++state.second; // Move to the next item
+generator<dereference<T>, std::pair<T, std::optional<iterator_value<T>>>> generatorFrom(const T &&list) {
+	return generator<dereference<T>, std::pair<T, std::optional<iterator_value<T>>>>({list, {}}, [](std::pair<T, std::optional<iterator_value<T>>> &state) -> std::optional<dereference<T>> {
+		if (!state.second) {
+			state.second = state.first.begin();
+		}
+
+		auto &iter = state.second.value();
+
+		if (iter != state.first.end()) {
+			auto ret = *iter;
+			++iter; // Move to the next item
 			return ret;
 		}
 
@@ -817,11 +823,17 @@ generator<std::pair<K, V>, typename std::map<K, V>::const_iterator> generatorFro
  * @return A generator that will yield pairs of key-value from the map.
  */
 template <typename K, typename V>
-generator<std::pair<K, V>, std::pair<typename std::map<K, V>::const_iterator, std::map<K, V>>> generatorFrom(std::map<K, V> &&map) {
-	return generator<std::pair<K, V>, std::pair<typename std::map<K, V>::const_iterator, std::map<K, V>>>({map.begin(), map}, [](auto &state) -> std::optional<std::pair<K, V>> {
-		if (state.first != state.second.end()) {
-			auto ret = *state.first;
-			++state.first; // Move to the next item
+generator<std::pair<K, V>, std::pair<std::map<K, V>, std::optional<typename std::map<K, V>::const_iterator>>> generatorFrom(std::map<K, V> &&map) {
+	return generator<std::pair<K, V>, std::pair<std::map<K, V>, std::optional<typename std::map<K, V>::const_iterator>>>({map, {}}, [](auto &state) -> std::optional<std::pair<K, V>> {
+		if (!state.second) {
+			state.second = state.first.begin();
+		}
+
+		auto &iter = state.second.value();
+
+		if (iter != state.first.end()) {
+			auto ret = *iter;
+			++iter; // Move to the next item
 			return ret;
 		}
 
