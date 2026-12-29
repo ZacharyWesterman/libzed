@@ -1012,64 +1012,6 @@ string<utf8> string<utf8>::operator+(const string<utf8> &other) const noexcept {
 }
 
 template <>
-string<utf8> string<utf8>::read(std::istream &stream, uint32_t delim) noexcept {
-	string<utf8> result;
-
-	if (stream.fail() || stream.eof()) {
-		return result;
-	}
-
-	uint32_t last = stream.get();
-
-	while (!stream.eof() && stream.good() && !(delim ? (last == delim) : isWhiteSpace(last))) {
-		result += last;
-		last = stream.get();
-	}
-
-	return result;
-}
-
-template <>
-string<utf8> string<utf8>::readln(std::istream &stream) noexcept {
-	string<utf8> result;
-
-	if (stream.fail() || stream.eof()) {
-		return result;
-	}
-
-	uint32_t last = stream.get();
-
-	while (!stream.eof() && stream.good()) {
-		if ((last == '\n') || (last == '\r')) {
-			break;
-		}
-
-		result += last;
-		last = stream.get();
-	}
-
-	return result;
-}
-
-template <>
-string<utf8> string<utf8>::readall(std::istream &stream) noexcept {
-	string<utf8> result;
-
-	if (stream.fail() || stream.eof()) {
-		return result;
-	}
-
-	uint32_t last = stream.get();
-
-	while (!stream.eof() && stream.good()) {
-		result += last;
-		last = stream.get();
-	}
-
-	return result;
-}
-
-template <>
 bool string<utf8>::operator==(const string<utf8> &other) const noexcept {
 	if (character_ct != other.character_ct) {
 		return false;

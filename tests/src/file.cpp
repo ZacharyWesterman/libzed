@@ -157,3 +157,8 @@ TEST_CASE("Remove a file", "[file]") {
 	REQUIRE(z::file::remove(newFilename) == true);
 	REQUIRE(z::file::exists(newFilename) == false);
 }
+
+TEST_CASE("Correctly read unicode characters", "[file]") {
+	const zpath filename = z::file::execdir() + "/../data/unicode.txt";
+	REQUIRE(z::file::read(filename) == "-40°F"_zs);
+}

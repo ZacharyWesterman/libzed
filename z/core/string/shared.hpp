@@ -4,8 +4,8 @@
 #error "If you're seeing this, you're probably including z/core/string/shared.hpp directly, which you shouldn't do!"
 #endif
 
-namespace z {
-namespace core {
+namespace z::core {
+
 template <>
 string<ENCODING> string<ENCODING>::filter(const std::initializer_list<const std::pair<uint32_t, uint32_t>> &list, bool invert) const noexcept {
 	string<ENCODING> result;
@@ -230,7 +230,74 @@ string<ENCODING> string<ENCODING>::numberFormat(double value, int precision, boo
 	return result;
 }
 
-} // namespace core
-} // namespace z
+template <>
+string<ENCODING> string<ENCODING>::read(std::istream &stream, uint32_t delim) noexcept {
+	string<ENCODING> result;
+
+	if (stream.fail() || stream.eof()) {
+		return result;
+	}
+
+	uint32_t last = stream.get();
+
+	while (!stream.eof() && stream.good()) {
+		if (delim ? last == delim : isWhiteSpace(last)) {
+			break;
+		}
+
+		result += last;
+		for (int i = 0; i < lenToUTF8(last); i++) {
+			last = stream.get();
+		}
+	}
+
+	return result;
+}
+
+template <>
+string<ENCODING> string<ENCODING>::readln(std::istream &stream) noexcept {
+	string<ENCODING> result;
+
+	if (stream.fail() || stream.eof()) {
+		return result;
+	}
+
+	uint32_t last = stream.get();
+
+	while (!stream.eof() && stream.good()) {
+		if (last == '\n' || last == '\r') {
+			break;
+		}
+
+		result += last;
+		for (int i = 0; i < lenToUTF8(last); i++) {
+			last = stream.get();
+		}
+	}
+
+	return result;
+}
+
+template <>
+string<ENCODING> string<ENCODING>::readall(std::istream &stream) noexcept {
+	string<ENCODING> result;
+
+	if (stream.fail() || stream.eof()) {
+		return result;
+	}
+
+	uint32_t last = stream.get();
+
+	while (!stream.eof() && stream.good()) {
+		result += last;
+		for (int i = 0; i < lenToUTF8(last); i++) {
+			last = stream.get();
+		}
+	}
+
+	return result;
+}
+
+} // namespace z::core
 
 #undef ENCODING
